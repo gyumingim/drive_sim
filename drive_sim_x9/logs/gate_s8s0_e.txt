@@ -1,0 +1,2 @@
+scen done 95s
+EVAL s8s0_ext {"scen_clo_test": {"n": 150, "success": 0.88, "timeout": 0.0, "coll_any": 0.107, "coll_fault": 0.107, "reroute": "77/77", "turnaround": "55/73"}} 95s

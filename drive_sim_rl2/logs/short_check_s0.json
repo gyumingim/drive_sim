@@ -1,0 +1,109 @@
+{
+ "created": "2026-12-13 14:40:17",
+ "inputs": [
+  "logs/mini_r2.json",
+  "logs/rl_s0_log.jsonl"
+ ],
+ "r2_mini": {
+  "ok": 114,
+  "fault": 1,
+  "timeout": 4,
+  "red": 0,
+  "ret": 4.221
+ },
+ "mini": [
+  {
+   "it": 30,
+   "ok": 112,
+   "fault": 1,
+   "unavoid": 1,
+   "timeout": 5,
+   "red": 0,
+   "off": 1,
+   "ret": 4.1488,
+   "still": 0.253,
+   "speed": 3.11,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 60,
+   "ok": 114,
+   "fault": 1,
+   "unavoid": 0,
+   "timeout": 4,
+   "red": 0,
+   "off": 1,
+   "ret": 4.2212,
+   "still": 0.236,
+   "speed": 3.13,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 90,
+   "ok": 115,
+   "fault": 1,
+   "unavoid": 0,
+   "timeout": 3,
+   "red": 0,
+   "off": 1,
+   "ret": 4.2801,
+   "still": 0.229,
+   "speed": 3.213,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 120,
+   "ok": 114,
+   "fault": 1,
+   "unavoid": 0,
+   "timeout": 4,
+   "red": 0,
+   "off": 1,
+   "ret": 4.235,
+   "still": 0.238,
+   "speed": 3.165,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 150,
+   "ok": 114,
+   "fault": 2,
+   "unavoid": 0,
+   "timeout": 3,
+   "red": 0,
+   "off": 1,
+   "ret": 4.1855,
+   "still": 0.231,
+   "speed": 3.225,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 180,
+   "ok": 113,
+   "fault": 1,
+   "unavoid": 1,
+   "timeout": 4,
+   "red": 0,
+   "off": 1,
+   "ret": 4.2105,
+   "still": 0.235,
+   "speed": 3.168,
+   "wait_rate": 0.0
+  },
+  {
+   "it": 200,
+   "ok": 115,
+   "fault": 0,
+   "unavoid": 1,
+   "timeout": 3,
+   "red": 0,
+   "off": 1,
+   "ret": 4.3454,
+   "still": 0.24,
+   "speed": 3.142,
+   "wait_rate": 0.0
+  }
+ ],
+ "fails": [],
+ "passed": true
+}

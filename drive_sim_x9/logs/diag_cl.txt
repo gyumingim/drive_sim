@@ -1,0 +1,5 @@
+[12:40:55] cl s7=../drive_sim_x8/data/student_s7.pt 1 71000000 300
+exit 0
+[12:43:21] cl s7=../drive_sim_x8/data/student_s7.pt 0 70000000 340
+exit 0
+[12:45:05] cl s7s1i2=../drive_sim_x8/data/s7s1_iter2.pt 0 70000000 340

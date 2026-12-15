@@ -1,0 +1,29 @@
+{
+ "created": "2026-12-10 09:48:44",
+ "runs": {
+  "s2 (iter2)": {
+   "map": 23.9,
+   "rot": 4.8,
+   "uns": 4.9,
+   "obs": 27.1,
+   "clo": 33.9,
+   "aly": 2.9,
+   "sch": 2.5,
+   "turn-around man": 22.8,
+   "turn-around approach (cmd=3, not man)": 7.5,
+   "man samples with weight > 0": 33135
+  },
+  "s4 (iter2)": {
+   "map": 24.6,
+   "rot": 7.5,
+   "uns": 6.7,
+   "obs": 21.3,
+   "clo": 33.0,
+   "aly": 3.6,
+   "sch": 3.3,
+   "turn-around man": 13.6,
+   "turn-around approach (cmd=3, not man)": 11.1,
+   "man samples with weight > 0": 30792
+  }
+ }
+}

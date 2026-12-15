@@ -1,0 +1,2 @@
+[14:29:10] START r2_s4 steps 32000 gpu 
+[14:44:56] DONE r2_s4

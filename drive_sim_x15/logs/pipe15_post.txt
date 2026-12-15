@@ -1,0 +1,6 @@
+[07:12:29] workers done
+[07:12:29] final table exit 0
+[07:12:29] gen table exit 0
+[07:12:30] export drivers s12=c15h_s4,s11=s11,s10=s10
+[07:13:33] export exit 0
+[07:13:33] POST DONE

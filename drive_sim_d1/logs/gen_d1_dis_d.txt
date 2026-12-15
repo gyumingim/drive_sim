@@ -1,0 +1,4 @@
+200/600 episodes, 79s
+400/600 episodes, 148s
+600/600 episodes, 221s
+{"samples": 100303, "samples_by_src": {"1": 68252, "2": 32051}, "driver_metrics_by_src": {"uns": {"n": 398, "completed": 0.9045, "collision_car": 0.0226, "collision_ped": 0.0101, "timeout": 0.0628, "coll_fault": 0.0226, "stuck_cut": 0.0603}, "obs": {"n": 202, "completed": 0.9307, "collision_car": 0.0, "collision_ped": 0.0, "timeout": 0.0693, "coll_fault": 0.0, "stuck_cut": 0.0693}}, "cf": {"tried": 0, "flipped": 0, "by_kind": {"time": [0, 0], "ped": [0, 0], "order": [0, 0]}}, "fut_valid_frac": [0.9293, 0.8785], "seconds": 221.3}

@@ -1,0 +1,1 @@
+[09:12:41] eval s12 procs 5 (training procs 1)

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v1 · FSD 스타일 3D 주행 보기</title>
+<style>
+  :root { --bg:#07090d; --panel:rgba(16,19,25,.82); --solid:#0d1015; --fg:#e6e9ef; --mut:#8a93a1; --line:rgba(255,255,255,.08); --acc:#2f7cf6; --side:330px; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:13px/1.4 system-ui,-apple-system,"Malgun Gothic",sans-serif; overflow:hidden; }
+  button, select { font:inherit; color:var(--fg); background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:7px; padding:3px 9px; cursor:pointer; }
+  button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  button:disabled { opacity:.4; cursor:not-allowed; }
+  .mut { color:var(--mut); font-size:11px; }
+  /* ---- left: scenario browser ---- */
+  #side { position:fixed; left:0; top:0; bottom:0; width:var(--side); box-sizing:border-box; background:var(--solid); border-right:1px solid var(--line);
+          display:flex; flex-direction:column; }
+  #side h1 { font-size:15px; margin:12px 14px 2px; font-weight:650; }
+  .sec { padding:6px 14px; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px; }
+  .chip { font-size:12px; padding:2px 9px; border-radius:12px; }
+  #mx { width:100%; border-collapse:separate; border-spacing:3px; font-size:12px; }
+  #mx th { font-weight:500; color:var(--mut); font-size:11px; text-align:center; }
+  #mx th.rl { text-align:left; }
+  #mx td.c { text-align:center; border-radius:6px; padding:3px 0; cursor:pointer; font-variant-numeric:tabular-nums; color:#0d1015; }
+  #mx td.c:hover { outline:2px solid rgba(0,0,0,.25); }
+  #mx td.c.sel { outline:2px solid var(--acc); }
+  #mx td.c small { color:rgba(0,0,0,.45); font-size:10px; }
+  #mx td.c.na { background:transparent; color:var(--mut); cursor:default; }
+  #flt { display:flex; justify-content:space-between; align-items:center; padding:4px 14px 6px; }
+  #clear { font-size:11px; padding:1px 8px; }
+  #list { flex:1; overflow-y:auto; border-top:1px solid var(--line); }
+  .it { display:grid; grid-template-columns:1fr 34px 34px 34px; align-items:center; padding:6px 14px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .it:hover { background:rgba(47,124,246,.06); }
+  .it.cur { background:rgba(47,124,246,.13); }
+  .it.off { opacity:.42; cursor:default; }
+  .it .t1 { font-size:12.5px; }
+  .it .t2 { font-size:11px; color:var(--mut); }
+  .it .o { text-align:center; font-size:15px; }
+  #lhead { display:grid; grid-template-columns:1fr 34px 34px 34px; padding:4px 14px; font-size:11px; color:var(--mut); }
+  #lhead span { text-align:center; }
+  #legendO { padding:6px 14px 10px; border-top:1px solid var(--line); }
+  /* ---- 3D view ---- */
+  #view { position:fixed; left:var(--side); right:0; top:0; bottom:0; }
+  .panel { position:fixed; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:8px 10px;
+           backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 2px 12px rgba(0,0,0,.06); }
+  #info { top:10px; right:10px; width:250px; }
+  #info .ttl { font-weight:650; font-size:14px; }
+  .drv { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; margin:6px 0 2px; }
+  .drv button { padding:4px 2px; font-size:12px; }
+  .row { display:flex; gap:5px; align-items:center; flex-wrap:wrap; margin-top:6px; }
+  .row select { flex:1; }
+  #res { font-size:12px; margin-top:4px; }
+  #leg { margin-top:6px; }
+  #bar { left:calc(var(--side) + 10px); right:10px; bottom:10px; display:flex; flex-direction:column; gap:6px; }
+  #ctrls { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+  #jump { background:#e5484d; color:#fff; border-color:#e5484d; font-weight:600; }
+  #jump:disabled { background:#ccc; border-color:#ccc; }
+  #time { min-width:96px; text-align:right; font-variant-numeric:tabular-nums; color:var(--mut); font-size:12px; margin-left:auto; }
+  #tl { position:relative; height:26px; cursor:pointer; touch-action:none; }
+  #tl .trk { position:absolute; left:0; right:0; top:15px; height:5px; border-radius:3px; background:rgba(255,255,255,.12); }
+  .camlab { position:fixed; pointer-events:none; font-size:11px; color:#cfd6e0; background:rgba(0,0,0,.55); padding:1px 6px; box-sizing:border-box; display:none; }
+  #tl .fill { position:absolute; left:0; top:15px; height:5px; border-radius:3px; background:var(--acc); }
+  #tl .head { position:absolute; top:11px; width:13px; height:13px; margin-left:-6.5px; border-radius:50%; background:#fff; border:2px solid var(--acc); box-sizing:border-box; }
+  #tl .mk { position:absolute; top:0; transform:translateX(-50%); font-size:12px; line-height:12px; pointer-events:auto; }
+  #tl .mk.danger { color:#e8890c; } #tl .mk.danger2 { color:#e8890c; } #tl .mk.brake { color:#2f7cf6; } #tl .mk.bad { color:#e5484d; font-weight:700; }
+  #tl .mk.ghost { opacity:.45; top:20px; }
+  #tl .zone { position:absolute; top:15px; height:5px; background:rgba(232,137,12,.35); }
+  #flash { position:fixed; left:var(--side); right:0; top:0; bottom:0; pointer-events:none; box-shadow: inset 0 0 120px 30px rgba(239,68,68,.75); opacity:0; transition:opacity .15s; }
+  #evt { position:fixed; top:12px; left:calc(var(--side) + (100% - var(--side)) / 2 - 140px); width:280px; text-align:center; font-weight:600; color:#fff; background:#e5484d; padding:4px 12px; border-radius:8px; display:none; box-sizing:border-box; }
+  #evt.warn { background:#e8890c; }
+  #err { position:fixed; bottom:90px; left:calc(var(--side) + 10px); color:#e5484d; }
+  @media (max-width: 980px) { :root { --side:300px; } #info { width:210px; } }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<aside id="side">
+  <h1>3D 주행 보기 (FSD 스타일)</h1>
+  <div class="mut" style="padding:0 14px">e1 시뮬 · 선생님 / 학생 r2 · 판 10개 · <a style="color:#6aa5ff" href="rig.html">카메라 설정</a> · <a style="color:#ffb347;font-weight:600" href="bev/">AI 지도 모드 (카메라 6대 → BEV)</a></div>
+  <div class="sec"><div class="chips" id="mapChips"></div></div>
+  <div class="sec" style="padding-top:2px">
+    <table id="mx"></table>
+    <div class="mut" id="mxnote"></div>
+  </div>
+  <div id="flt"><span class="mut" id="fltTxt"></span><button id="clear">필터 지우기</button></div>
+  <div class="sec" style="padding-top:0"><div class="chips" id="scChips"></div></div>
+  <div id="lhead"><span style="text-align:left">에피소드</span><span>선생님</span><span>r3</span><span>r4</span></div>
+  <div id="list"></div>
+  <div id="legendO" class="mut">✓ 완주 · 💥 과실 충돌 · ⚠ 피할 수 없는 충돌 · ⏱ 시간 초과 · 🚦 신호 위반 · ↩ 경로 이탈<br>흐린 줄 = 평가만 있고 재생 기록 없음</div>
+</aside>
+<div id="view"></div>
+<div id="flash"></div>
+<div id="evt"></div>
+<div id="info" class="panel">
+  <div class="ttl" id="epTitle">—</div>
+  <div class="mut" id="epSub"></div>
+  <div class="drv">
+    <button data-d="expert" class="on">선생님</button><button data-d="r3">r3</button><button data-d="r4">r4</button>
+  </div>
+  <div id="res"></div>
+  <div class="row"><span class="mut">겹쳐 보기</span>
+    <select id="ghost"><option value="">없음</option><option value="expert">선생님 (반투명)</option><option value="r3">r3 (반투명)</option><option value="r4">r4 (반투명)</option></select>
+  </div>
+  <div class="row">
+    <button id="camChase" class="on">뒤에서 (FSD)</button><button id="camTop">자유 시점</button>
+    <label class="mut"><input type="checkbox" id="camsOn" checked> 카메라 3대</label>
+    <label class="mut" title="자차가 볼 수 없는(가려짐·90 m 밖) 대상을 흐리게"><input type="checkbox" id="fadeHidden"> 안 보이는 것 흐리게</label>
+  </div>
+  <div class="mut" id="leg">파란 띠 = 계획 경로 (4초) · <b style="color:#8fb0e0">■</b> 가까운/경로 위 차 · 흰 차 = 자차 · <b style="color:#ffb347">■</b> 가까운 사람<br>건물 = 꾸밈 (시뮬에 없음, 길 밖에 자동 배치)<br>단축키: 스페이스 재생, ←→ 한 칸, n/p 다음·이전 판<br>차 색: <b style="color:#c9776d">■</b>난폭 <b style="color:#b06ab0">■</b>신호위반 <b style="color:#d9963f">■</b>끼어들기 <b style="color:#6f8fc0">■</b>급정거 <b style="color:#d9574a">■</b>무단횡단</div>
+</div>
+<div id="bar" class="panel">
+  <div id="ctrls">
+    <button id="prevEp" title="이전 판 (p)">⏮</button><button id="play">⏸</button><button id="nextEp" title="다음 판 (n)">⏭</button>
+    <button id="jump" title="사고(없으면 위험 등장) 3초 전으로">⚡ 위험 순간으로 점프</button>
+    <button class="spd" data-s="0.5">0.5×</button><button class="spd on" data-s="1">1×</button><button class="spd" data-s="2">2×</button>
+    <label class="mut"><input type="checkbox" id="loop" checked> 반복</label>
+    <span class="mut"><span style="color:#e8890c">▲</span> 위험 등장 <span style="color:#2f7cf6">●</span> 급제동 <span style="color:#e5484d">✕</span> 사고·위반</span>
+    <span id="time">0.0s</span>
+  </div>
+  <div id="tl"><div class="trk"></div><div class="fill"></div><div id="mks"></div><div class="head"></div></div>
+</div>
+<div id="err"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

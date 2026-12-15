@@ -1,0 +1,158 @@
+{
+ "created": "2026-12-11 16:17:04",
+ "code": "drive_sim_rl1",
+ "mix": [
+  [
+   "uns",
+   0.42
+  ],
+  [
+   "uns_aw",
+   0.13
+  ],
+  [
+   "map",
+   0.15
+  ],
+  [
+   "obs",
+   0.06
+  ],
+  [
+   "rot",
+   0.07
+  ],
+  [
+   "clo",
+   0.05
+  ],
+  [
+   "aly",
+   0.07
+  ],
+  [
+   "sch",
+   0.05
+  ]
+ ],
+ "stuck_cut": 100,
+ "n_stuck_cut": 1,
+ "argv": [
+  "gen_ctl.py",
+  "--episodes",
+  "6",
+  "--seed0",
+  "96000000",
+  "--policy",
+  "data/student_r2.pt",
+  "--out",
+  "data/rl_tmp/ctl_smoke.npz",
+  "--procs",
+  "3"
+ ],
+ "uns_wide12": false,
+ "allway13": false,
+ "uns_ctrl13": "",
+ "dual10": false,
+ "dual11": true,
+ "expert_fix11_default": false,
+ "stop_back11": 0.8,
+ "expert_fix10_default": false,
+ "expert_a10": 0.3,
+ "episodes": 6,
+ "seed0": 96000000,
+ "samples": 844,
+ "policy": "data/student_r2.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.5,
+ "fams": [
+  "rot",
+  "uns",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 4,
+   "completed": 0.75,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.25,
+   "avg_speed": 2.1924,
+   "stuck_cut": 0.25
+  },
+  "map": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 3.5376,
+   "stuck_cut": 0.0
+  },
+  "rot": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.8196,
+   "stuck_cut": 0.0
+  }
+ },
+ "samples_by_src": {
+  "-1": 109,
+  "0": 136,
+  "1": 599
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "rot": 1,
+  "uns": 4,
+  "skew": 1
+ },
+ "near_violators": {
+  "aggr": 1
+ },
+ "ambush": {
+  "None": 6
+ },
+ "skipped": [],
+ "pert14": false,
+ "pert_summary": null,
+ "pert_samples": null,
+ "pert_episodes": null,
+ "pert15": false,
+ "clo_far15": false,
+ "seed_list": [
+  96000000,
+  96000001,
+  96000002,
+  96000003,
+  96000004,
+  96000005
+ ],
+ "pert15_samples": null,
+ "seconds": 12.0
+}

@@ -1,0 +1,82 @@
+{
+ "created": "2026-12-13 20:48:26",
+ "inputs": [
+  "logs/rl_s0_log.jsonl",
+  "logs/rl_s1_log.jsonl",
+  "logs/rl_s2_log.jsonl"
+ ],
+ "seeds": {
+  "rl_s0": {
+   "mu_abs": 0.03946,
+   "mu_mean": 0.00979,
+   "std": 0.24186,
+   "p_wait_zone": 0.01656,
+   "det_wait_zone": 0.0,
+   "kl_ref": 0.02035,
+   "kl_gate": 0.01727,
+   "approx_kl": 0.00096,
+   "expl_var": 0.6336,
+   "train_wait_rate": 0.0161,
+   "max_det_wait_zone_any_iter": 0.0,
+   "max_mu_abs_any_iter": 0.0842,
+   "iters": 200,
+   "mini_ok": [
+    112,
+    114,
+    115,
+    114,
+    114,
+    113,
+    115
+   ]
+  },
+  "rl_s1": {
+   "mu_abs": 0.02793,
+   "mu_mean": -0.00141,
+   "std": 0.23078,
+   "p_wait_zone": 0.06521,
+   "det_wait_zone": 0.0,
+   "kl_ref": 0.01965,
+   "kl_gate": 0.02236,
+   "approx_kl": 0.00169,
+   "expl_var": 0.6291,
+   "train_wait_rate": 0.064,
+   "max_det_wait_zone_any_iter": 0.0,
+   "max_mu_abs_any_iter": 0.0727,
+   "iters": 200,
+   "mini_ok": [
+    114,
+    112,
+    114,
+    112,
+    114,
+    114,
+    113
+   ]
+  },
+  "rl_s2": {
+   "mu_abs": 0.04414,
+   "mu_mean": 0.01386,
+   "std": 0.23407,
+   "p_wait_zone": 0.02583,
+   "det_wait_zone": 0.0,
+   "kl_ref": 0.02508,
+   "kl_gate": 0.00887,
+   "approx_kl": 0.00187,
+   "expl_var": 0.6469,
+   "train_wait_rate": 0.0265,
+   "max_det_wait_zone_any_iter": 0.0,
+   "max_mu_abs_any_iter": 0.0808,
+   "iters": 200,
+   "mini_ok": [
+    113,
+    114,
+    113,
+    114,
+    113,
+    113,
+    115
+   ]
+  }
+ }
+}

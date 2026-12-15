@@ -1,0 +1,14 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+samples train 1529084 val 20000 maps 9000 prep 2s
+init {"copied": 66, "partial": ["emb.ego.0.weight (cols 0-3,5-8 from r4; cmd=turn-around col 4 and own=none col 9 new)"], "reinit": ["emb.obj.0.weight", "emb.obj.0.bias", "emb.obj.2.weight", "emb.obj.2.bias", "type_emb.obj"]}
+start-moving samples 18756 (x5.0), turn-around samples 7019 (x3.0), by src {-1: 1267658, 0: 88086, 1: 67142, 2: 48428, 3: 45953, 4: 47915, 5: 41746}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"epoch": 1, "train_l1": 0.2775354115099054, "val_ade": 0.32390230894088745, "val_fde": 0.5906106233596802, "val_ade_by_src": {"map": 0.276, "rot": 0.467, "uns": 0.342, "obs": 0.564, "clo": 0.513, "aly": 0.924, "sch": 0.424}, "val_ade_man": 1.0, "minutes": 17.17, "steps": 2986}
+{"epoch": 2, "train_l1": 0.20527712509225698, "val_ade": 0.263014554977417, "val_fde": 0.4711412489414215, "val_ade_by_src": {"map": 0.224, "rot": 0.378, "uns": 0.303, "obs": 0.427, "clo": 0.385, "aly": 0.859, "sch": 0.3}, "val_ade_man": 0.847, "minutes": 34.52, "steps": 2986}
+{"epoch": 3, "train_l1": 0.18718951514789037, "val_ade": 0.26301309466362, "val_fde": 0.47113993763923645, "val_ade_by_src": {"map": 0.224, "rot": 0.378, "uns": 0.303, "obs": 0.427, "clo": 0.385, "aly": 0.859, "sch": 0.3}, "val_ade_man": 0.847, "minutes": 34.77, "steps": 28}
+time budget reached
+done 34.77 min

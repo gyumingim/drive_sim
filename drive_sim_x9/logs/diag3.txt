@@ -1,0 +1,5 @@
+[12:56:23] CTRL_FIX9=1 cl s7s1i2fix=../drive_sim_x8/data/s7s1_iter2.pt 0 70000000 340 0
+exit 0
+[12:59:08] CTRL_FIX9=1 cl s7s0i2fix=../drive_sim_x8/data/s7s0_iter2.pt 0 70000000 340 0
+exit 0
+DIAG3_DONE

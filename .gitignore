@@ -1,0 +1,11 @@
+# 큰 자료·모델·임시 파일은 올리지 않음 (로컬에만 보관)
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.jsonl
+*.log
+*.out
+*.pid
+*.tmp
+__pycache__/

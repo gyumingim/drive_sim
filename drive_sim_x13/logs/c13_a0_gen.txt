@@ -1,0 +1,65 @@
+250/600 episodes, 175s
+500/600 episodes, 317s
+{
+ "created": "2026-12-10 23:31:04",
+ "code": "drive_sim_x13",
+ "uns_wide12": false,
+ "allway13": true,
+ "uns_ctrl13": "",
+ "dual10": false,
+ "dual11": true,
+ "expert_fix11_default": false,
+ "stop_back11": 0.8,
+ "expert_fix10_default": false,
+ "expert_a10": 0.3,
+ "episodes": 600,
+ "seed0": 66000000,
+ "samples": 114920,
+ "policy": "data/student_s10.pt",
+ "levels": [
+  0.0
+ ],
+ "map_frac": 0.0,
+ "fams": [
+  "uns"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 600,
+   "completed": 0.8617,
+   "collision_car": 0.1033,
+   "collision_ped": 0.01,
+   "timeout": 0.025,
+   "avg_speed": 2.396
+  }
+ },
+ "samples_by_src": {
+  "1": 114920
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "uns": 600
+ },
+ "near_violators": {},
+ "ambush": {
+  "None": 600
+ },
+ "skipped": [],
+ "seconds": 368.0
+}
+A0GEN DONE 0

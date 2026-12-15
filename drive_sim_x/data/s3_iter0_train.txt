@@ -1,0 +1,21 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+samples train 3153020 val 20000 maps 19400 prep 5s
+init {"full": "data/student_s2.pt"}
+weight 0 for 294135 old obs samples (files < 9)
+lane-borrow samples 152845 (x6.0, 4.61%), turn-around incl. approach 87999 (x8.0, 2.65%)
+start-moving samples 73549 (x5.0), turn-around samples 47907 (x8.0), by src {-1: 1776404, 0: 285323, 1: 247158, 2: 390393, 3: 310328, 4: 163523, 5: 144468}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 399781 new train samples, ~2.05 passes over them
+{"epoch": 1, "train_l1": 0.2510788001585752, "val_ade": 0.40315303206443787, "val_fde": 0.7439174056053162, "val_ade_by_src": {"map": 0.246, "rot": 0.718, "uns": 0.577, "obs": 0.641, "clo": 0.228, "aly": 0.794, "sch": 0.248}, "val_ade_man": 0.257, "minutes": 21.95, "steps": 3200}
+time budget reached
+done 21.95 min

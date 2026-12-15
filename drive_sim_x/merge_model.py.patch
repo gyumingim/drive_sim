@@ -1,0 +1,41 @@
+--- drive_sim/model.py	2026-12-09 17:14:16.086237500 +0900
++++ drive_sim_x/model.py	2026-12-09 21:26:31.398836800 +0900
+@@ -21,6 +21,7 @@
+ SIG_HEAD = torch.tensor(_sh, dtype=torch.float32)
+ SIG_LEFT = torch.tensor(_sl, dtype=torch.float32)
+ D_IN = dict(ego=8, lane=24, car=5, ped=4, sig=8)
++D_OBJ = 14   # scen interface: static-object token size
+ # route-ahead points (navigation polyline) for the optional ego feature: arc offsets from the ego's projected s
+ ROUTE_AHEAD = torch.tensor([0.0, 4.0, 8.0, 14.0, 20.0, 30.0])
+ _nmax = max(r.n for r in sim.ROUTES)
+@@ -101,20 +102,25 @@
+ 
+ 
+ class Student(nn.Module):
+-    def __init__(self, d=64, layers=3, heads=4, ff=128, route_feat=False, view=60.0, max_cars=16, ped_r=50.0, perceived=False):
++    def __init__(self, d=64, layers=3, heads=4, ff=128, route_feat=False, view=60.0, max_cars=16, ped_r=50.0, perceived=False, scen=False):
+         super().__init__()
+-        self.route_feat = route_feat
++        self.route_feat, self.scen = route_feat, scen
+         self.view, self.max_cars, self.ped_r, self.perceived = view, max_cars, ped_r, perceived   # observation settings it was trained with
+-        dims = dict(D_IN); dims['ego'] = D_IN['ego'] + (12 if route_feat else 0)
++        # scen=True (special-situation interface, scen.build_tokens_s): ego token 10 dims (cmd 4 classes incl. turn-around,
++        # own light 4 classes incl. 'no signal', signed speed) + 'obj' tokens (static objects, 14 dims). Old checkpoints: scen=False.
++        dims = dict(D_IN); dims['ego'] = (10 if scen else D_IN['ego']) + (12 if route_feat else 0)
++        if scen:
++            dims['obj'] = D_OBJ
++        self.keys = list(dims)
+         self.emb = nn.ModuleDict({k: nn.Sequential(nn.Linear(n, d), nn.ReLU(), nn.Linear(d, d)) for k, n in dims.items()})
+-        self.type_emb = nn.ParameterDict({k: nn.Parameter(torch.randn(d) * 0.02) for k in D_IN})
++        self.type_emb = nn.ParameterDict({k: nn.Parameter(torch.randn(d) * 0.02) for k in self.keys})
+         enc = nn.TransformerEncoderLayer(d, heads, ff, dropout=0.0, batch_first=True, norm_first=True)
+         self.enc = nn.TransformerEncoder(enc, layers, enable_nested_tensor=False)
+         self.head = nn.Sequential(nn.LayerNorm(d), nn.Linear(d, 128), nn.ReLU(), nn.Linear(128, 16))
+ 
+     def forward(self, toks, pad):
+         xs, ms = [], []
+-        for k in D_IN:
++        for k in self.keys:
+             xs.append(self.emb[k](toks[k]) + self.type_emb[k]); ms.append(pad[k])
+         h = self.enc(torch.cat(xs, 1), src_key_padding_mask=torch.cat(ms, 1))
+         return self.head(h[:, 0]).view(-1, 8, 2) * 10.0   # meters, ego frame

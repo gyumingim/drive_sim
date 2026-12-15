@@ -1,0 +1,133 @@
+{
+ "created": "2026-12-09 22:09:41",
+ "episodes": 3000,
+ "seed0": 5000000,
+ "samples": 504757,
+ "policy": "",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.3,
+ "fams": [
+  "rot",
+  "uns",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 353,
+   "completed": 0.9207,
+   "collision_car": 0.0028,
+   "collision_ped": 0.017,
+   "timeout": 0.0595,
+   "avg_speed": 2.9454
+  },
+  "map": {
+   "n": 884,
+   "completed": 0.9197,
+   "collision_car": 0.0136,
+   "collision_ped": 0.0034,
+   "timeout": 0.0633,
+   "avg_speed": 3.0189
+  },
+  "rot": {
+   "n": 370,
+   "completed": 0.9568,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0432,
+   "avg_speed": 4.4247
+  },
+  "aly": {
+   "n": 371,
+   "completed": 0.9704,
+   "collision_car": 0.0296,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.1629
+  },
+  "sch": {
+   "n": 361,
+   "completed": 0.9945,
+   "collision_car": 0.0055,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.7919
+  },
+  "obs": {
+   "n": 318,
+   "completed": 0.9843,
+   "collision_car": 0.0031,
+   "collision_ped": 0.0,
+   "timeout": 0.0126,
+   "avg_speed": 7.3381
+  },
+  "clo": {
+   "n": 343,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.87
+  }
+ },
+ "samples_by_src": {
+  "-1": 165487,
+  "0": 88086,
+  "1": 67142,
+  "2": 48428,
+  "3": 45953,
+  "4": 47915,
+  "5": 41746
+ },
+ "man_samples": 7019,
+ "map_kinds": {
+  "double": 131,
+  "obs": 318,
+  "rot": 370,
+  "clo": 343,
+  "four": 247,
+  "curve": 148,
+  "uns": 353,
+  "skew": 173,
+  "tee": 185,
+  "sch": 361,
+  "aly": 371
+ },
+ "near_violators": {
+  "dash": 262,
+  "aggr": 648,
+  "redrun": 60,
+  "cutin": 491,
+  "distr": 364
+ },
+ "ambush": {
+  "None": 2561,
+  "dash": 96,
+  "redrun": 109,
+  "cutin": 120,
+  "distr": 114
+ },
+ "skipped": [],
+ "seconds": 384.0
+}

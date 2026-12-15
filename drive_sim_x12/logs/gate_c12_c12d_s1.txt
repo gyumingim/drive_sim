@@ -1,0 +1,20 @@
+rot: 47->48 /50 (+1) fault 1->1 
+uns: 84->87 /100 (+3) fault 5->5 stop-viol 0->0 
+obs: 45->42 /50 (-3) fault 3->5 
+clo: 199->178 /200 (-21) fault 1->1 turnaround 93/94->72/94 barrier/curb contacts 0->0 post-turn stop-viol 0->21 FAIL
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+G1 uns at-fault 5->5 
+G2 turnaround ok 93->72 FAIL
+G3 post-turn stop-viol 0->21 FAIL
+SCEN_PART FAIL
+GATE12 FAIL

@@ -1,0 +1,9 @@
+{
+ "phase": "2-data",
+ "detail": "diag done; generating DATA-arm uns data c12_u0 (s10 DAgger 800 wide uns) + c12_u1 (expert 400 wide uns) | decisions.md next",
+ "updated": "2026-12-10T21:19:59",
+ "eta": "~00:40 end",
+ "started": "2026-12-10 21:03:53",
+ "step": "diag done; generating DATA-arm uns data c12_u0 (s10 DAgger 800 wide uns) + c12_u1 (expert 400 wide uns)",
+ "note": "decisions.md next"
+}

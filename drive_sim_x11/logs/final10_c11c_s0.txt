@@ -1,0 +1,2 @@
+scen done 157s
+EVAL c11c_s0_final10 {"scen_clo_test": {"n": 200, "success": 0.92, "timeout": 0.0, "coll_any": 0.005, "coll_fault": 0.005, "reroute": "90/90", "turnaround": "94/109"}} 157s

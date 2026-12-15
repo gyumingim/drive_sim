@@ -1,0 +1,206 @@
+{
+ "created": "2026-12-09 18:10:47",
+ "checkpoint": "C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_vision\\ckpt\\bev.pt",
+ "ckpt_info": {
+  "created": "2026-12-09 18:10:16",
+  "steps": 1990,
+  "epochs": 1.5342584562012143,
+  "train_seconds": 1080.0,
+  "frames": 10377,
+  "bs": 8,
+  "lr": 0.002,
+  "threads": 4,
+  "overfit": 0,
+  "seed": 0,
+  "bev": {
+   "range_m": 60.0,
+   "lift_cell": 1.0,
+   "out_cell": 2.0,
+   "heights": [
+    0.15,
+    0.6,
+    1.1,
+    1.6
+   ],
+   "feat_c": 32
+  },
+  "params": 1483206,
+  "data_meta": "2026-12-09 17:48:30"
+ },
+ "split": "val",
+ "frames": 1566,
+ "score_thr": 0.3,
+ "match_dist_m": 2.0,
+ "gt_rule": "visible (>=3 px in any cam) and |x|,|y| < 60 m (ego frame); buckets by Euclidean distance",
+ "infer_s_per_frame": 0.0179,
+ "at_thr": {
+  "car": {
+   "precision": 0.829427379598028,
+   "recall": 0.8469640644361834,
+   "n_gt": 12912,
+   "tp": 10936,
+   "fp": 2249,
+   "fp_on_invisible_gt": 73,
+   "pos_err_mean": 0.479248455698276,
+   "heading_err_mean_deg": 2.429588453702781,
+   "heading_err_median_deg": 0.19231677601629618,
+   "heading_flip_rate": 0.004480614484272128,
+   "buckets": {
+    "0-20m": {
+     "n_gt": 3928,
+     "recall": 0.9628309572301426,
+     "precision": 0.971849173553719,
+     "pos_err_mean": 0.26641031019567374,
+     "pos_err_median": 0.16873622584461762,
+     "heading_err_median_deg": 0.22929127167017055
+    },
+    "20-40m": {
+     "n_gt": 5950,
+     "recall": 0.853781512605042,
+     "precision": 0.8613644039175954,
+     "pos_err_mean": 0.5251840712176027,
+     "pos_err_median": 0.3806791173918378,
+     "heading_err_median_deg": 0.1851375137806231
+    },
+    "40-60m": {
+     "n_gt": 2739,
+     "recall": 0.6893026652062797,
+     "precision": 0.6324469875462807,
+     "pos_err_mean": 0.7505822288533097,
+     "pos_err_median": 0.6392688257387377,
+     "heading_err_median_deg": 0.15642157727704703
+    },
+    "60-90m": {
+     "n_gt": 295,
+     "recall": 0.6305084745762712,
+     "precision": 0.4595238095238095,
+     "pos_err_mean": 0.7981881101926814,
+     "pos_err_median": 0.6881293428358737,
+     "heading_err_median_deg": 0.3556001387583738
+    }
+   }
+  },
+  "ped": {
+   "precision": 0.825531914893617,
+   "recall": 0.7211895910780669,
+   "n_gt": 807,
+   "tp": 582,
+   "fp": 123,
+   "fp_on_invisible_gt": 2,
+   "pos_err_mean": 0.6504510264890906,
+   "heading_err_mean_deg": 62.32370600348544,
+   "heading_err_median_deg": 30.878586964470564,
+   "heading_flip_rate": 0.33676975945017185,
+   "buckets": {
+    "0-20m": {
+     "n_gt": 538,
+     "recall": 0.7509293680297398,
+     "precision": 0.8250497017892644,
+     "pos_err_mean": 0.6520836386160197,
+     "pos_err_median": 0.5504133953352923,
+     "heading_err_median_deg": 34.21776741194683
+    },
+    "20-40m": {
+     "n_gt": 262,
+     "recall": 0.6793893129770993,
+     "precision": 0.8383838383838383,
+     "pos_err_mean": 0.6467455472796564,
+     "pos_err_median": 0.5179016344476046,
+     "heading_err_median_deg": 28.471549753782618
+    },
+    "40-60m": {
+     "n_gt": 7,
+     "recall": 0.0,
+     "precision": 0.25,
+     "pos_err_mean": null,
+     "pos_err_median": null,
+     "heading_err_median_deg": null
+    },
+    "60-90m": {
+     "n_gt": 0,
+     "recall": 0.0,
+     "precision": 0.0,
+     "pos_err_mean": null,
+     "pos_err_median": null,
+     "heading_err_median_deg": null
+    }
+   }
+  },
+  "light": {
+   "n_valid": 1114,
+   "acc_main": 0.9946140035906643,
+   "acc_left": 0.9865350089766607,
+   "acc_both": 0.9847396768402155,
+   "majority_baseline_main": 0.6786355475763016,
+   "majority_baseline_left": 0.5960502692998204,
+   "by_dist_to_stop": {
+    "-5-10m": {
+     "n": 816,
+     "acc_main": 1.0,
+     "acc_left": 0.9950980392156863
+    },
+    "10-25m": {
+     "n": 216,
+     "acc_main": 1.0,
+     "acc_left": 0.9814814814814815
+    },
+    "25-40m": {
+     "n": 70,
+     "acc_main": 0.9285714285714286,
+     "acc_left": 0.9142857142857143
+    },
+    "40-70m": {
+     "n": 12,
+     "acc_main": 0.9166666666666666,
+     "acc_left": 0.9166666666666666
+    }
+   },
+   "confusion_main_left_[true][pred]_GYR": [
+    [
+     [
+      302,
+      0,
+      4
+     ],
+     [
+      0,
+      50,
+      2
+     ],
+     [
+      0,
+      0,
+      756
+     ]
+    ],
+    [
+     [
+      415,
+      2,
+      6
+     ],
+     [
+      0,
+      22,
+      5
+     ],
+     [
+      0,
+      2,
+      662
+     ]
+    ]
+   ]
+  }
+ },
+ "at_thr_0.5": {
+  "car": {
+   "precision": 0.9429601553110845,
+   "recall": 0.7899628252788105
+  },
+  "ped": {
+   "precision": 0.9207547169811321,
+   "recall": 0.6047087980173482
+  }
+ }
+}

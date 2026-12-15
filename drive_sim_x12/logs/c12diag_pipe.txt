@@ -1,0 +1,5 @@
+[21:11:01] uns s10 done
+[21:12:37] clo s10 done
+[21:17:44] uns s9 done
+[21:19:45] uns ex done
+DIAG ALL DONE

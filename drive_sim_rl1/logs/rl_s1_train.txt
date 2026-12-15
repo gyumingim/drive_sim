@@ -1,0 +1,45 @@
+rl_s1 start at it 0
+C:\Users\a3162\AppData\Local\Temp\claude\b2ff6dea35ed22b8\b0a73375-a577-4a98-9610-8572114f0310\scratchpad\drive_sim_rl1\rl_gpu.py:70: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  mu_abs=round(float(mu_all.abs().mean()), 4), mu_mean=round(float(mu_all.mean()), 4), std=round(float(head.std()), 4), expl_var=round(ev, 3),
+{"it": 1, "sec": 21.1, "ok": 44, "to": 0, "fault": 0, "unav": 4, "ret": 4.7189, "still": 0.172, "mu": 0.0, "std": 0.3, "ev": 0.67, "akl": -0.0, "mini": null}
+{"it": 2, "sec": 16.9, "ok": 42, "to": 0, "fault": 3, "unav": 2, "ret": 4.0409, "still": 0.191, "mu": 0.0, "std": 0.3, "ev": 0.589, "akl": -0.0, "mini": null}
+{"it": 3, "sec": 17.7, "ok": 41, "to": 0, "fault": 2, "unav": 5, "ret": 4.3763, "still": 0.195, "mu": 0.0, "std": 0.3, "ev": 0.606, "akl": -0.0, "mini": null}
+{"it": 4, "sec": 14.3, "ok": 47, "to": 0, "fault": 0, "unav": 1, "ret": 5.2471, "still": 0.118, "mu": 0.0045, "std": 0.3004, "ev": 0.834, "akl": 0.00064, "mini": null}
+{"it": 5, "sec": 16.8, "ok": 45, "to": 0, "fault": 1, "unav": 2, "ret": 4.8775, "still": 0.161, "mu": 0.0192, "std": 0.2994, "ev": 0.63, "akl": 0.00093, "mini": null}
+{"it": 6, "sec": 14.8, "ok": 42, "to": 0, "fault": 0, "unav": 4, "ret": 4.5887, "still": 0.189, "mu": 0.0244, "std": 0.2981, "ev": 0.666, "akl": 0.00054, "mini": null}
+{"it": 7, "sec": 18.0, "ok": 44, "to": 0, "fault": 0, "unav": 2, "ret": 4.5953, "still": 0.209, "mu": 0.0224, "std": 0.2979, "ev": 0.751, "akl": 0.00391, "mini": null}
+{"it": 8, "sec": 20.1, "ok": 41, "to": 0, "fault": 2, "unav": 5, "ret": 4.1334, "still": 0.233, "mu": 0.0321, "std": 0.2978, "ev": 0.551, "akl": 0.00358, "mini": null}
+{"it": 9, "sec": 17.4, "ok": 42, "to": 0, "fault": 2, "unav": 3, "ret": 4.154, "still": 0.217, "mu": 0.0123, "std": 0.2968, "ev": 0.531, "akl": 0.00273, "mini": null}
+{"it": 10, "sec": 20.0, "ok": 40, "to": 0, "fault": 1, "unav": 4, "ret": 3.9898, "still": 0.222, "mu": 0.0232, "std": 0.2947, "ev": 0.494, "akl": 0.00346, "mini": {"n": 96, "ok": 88, "fault": 1, "unavoid": 2, "timeout": 5, "red": 0, "off": 0, "ret": 4.6789, "still": 0.219, "speed": 3.884, "uns": {"n": 53, "ok": 50, "fault": 0}}}
+{"it": 11, "sec": 15.6, "ok": 42, "to": 1, "fault": 1, "unav": 2, "ret": 4.4126, "still": 0.187, "mu": 0.0105, "std": 0.2936, "ev": 0.577, "akl": 0.00454, "mini": null}
+{"it": 12, "sec": 20.9, "ok": 44, "to": 0, "fault": 1, "unav": 3, "ret": 4.7925, "still": 0.209, "mu": -0.0213, "std": 0.2944, "ev": 0.699, "akl": 0.00158, "mini": null}
+{"it": 13, "sec": 17.9, "ok": 46, "to": 1, "fault": 0, "unav": 0, "ret": 4.9184, "still": 0.195, "mu": 0.0138, "std": 0.2939, "ev": 0.725, "akl": 0.00203, "mini": null}
+{"it": 14, "sec": 17.1, "ok": 43, "to": 0, "fault": 0, "unav": 4, "ret": 4.9072, "still": 0.164, "mu": 0.0301, "std": 0.2938, "ev": 0.717, "akl": 0.00358, "mini": null}
+{"it": 15, "sec": 17.3, "ok": 46, "to": 0, "fault": 0, "unav": 2, "ret": 4.876, "still": 0.219, "mu": 0.0216, "std": 0.2938, "ev": 0.75, "akl": 0.00209, "mini": null}
+{"it": 16, "sec": 14.9, "ok": 45, "to": 0, "fault": 2, "unav": 1, "ret": 4.6034, "still": 0.174, "mu": 0.023, "std": 0.2938, "ev": 0.409, "akl": 0.0012, "mini": null}
+{"it": 17, "sec": 14.2, "ok": 46, "to": 0, "fault": 0, "unav": 2, "ret": 5.0965, "still": 0.154, "mu": 0.0315, "std": 0.2938, "ev": 0.826, "akl": 0.00263, "mini": null}
+{"it": 18, "sec": 16.7, "ok": 44, "to": 0, "fault": 2, "unav": 2, "ret": 4.3969, "still": 0.225, "mu": 0.0016, "std": 0.2935, "ev": 0.466, "akl": 0.00047, "mini": null}
+{"it": 19, "sec": 20.8, "ok": 42, "to": 0, "fault": 3, "unav": 1, "ret": 4.127, "still": 0.262, "mu": -0.0112, "std": 0.293, "ev": 0.499, "akl": 0.00309, "mini": null}
+{"it": 20, "sec": 17.3, "ok": 45, "to": 0, "fault": 0, "unav": 3, "ret": 4.6893, "still": 0.255, "mu": -0.0346, "std": 0.2922, "ev": 0.823, "akl": 0.00223, "mini": {"n": 96, "ok": 86, "fault": 3, "unavoid": 2, "timeout": 5, "red": 0, "off": 0, "ret": 4.4065, "still": 0.249, "speed": 3.793, "uns": {"n": 53, "ok": 49, "fault": 0}}}
+{"it": 21, "sec": 17.9, "ok": 46, "to": 0, "fault": 0, "unav": 2, "ret": 4.7858, "still": 0.206, "mu": -0.0197, "std": 0.2916, "ev": 0.878, "akl": 0.00214, "mini": null}
+{"it": 22, "sec": 14.9, "ok": 46, "to": 0, "fault": 2, "unav": 0, "ret": 4.5586, "still": 0.207, "mu": -0.0253, "std": 0.2913, "ev": 0.386, "akl": 0.00222, "mini": null}
+{"it": 23, "sec": 17.2, "ok": 42, "to": 0, "fault": 2, "unav": 3, "ret": 4.1745, "still": 0.246, "mu": -0.0173, "std": 0.2903, "ev": 0.49, "akl": 0.00553, "mini": null}
+{"it": 24, "sec": 18.6, "ok": 44, "to": 0, "fault": 0, "unav": 4, "ret": 4.6342, "still": 0.224, "mu": -0.0046, "std": 0.289, "ev": 0.807, "akl": 0.00763, "mini": null}
+{"it": 25, "sec": 13.9, "ok": 46, "to": 0, "fault": 1, "unav": 1, "ret": 4.8868, "still": 0.14, "mu": 0.0077, "std": 0.2884, "ev": 0.671, "akl": 0.00106, "mini": null}
+{"it": 26, "sec": 12.6, "ok": 46, "to": 0, "fault": 1, "unav": 1, "ret": 4.9199, "still": 0.145, "mu": 0.0362, "std": 0.2886, "ev": 0.476, "akl": 0.0028, "mini": null}
+{"it": 27, "sec": 18.5, "ok": 44, "to": 0, "fault": 1, "unav": 2, "ret": 4.6855, "still": 0.214, "mu": 0.0071, "std": 0.288, "ev": 0.539, "akl": 0.00222, "mini": null}
+{"it": 28, "sec": 17.1, "ok": 44, "to": 1, "fault": 1, "unav": 2, "ret": 4.4418, "still": 0.223, "mu": 0.0034, "std": 0.2872, "ev": 0.602, "akl": 0.00101, "mini": null}
+{"it": 29, "sec": 16.2, "ok": 47, "to": 1, "fault": 0, "unav": 0, "ret": 5.1948, "still": 0.169, "mu": 0.0265, "std": 0.2866, "ev": 0.851, "akl": 0.00194, "mini": null}
+{"it": 30, "sec": 16.7, "ok": 45, "to": 0, "fault": 1, "unav": 2, "ret": 4.7811, "still": 0.168, "mu": 0.0319, "std": 0.2862, "ev": 0.728, "akl": 0.0019, "mini": {"n": 96, "ok": 86, "fault": 2, "unavoid": 4, "timeout": 4, "red": 0, "off": 0, "ret": 4.5562, "still": 0.235, "speed": 3.938, "uns": {"n": 53, "ok": 47, "fault": 1}}}
+{"it": 31, "sec": 18.0, "ok": 46, "to": 2, "fault": 0, "unav": 0, "ret": 4.9149, "still": 0.145, "mu": 0.0188, "std": 0.2856, "ev": 0.808, "akl": 0.00032, "mini": null}
+{"it": 32, "sec": 17.3, "ok": 39, "to": 2, "fault": 1, "unav": 6, "ret": 3.9528, "still": 0.257, "mu": -0.0057, "std": 0.2853, "ev": 0.568, "akl": 0.00376, "mini": null}
+{"it": 33, "sec": 18.7, "ok": 45, "to": 3, "fault": 0, "unav": 0, "ret": 4.4421, "still": 0.299, "mu": -0.0459, "std": 0.2858, "ev": 0.837, "akl": 0.00166, "mini": null}
+{"it": 34, "sec": 17.2, "ok": 45, "to": 0, "fault": 1, "unav": 2, "ret": 4.8702, "still": 0.218, "mu": -0.0062, "std": 0.286, "ev": 0.628, "akl": 0.00521, "mini": null}
+{"it": 35, "sec": 22.0, "ok": 37, "to": 4, "fault": 2, "unav": 5, "ret": 3.6778, "still": 0.294, "mu": -0.0643, "std": 0.286, "ev": 0.661, "akl": 0.00286, "mini": null}
+{"it": 36, "sec": 22.1, "ok": 41, "to": 4, "fault": 1, "unav": 1, "ret": 4.4009, "still": 0.262, "mu": -0.0309, "std": 0.2858, "ev": 0.806, "akl": 0.00297, "mini": null}
+{"it": 37, "sec": 15.9, "ok": 46, "to": 1, "fault": 1, "unav": 0, "ret": 4.6253, "still": 0.226, "mu": -0.0266, "std": 0.2853, "ev": 0.635, "akl": 0.00112, "mini": null}
+{"it": 38, "sec": 15.4, "ok": 46, "to": 1, "fault": 0, "unav": 1, "ret": 5.2078, "still": 0.17, "mu": 0.034, "std": 0.2849, "ev": 0.85, "akl": 0.00537, "mini": null}
+{"it": 39, "sec": 20.6, "ok": 45, "to": 0, "fault": 1, "unav": 2, "ret": 4.7406, "still": 0.243, "mu": -0.0055, "std": 0.2845, "ev": 0.775, "akl": 0.00177, "mini": null}
+{"it": 40, "sec": 18.5, "ok": 46, "to": 1, "fault": 0, "unav": 1, "ret": 5.2857, "still": 0.179, "mu": 0.033, "std": 0.2838, "ev": 0.912, "akl": 0.00269, "mini": {"n": 96, "ok": 89, "fault": 1, "unavoid": 2, "timeout": 4, "red": 0, "off": 0, "ret": 4.7564, "still": 0.231, "speed": 3.977, "uns": {"n": 53, "ok": 50, "fault": 0}}}
+DONE RL rl_s1

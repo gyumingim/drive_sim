@@ -1,0 +1,79 @@
+{
+ "projection_tests": [
+  {
+   "cam": "front",
+   "dist": 20.0,
+   "size": 2.0,
+   "f": 137.1,
+   "expected_px": 13.71,
+   "got_w": 14,
+   "got_h": 14,
+   "expected_center": [
+    96.0,
+    56.0
+   ],
+   "got_center": [
+    96.0,
+    56.0
+   ],
+   "depth": 20.0,
+   "ok": true
+  },
+  {
+   "cam": "front_left",
+   "dist": 30.0,
+   "size": 2.0,
+   "f": 137.1,
+   "expected_px": 9.14,
+   "got_w": 10,
+   "got_h": 10,
+   "expected_center": [
+    96.0,
+    56.0
+   ],
+   "got_center": [
+    96.0,
+    56.0
+   ],
+   "depth": 30.0,
+   "ok": true
+  },
+  {
+   "cam": "front_right",
+   "dist": 10.0,
+   "size": 1.0,
+   "f": 137.1,
+   "expected_px": 13.71,
+   "got_w": 14,
+   "got_h": 14,
+   "expected_center": [
+    96.0,
+    56.0
+   ],
+   "got_center": [
+    96.0,
+    56.0
+   ],
+   "depth": 10.0,
+   "ok": true
+  }
+ ],
+ "offset_test": {
+  "test": "left_offset",
+  "expected_u": 75.43,
+  "got_u": 75.5,
+  "project_ego_points_u": 75.43,
+  "ok": true
+ },
+ "ground_point_v": {
+  "expected": 66.283,
+  "got": 66.283
+ },
+ "render_s_per_frame_6cams": [
+  0.036,
+  0.044,
+  0.044
+ ],
+ "all_ok": true,
+ "created": "2026-12-09 17:43:39"
+}

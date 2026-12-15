@@ -1,0 +1,2 @@
+[09:12:36] START r1_s0 steps 8000 threads 6
+[09:47:25] KILLED (user: switch to GPU path) — not a result

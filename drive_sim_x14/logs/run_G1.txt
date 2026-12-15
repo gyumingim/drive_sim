@@ -1,0 +1,5 @@
+[03:01:33] c14g_s1 train (from s10) recent 8 lr 2e-4 --label_key wps_fix11 --zero_old_stop 1 --src_mult rot=1.0148,uns=0.8998,obs=1.0958,clo=0.8063,aly=1.0311,sch=0.9981
+{"epoch": 1, "train_l1": 0.2558569457679987, "val_ade": 0.43759462237358093, "val_fde": 0.8114507794380188, "val_ade_by_src": {"map": 0.239, "rot": 0.85, "uns": 0.475, "obs": 0.533, "clo": 0.38, "aly": 0.954, "sch": 0.244}, "val_ade_man": 0.945, "val_phase_acc": 0.9621, "val_phase_acc_by": {"cruise": 0.977, "stop_hold": 0.636, "stop_done_go": 0.997, "lane_borrow": 0.938, "turn_approach": 1.0, "tur
+time budget reached
+done 20.71 min
+[03:22:42] DONE c14g_s1

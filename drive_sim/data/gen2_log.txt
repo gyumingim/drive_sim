@@ -1,0 +1,40 @@
+200/3000 episodes, 17s
+400/3000 episodes, 33s
+600/3000 episodes, 47s
+800/3000 episodes, 61s
+1000/3000 episodes, 76s
+1200/3000 episodes, 94s
+1400/3000 episodes, 113s
+1600/3000 episodes, 131s
+1800/3000 episodes, 146s
+2000/3000 episodes, 165s
+2200/3000 episodes, 182s
+2400/3000 episodes, 197s
+2600/3000 episodes, 211s
+2800/3000 episodes, 226s
+3000/3000 episodes, 240s
+{
+ "created": "2026-12-09 16:28:16",
+ "args": {
+  "episodes": 3000,
+  "seed0": 0,
+  "dart": 1,
+  "every": 2,
+  "out": "data/train2.npz",
+  "procs": 8,
+  "levels": "0.5,1.5,2.5"
+ },
+ "samples": 442450,
+ "expert_metrics_with_dart_noise": {
+  "collision_car": 0.05566666666666667,
+  "collision_ped": 0.0006666666666666666,
+  "red": 0.036,
+  "off_route": 0.0033333333333333335,
+  "completed": 0.9053333333333333,
+  "progress": 0.951986135913101,
+  "steps": 294.4836666666667,
+  "avg_speed": 3.373411948459355,
+  "timeout": 0.035
+ },
+ "seconds": 245.9
+}

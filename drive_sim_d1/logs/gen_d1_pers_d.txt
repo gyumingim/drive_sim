@@ -1,0 +1,5 @@
+200/800 episodes, 95s
+400/800 episodes, 175s
+600/800 episodes, 264s
+800/800 episodes, 342s
+{"samples": 134838, "samples_by_src": {"0": 49313, "1": 85525}, "driver_metrics_by_src": {"rot": {"n": 275, "completed": 0.7709, "collision_car": 0.0473, "collision_ped": 0.0, "timeout": 0.1782, "coll_fault": 0.0473, "stuck_cut": 0.1782}, "uns": {"n": 525, "completed": 0.8933, "collision_car": 0.0229, "collision_ped": 0.0076, "timeout": 0.0762, "coll_fault": 0.019, "stuck_cut": 0.0762}}, "cf": {"tried": 0, "flipped": 0, "by_kind": {"time": [0, 0], "ped": [0, 0], "order": [0, 0]}}, "fut_valid_frac": [0.9547, 0.9156], "seconds": 342.9}

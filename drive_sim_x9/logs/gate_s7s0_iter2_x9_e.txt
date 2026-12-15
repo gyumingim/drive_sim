@@ -1,0 +1,2 @@
+scen done 161s
+EVAL s7s0_iter2_x9_ext {"scen_clo_test": {"n": 150, "success": 0.96, "timeout": 0.0, "coll_any": 0.02, "coll_fault": 0.013, "reroute": "77/77", "turnaround": "67/73"}} 161s

@@ -1,0 +1,39 @@
+diag/ex_h0_70000000.json {
+ "n": 340,
+ "turn": 112,
+ "ok": 111,
+ "outs": {
+  "ok": 111,
+  "timeout": 1
+ },
+ "min_slack_pct": [
+  0.531,
+  0.575,
+  0.601,
+  0.639,
+  0.681,
+  0.738
+ ],
+ "lt5cm": 0,
+ "lt10cm": 0,
+ "lt20cm": 0,
+ "lt30cm": 0,
+ "by_phase_med": {
+  "reverse": 0.71,
+  "fwd_arc": 0.7,
+  "cusp": 0.69,
+  "join": 1.77
+ },
+ "by_phase_min": {
+  "reverse": 0.569,
+  "fwd_arc": 0.531,
+  "cusp": 0.531,
+  "join": 0.632
+ },
+ "min_kind": {
+  "curb": 107,
+  "barrier": 5
+ }
+}
+done 26s
+exit 0

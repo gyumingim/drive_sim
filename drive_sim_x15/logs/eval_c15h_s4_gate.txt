@@ -1,0 +1,6 @@
+200/1000 56s
+400/1000 121s
+600/1000 179s
+800/1000 247s
+1000/1000 267s
+EVAL13 c15h_s4 gate {"clo": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 105, "turnaround_ok": 105, "postturn_viol": 0, "postturn_car_coll": 0, "postturn_car_fault": 0}, "uns_aw": {"n": 100, "ok": 93, "fault": 5, "unavoid": 0, "red": 1, "timeout": 1, "off": 0}, "uns": {"n": 300, "ok": 251, "fault": 10, "unavoid": 22, "red": 0, "timeout": 17, "off": 0}, "rot": {"n": 100, "ok": 87, "fault": 7, "unavoid": 1, "red": 0, "timeout": 5, "off": 0}, "obs": {"n": 100, "ok": 89, "fault": 4, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 267s

@@ -1,0 +1,539 @@
+{
+ "created": "2026-12-09 19:51:48",
+ "original_map_seeds": "100000-100099",
+ "original_map": {
+  "expert": {
+   "completed": 0.96,
+   "progress": 0.9788,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.04,
+   "avg_speed": 3.5828
+  },
+  "r3": {
+   "completed": 0.96,
+   "progress": 0.9788,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.04,
+   "avg_speed": 3.5133
+  },
+  "r4_iter0": {
+   "completed": 0.96,
+   "progress": 0.9785,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.04,
+   "avg_speed": 3.4461
+  },
+  "r4_iter1": {
+   "completed": 0.97,
+   "progress": 0.9833,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.03,
+   "avg_speed": 3.4486
+  },
+  "r4": {
+   "completed": 0.95,
+   "progress": 0.9733,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.05,
+   "avg_speed": 3.4237
+  }
+ },
+ "heldout_and_pers": {
+  "ctrl": {
+   "expert": {
+    "completed": 0.94,
+    "progress": 0.969,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.06,
+    "avg_speed": 2.7071
+   },
+   "r3": {
+    "completed": 0.96,
+    "progress": 0.9809,
+    "collision_car": 0.04,
+    "collision_ped": 0.0,
+    "coll_fault": 0.02,
+    "coll_unavoid": 0.02,
+    "red": 0.02,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 2.7245
+   },
+   "r4_iter0": {
+    "completed": 0.96,
+    "progress": 0.982,
+    "collision_car": 0.04,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.04,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 2.6272
+   },
+   "r4_iter1": {
+    "completed": 0.94,
+    "progress": 0.974,
+    "collision_car": 0.02,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.04,
+    "avg_speed": 2.6033
+   },
+   "r4": {
+    "completed": 0.92,
+    "progress": 0.9668,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.02,
+    "timeout": 0.06,
+    "avg_speed": 2.5638
+   }
+  },
+  "tee": {
+   "expert": {
+    "completed": 0.88,
+    "progress": 0.9416,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.12,
+    "avg_speed": 3.2353
+   },
+   "r3": {
+    "completed": 0.48,
+    "progress": 0.7004,
+    "collision_car": 0.38,
+    "collision_ped": 0.0,
+    "coll_fault": 0.14,
+    "coll_unavoid": 0.24,
+    "red": 0.12,
+    "off_route": 0.1,
+    "timeout": 0.06,
+    "avg_speed": 3.4707
+   },
+   "r4_iter0": {
+    "completed": 0.88,
+    "progress": 0.9407,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.02,
+    "off_route": 0.0,
+    "timeout": 0.12,
+    "avg_speed": 3.1686
+   },
+   "r4_iter1": {
+    "completed": 0.88,
+    "progress": 0.9311,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.12,
+    "avg_speed": 3.2005
+   },
+   "r4": {
+    "completed": 0.9,
+    "progress": 0.9422,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.1,
+    "avg_speed": 3.2495
+   }
+  },
+  "skew": {
+   "expert": {
+    "completed": 0.98,
+    "progress": 0.9875,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 2.9802
+   },
+   "r3": {
+    "completed": 0.94,
+    "progress": 0.9723,
+    "collision_car": 0.06,
+    "collision_ped": 0.0,
+    "coll_fault": 0.06,
+    "coll_unavoid": 0.0,
+    "red": 0.04,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 3.0639
+   },
+   "r4_iter0": {
+    "completed": 0.94,
+    "progress": 0.9755,
+    "collision_car": 0.06,
+    "collision_ped": 0.0,
+    "coll_fault": 0.06,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 2.8665
+   },
+   "r4_iter1": {
+    "completed": 1.0,
+    "progress": 1.0,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 2.8519
+   },
+   "r4": {
+    "completed": 1.0,
+    "progress": 1.0,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 2.872
+   }
+  },
+  "narrow": {
+   "expert": {
+    "completed": 0.94,
+    "progress": 0.9764,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.02,
+    "off_route": 0.0,
+    "timeout": 0.06,
+    "avg_speed": 2.6114
+   },
+   "r3": {
+    "completed": 0.86,
+    "progress": 0.9154,
+    "collision_car": 0.08,
+    "collision_ped": 0.0,
+    "coll_fault": 0.06,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.02,
+    "timeout": 0.04,
+    "avg_speed": 2.839
+   },
+   "r4_iter0": {
+    "completed": 0.98,
+    "progress": 0.9901,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 2.7474
+   },
+   "r4_iter1": {
+    "completed": 0.96,
+    "progress": 0.9878,
+    "collision_car": 0.02,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 2.7483
+   },
+   "r4": {
+    "completed": 0.96,
+    "progress": 0.9878,
+    "collision_car": 0.02,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 2.749
+   }
+  },
+  "double": {
+   "expert": {
+    "completed": 1.0,
+    "progress": 1.0,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 3.4241
+   },
+   "r3": {
+    "completed": 0.78,
+    "progress": 0.8508,
+    "collision_car": 0.04,
+    "collision_ped": 0.0,
+    "coll_fault": 0.04,
+    "coll_unavoid": 0.0,
+    "red": 0.14,
+    "off_route": 0.16,
+    "timeout": 0.02,
+    "avg_speed": 3.3266
+   },
+   "r4_iter0": {
+    "completed": 0.96,
+    "progress": 0.9669,
+    "collision_car": 0.02,
+    "collision_ped": 0.0,
+    "coll_fault": 0.02,
+    "coll_unavoid": 0.0,
+    "red": 0.02,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 3.4056
+   },
+   "r4_iter1": {
+    "completed": 0.98,
+    "progress": 0.9832,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 3.3158
+   },
+   "r4": {
+    "completed": 1.0,
+    "progress": 1.0,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.0,
+    "avg_speed": 3.3952
+   }
+  },
+  "curve": {
+   "expert": {
+    "completed": 0.92,
+    "progress": 0.9636,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.08,
+    "avg_speed": 3.074
+   },
+   "r3": {
+    "completed": 0.62,
+    "progress": 0.7317,
+    "collision_car": 0.26,
+    "collision_ped": 0.0,
+    "coll_fault": 0.24,
+    "coll_unavoid": 0.02,
+    "red": 0.02,
+    "off_route": 0.12,
+    "timeout": 0.0,
+    "avg_speed": 4.1234
+   },
+   "r4_iter0": {
+    "completed": 0.84,
+    "progress": 0.8953,
+    "collision_car": 0.06,
+    "collision_ped": 0.0,
+    "coll_fault": 0.04,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.08,
+    "timeout": 0.02,
+    "avg_speed": 3.5091
+   },
+   "r4_iter1": {
+    "completed": 0.92,
+    "progress": 0.9641,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.08,
+    "avg_speed": 3.1155
+   },
+   "r4": {
+    "completed": 0.94,
+    "progress": 0.9756,
+    "collision_car": 0.0,
+    "collision_ped": 0.0,
+    "coll_fault": 0.0,
+    "coll_unavoid": 0.0,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.06,
+    "avg_speed": 3.1866
+   }
+  },
+  "pers": {
+   "expert": {
+    "completed": 0.89,
+    "progress": 0.9464,
+    "collision_car": 0.02,
+    "collision_ped": 0.01,
+    "coll_fault": 0.02,
+    "coll_unavoid": 0.01,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.08,
+    "avg_speed": 2.848
+   },
+   "r3": {
+    "completed": 0.73,
+    "progress": 0.8352,
+    "collision_car": 0.19,
+    "collision_ped": 0.06,
+    "coll_fault": 0.1,
+    "coll_unavoid": 0.15,
+    "red": 0.01,
+    "off_route": 0.0,
+    "timeout": 0.02,
+    "avg_speed": 3.6059
+   },
+   "r4_iter0": {
+    "completed": 0.76,
+    "progress": 0.834,
+    "collision_car": 0.19,
+    "collision_ped": 0.02,
+    "coll_fault": 0.04,
+    "coll_unavoid": 0.17,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.03,
+    "avg_speed": 3.4846
+   },
+   "r4_iter1": {
+    "completed": 0.86,
+    "progress": 0.9357,
+    "collision_car": 0.05,
+    "collision_ped": 0.01,
+    "coll_fault": 0.04,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.08,
+    "avg_speed": 2.812
+   },
+   "r4": {
+    "completed": 0.85,
+    "progress": 0.9301,
+    "collision_car": 0.07,
+    "collision_ped": 0.01,
+    "coll_fault": 0.06,
+    "coll_unavoid": 0.02,
+    "red": 0.0,
+    "off_route": 0.0,
+    "timeout": 0.07,
+    "avg_speed": 2.7997
+   }
+  }
+ },
+ "heldout_seeds": {
+  "ctrl": [
+   200000,
+   200049
+  ],
+  "tee": [
+   200000,
+   200049
+  ],
+  "skew": [
+   200000,
+   200049
+  ],
+  "narrow": [
+   200000,
+   200049
+  ],
+  "double": [
+   200000,
+   200049
+  ],
+  "curve": [
+   200000,
+   200049
+  ],
+  "pers": [
+   300000,
+   300099
+  ]
+ },
+ "training_minutes": {
+  "iter0": 14.06,
+  "iter1": 11.33,
+  "iter2": 11.08,
+  "total": 36.47
+ },
+ "data": {
+  "d0": "data/r4_d0.npz 3000 procedural expert eps (570k samples)",
+  "d1": "1500 eps driven by r4_iter0 (256k)",
+  "d2": "1500 eps driven by r4_iter1 (277k)"
+ },
+ "notes": [
+  "r4 = iter2, fixed in advance",
+  "held-out maps: exact params excluded from training, but their road types (T, skew, curve, two junctions) are in training",
+  "defensive expert on for all generic maps; baseline (non-defensive) expert numbers in _bak_r3/eval_maps_baseline.json",
+  "confounds: procedural maps + personalities + defensive labels + warm start from r3 + more data changed together; one training run each"
+ ]
+}

@@ -1,0 +1,36 @@
+[2026-12-14 21:56:42] === pipe_s1 start
+[2026-12-14 21:56:42] gen data/s1_map_e.npz --mode std --episodes 1500 --seed0 8000000000 --fams uns --map_frac 1.0 --levels 0,0.5,1.0
+[2026-12-14 21:59:46] done data/s1_map_e.npz
+[2026-12-14 21:59:46] gen data/s1_map_d.npz --mode std --episodes 750 --seed0 8010000000 --fams uns --map_frac 1.0 --policy ../drive_sim_r2/data/r2_s3.pt,../drive_sim_r2/data/r2_s4.pt,../drive_sim_r2/data/r2_s5.pt
+[2026-12-14 22:02:16] done data/s1_map_d.npz
+[2026-12-14 22:02:16] gen data/s1_map_a.npz --mode std --episodes 500 --seed0 8020000000 --fams uns --map_frac 1.0 --policy ../drive_sim_d1/data/d1_base_s10.pt,../drive_sim_d1/data/d1_base_s11.pt,../drive_sim_d1/data/d1_base_s12.pt --dpert 1
+[2026-12-14 22:04:19] done data/s1_map_a.npz
+[2026-12-14 22:04:19] gen data/s1_map_b.npz --mode std --episodes 400 --seed0 8030000000 --fams uns --map_frac 1.0 --policy ../drive_sim_d1/data/d1_b2a_s30.pt,../drive_sim_d1/data/d1_b2a_s30.pt,../drive_sim_d1/data/d1_base_s10.pt --dpert 1
+[2026-12-14 22:05:58] done data/s1_map_b.npz
+[2026-12-14 22:05:58] manifest/shares written
+[2026-12-14 22:06:44] share table OK
+[2026-12-14 22:06:45] START s1_s31
+[2026-12-14 22:21:34] DONE s1_s31
+[2026-12-14 22:21:44] EVAL START s1_s31 (bg)
+[2026-12-14 22:21:45] START s1_s32
+[2026-12-14 22:38:17] DONE s1_s32
+[2026-12-14 22:38:27] EVAL START s1_s32 (bg)
+[2026-12-14 22:38:27] START s1_s33
+[2026-12-14 22:39:13] FAILED train s1_s33 rc=1
+[2026-12-14 22:39:48] === pipe_s1 start
+[2026-12-14 22:39:48] skip data/s1_map_e.npz
+[2026-12-14 22:39:49] skip data/s1_map_d.npz
+[2026-12-14 22:39:49] skip data/s1_map_a.npz
+[2026-12-14 22:39:49] skip data/s1_map_b.npz
+[2026-12-14 22:39:49] share table OK
+[2026-12-14 22:39:50] EVAL s1_s31 already running (progress 2000/5400 22:37:41) - not restarted
+[2026-12-14 22:39:50] EVAL s1_s32 already running (progress 0/5400 22:39:40 (marker written by hand at restart; eval started 22:38:27)) - not restarted
+[2026-12-14 22:39:51] START s1_s33
+[2026-12-14 23:00:37] EVAL DONE s1_s31
+[2026-12-14 23:00:55] DONE s1_s33
+[2026-12-14 23:01:05] EVAL START s1_s33 (bg)
+[2026-12-14 23:22:17] EVAL DONE s1_s32
+[2026-12-14 23:37:44] EVAL DONE s1_s33
+[2026-12-14 23:37:45] S1 judged effect=True adopted=True
+[2026-12-14 23:37:45] PIPE S1 DONE
+2026-12-14 23:41:16 RESULT.md written; DONE

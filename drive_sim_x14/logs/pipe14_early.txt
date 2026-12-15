@@ -1,0 +1,5 @@
+[02:42:48] early final s10 done
+[02:56:20] early final expert done
+[03:17:53] early final s9 done
+[03:39:40] early final c14r_s0 done
+[03:39:40] EARLY PIPE DONE

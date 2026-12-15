@@ -1,0 +1,42 @@
+{
+ "note": "rca2.classify categories per round (seeds 100000-100099; target = student failed while expert completed, or student red). r1 RCA ran before the perception change; r1dz/r3_iter0 under the current sim.",
+ "rounds": {
+  "r1": {
+   "targets": 13,
+   "causes": {
+    "late/weak braking for red": 1,
+    "lateral drift / off route": 1,
+    "borderline creep over stop line on red": 3,
+    "stuck WAIT while expert would go": 7,
+    "wrong GO at stop line (entered against expert yield)": 3,
+    "stuck WAIT inside intersection": 1,
+    "slow (no long hesitation)": 1
+   }
+  },
+  "r1dz": {
+   "targets": 18,
+   "causes": {
+    "late/weak braking for red": 1,
+    "lateral drift / off route": 1,
+    "stuck WAIT while expert would go": 13,
+    "wrong GO at stop line (entered against expert yield)": 3,
+    "stuck WAIT inside intersection": 2
+   }
+  },
+  "r3_iter0": {
+   "targets": 3,
+   "causes": {
+    "wrong GO at stop line (entered against expert yield)": 2,
+    "late/weak braking for red": 1
+   }
+  },
+  "r3_iter1": {
+   "targets": 0,
+   "causes": {}
+  },
+  "r3": {
+   "targets": 0,
+   "causes": {}
+  }
+ }
+}

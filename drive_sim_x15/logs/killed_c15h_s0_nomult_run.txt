@@ -1,0 +1,1 @@
+[04:54:16] c15h_s0 train (from s10) recent 8 lr 2e-4 --label_key wps_fix11 --zero_old_stop 1 

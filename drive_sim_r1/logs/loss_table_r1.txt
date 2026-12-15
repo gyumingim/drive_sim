@@ -1,0 +1,17 @@
+with family loss multipliers = s12 src_mult {"rot": 0.9469, "uns": 1.2189, "obs": 0.949, "clo": 0.6122, "aly": 0.9972, "sch": 0.935} then cap x6
+bucket  draw%  mean_w  loss%  train_n  passes@7000x512
+map/other       21.00   1.05  15.57  2574697   0.29
+rot/other        7.00   1.14   5.64   728535   0.34
+uns/ovs          0.15   1.22   0.13     2955   1.82
+uns/aw           2.50   1.83   3.23    77387   1.16
+uns/launch       1.50   1.84   1.95    45014   1.19
+uns/other       27.85   1.35  26.48  1254158   0.80
+obs/other        7.50   2.97  15.74   746404   0.36
+clo/turn         7.00   3.67  18.18   303050   0.83
+clo/ovs          0.35   0.61   0.15     5439   2.31
+clo/postturn     1.50   0.61   0.65    47307   1.14
+clo/other       16.15   0.62   7.08   758963   0.76
+aly/other        4.00   1.02   2.89   425285   0.34
+sch/other        3.50   0.94   2.31   387802   0.32
+family loss % {"map": 15.57, "rot": 5.64, "uns": 31.79, "obs": 15.74, "clo": 26.06, "aly": 2.89, "sch": 2.31} max 31.79
+total train samples (w>0) 7356996

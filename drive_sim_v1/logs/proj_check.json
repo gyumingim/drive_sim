@@ -1,0 +1,10 @@
+{
+ "created": "2026-12-14 10:37:42",
+ "inputs": [
+  "app/rig.json",
+  "logs/js_proj.json"
+ ],
+ "n": 24,
+ "max_px": 0.0063,
+ "mean_px": 0.0041
+}

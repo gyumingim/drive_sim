@@ -1,0 +1,173 @@
+{
+ "created": "2026-12-10 11:38:00",
+ "inputs": [
+  "data/eval_s/s7_final.json",
+  "../drive_sim_x7/data/eval_s/s2_final.json",
+  "data/eval_s/s7s1_iter1.json",
+  "data/eval_s/s2_ref8.json"
+ ],
+ "fam": {
+  "s7_final": {
+   "rot": {
+    "n": 200,
+    "ok": 168,
+    "ok_ref": 158,
+    "only_new": 24,
+    "only_ref": 14,
+    "p": 0.1433,
+    "fault": 17,
+    "fault_ref": 19,
+    "timeout": 15,
+    "timeout_ref": 20,
+    "red": 0,
+    "red_ref": 0,
+    "unavoid": 0,
+    "off": 0,
+    "note": ""
+   },
+   "uns": {
+    "n": 200,
+    "ok": 140,
+    "ok_ref": 116,
+    "only_new": 37,
+    "only_ref": 13,
+    "p": 0.0009,
+    "fault": 9,
+    "fault_ref": 17,
+    "timeout": 26,
+    "timeout_ref": 24,
+    "red": 7,
+    "red_ref": 29,
+    "unavoid": 18,
+    "off": 0,
+    "note": ""
+   },
+   "obs": {
+    "n": 200,
+    "ok": 191,
+    "ok_ref": 142,
+    "only_new": 52,
+    "only_ref": 3,
+    "p": 0.0,
+    "fault": 7,
+    "fault_ref": 44,
+    "timeout": 2,
+    "timeout_ref": 14,
+    "red": 0,
+    "red_ref": 0,
+    "unavoid": 0,
+    "off": 0,
+    "note": "덜 비킴 4 vs 8"
+   },
+   "clo": {
+    "n": 200,
+    "ok": 147,
+    "ok_ref": 99,
+    "only_new": 48,
+    "only_ref": 0,
+    "p": 0.0,
+    "fault": 17,
+    "fault_ref": 0,
+    "timeout": 2,
+    "timeout_ref": 100,
+    "red": 28,
+    "red_ref": 0,
+    "unavoid": 6,
+    "off": 0,
+    "note": "방향 전환 48/101 vs 0/101; 재탐색 99/99 vs 99/99; 전환 판 실패 new {'red': 28, 'ok': 48, 'unavoid': 6, 'fault': 17, 'timeout': 2}"
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "ok_ref": 200,
+    "only_new": 0,
+    "only_ref": 0,
+    "p": 1.0,
+    "fault": 0,
+    "fault_ref": 0,
+    "timeout": 0,
+    "timeout_ref": 0,
+    "red": 0,
+    "red_ref": 0,
+    "unavoid": 0,
+    "off": 0,
+    "note": ""
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "ok_ref": 200,
+    "only_new": 0,
+    "only_ref": 0,
+    "p": 1.0,
+    "fault": 0,
+    "fault_ref": 0,
+    "timeout": 0,
+    "timeout_ref": 0,
+    "red": 0,
+    "red_ref": 0,
+    "unavoid": 0,
+    "off": 0,
+    "note": ""
+   }
+  }
+ },
+ "night": {
+  "orig": {
+   "success": 0.97,
+   "success_ref": 0.97,
+   "fault": 0,
+   "fault_ref": 0,
+   "n": 100
+  },
+  "tee": {
+   "success": 0.88,
+   "success_ref": 0.92,
+   "fault": 0,
+   "fault_ref": 0,
+   "n": 50
+  },
+  "skew": {
+   "success": 0.98,
+   "success_ref": 1.0,
+   "fault": 1,
+   "fault_ref": 0,
+   "n": 50
+  },
+  "narrow": {
+   "success": 0.96,
+   "success_ref": 0.96,
+   "fault": 0,
+   "fault_ref": 0,
+   "n": 50
+  },
+  "double": {
+   "success": 1.0,
+   "success_ref": 1.0,
+   "fault": 0,
+   "fault_ref": 0,
+   "n": 50
+  },
+  "curve": {
+   "success": 0.94,
+   "success_ref": 0.94,
+   "fault": 0,
+   "fault_ref": 0,
+   "n": 50
+  },
+  "pers": {
+   "success": 0.88,
+   "success_ref": 0.8833333333333333,
+   "fault": 8,
+   "fault_ref": 7,
+   "n": 300
+  },
+  "persbig": {
+   "success": 0.904,
+   "success_ref": 0.905,
+   "fault": 16,
+   "fault_ref": 17,
+   "n": 1000
+  }
+ }
+}

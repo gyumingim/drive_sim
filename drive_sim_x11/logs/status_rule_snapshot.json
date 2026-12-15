@@ -1,0 +1,10 @@
+{
+ "phase": "2-data",
+ "step": "gen c11_d0, c11_x1 (then c11_x2)",
+ "started": "2026-12-10 17:13:25",
+ "updated": "2026-12-10 17:25:38",
+ "note": "diagnosis done (creep at 0.28 m/s, label straddles 0.5 m deadzone); decisions.md written 17:27",
+ "eta": "~20:45",
+ "adoption_rule": "gate3 (target clo) vs s9_ref11; candidates c11{c,f,x}_s{0,1}; adopt GATE PASS with max dev success total, tie -> fewer post-turn stop viol; none -> s9 stays. See decisions.md 17:27",
+ "adoption_rule_written": "2026-12-10 17:27"
+}

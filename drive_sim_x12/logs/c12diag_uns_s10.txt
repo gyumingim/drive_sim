@@ -1,0 +1,49 @@
+{
+ "created": "2026-12-10 21:11:01",
+ "code": "drive_sim_x12",
+ "fam": "uns",
+ "name": "s10",
+ "ckpt": "data/student_s10.pt",
+ "held": true,
+ "seed0": 72000000,
+ "n": 500,
+ "outcomes": {
+  "ok": 408,
+  "timeout": 44,
+  "fault": 24,
+  "unavoid": 23,
+  "red": 1
+ },
+ "n_fault_car": 24,
+ "classes": {
+  "creep_box": 1,
+  "other": 8,
+  "no_yield": 2,
+  "enter_small_gap": 13
+ },
+ "takeover": {
+  "first_dis": {
+   "timeout": 2,
+   "ok": 12,
+   "unavoid": 2
+  },
+  "launch": {
+   "timeout": 3,
+   "ok": 9,
+   "unavoid": 3
+  },
+  "Tc-1s": {
+   "timeout": 9,
+   "ok": 10,
+   "unavoid": 2,
+   "fault": 3
+  },
+  "Tc-0.5s": {
+   "timeout": 9,
+   "ok": 6,
+   "fault": 8,
+   "unavoid": 1
+  }
+ },
+ "seconds": 354.2
+}

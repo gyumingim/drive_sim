@@ -1,0 +1,350 @@
+{
+ "created": "2026-12-11 08:59:49",
+ "s12_draw": {
+  "map/other": 21.37,
+  "rot/other": 6.722,
+  "uns/ovs": 0.175,
+  "uns/aw": 2.725,
+  "uns/launch": 1.561,
+  "uns/other": 27.474,
+  "obs/other": 7.505,
+  "clo/turn": 7.311,
+  "clo/ovs": 0.374,
+  "clo/postturn": 1.567,
+  "clo/other": 15.962,
+  "aly/other": 3.805,
+  "sch/other": 3.449
+ },
+ "s12_loss": {
+  "map/other": 15.739,
+  "rot/other": 5.215,
+  "uns/ovs": 0.15,
+  "uns/aw": 2.803,
+  "uns/launch": 1.622,
+  "uns/other": 26.948,
+  "obs/other": 15.834,
+  "clo/turn": 18.87,
+  "clo/ovs": 0.161,
+  "clo/postturn": 0.674,
+  "clo/other": 6.988,
+  "aly/other": 2.732,
+  "sch/other": 2.266
+ },
+ "all_n": {
+  "map/other": 2574697,
+  "rot/other": 728535,
+  "uns/ovs": 2955,
+  "uns/aw": 77387,
+  "uns/launch": 45014,
+  "uns/other": 1254158,
+  "obs/other": 746404,
+  "clo/turn": 303050,
+  "clo/ovs": 5439,
+  "clo/postturn": 47307,
+  "clo/other": 758963,
+  "aly/other": 425285,
+  "sch/other": 387802
+ },
+ "natural_draw": {
+  "map/other": 34.997,
+  "rot/other": 9.903,
+  "uns/ovs": 0.04,
+  "uns/aw": 1.052,
+  "uns/launch": 0.612,
+  "uns/other": 17.047,
+  "obs/other": 10.145,
+  "clo/turn": 4.119,
+  "clo/ovs": 0.074,
+  "clo/postturn": 0.643,
+  "clo/other": 10.316,
+  "aly/other": 5.781,
+  "sch/other": 5.271
+ },
+ "natural_loss": {
+  "map/other": 24.657,
+  "rot/other": 8.012,
+  "uns/ovs": 0.027,
+  "uns/aw": 1.066,
+  "uns/launch": 0.624,
+  "uns/other": 12.664,
+  "obs/other": 21.324,
+  "clo/turn": 16.606,
+  "clo/ovs": 0.05,
+  "clo/postturn": 0.432,
+  "clo/other": 7.02,
+  "aly/other": 3.976,
+  "sch/other": 3.543
+ },
+ "s12_bucket_top_files": {
+  "map/other": [
+   [
+    "r4_d0.npz",
+    19.5
+   ],
+   [
+    "r4_d2.npz",
+    9.6
+   ],
+   [
+    "c12_d0.npz",
+    9.5
+   ],
+   [
+    "r4_d1.npz",
+    8.8
+   ]
+  ],
+  "rot/other": [
+   [
+    "c11_d0.npz",
+    20.1
+   ],
+   [
+    "c12_d0.npz",
+    16.5
+   ],
+   [
+    "s1_d0.npz",
+    9.4
+   ],
+   [
+    "s1_d2.npz",
+    4.6
+   ]
+  ],
+  "uns/other": [
+   [
+    "c12_u0.npz",
+    30.2
+   ],
+   [
+    "c13_a0.npz",
+    22.9
+   ],
+   [
+    "c12_u1.npz",
+    14.5
+   ],
+   [
+    "c12_d0.npz",
+    7.0
+   ]
+  ],
+  "clo/turn": [
+   [
+    "h15_a.npz",
+    23.6
+   ],
+   [
+    "h15_b.npz",
+    23.4
+   ],
+   [
+    "c10_e0.npz",
+    18.1
+   ],
+   [
+    "c12_d0.npz",
+    8.7
+   ]
+  ],
+  "clo/postturn": [
+   [
+    "h15_a.npz",
+    29.4
+   ],
+   [
+    "h15_b.npz",
+    28.0
+   ],
+   [
+    "c10_e0.npz",
+    12.1
+   ],
+   [
+    "c11_d0.npz",
+    9.6
+   ]
+  ],
+  "clo/other": [
+   [
+    "h15_a.npz",
+    19.7
+   ],
+   [
+    "c10_e0.npz",
+    19.4
+   ],
+   [
+    "h15_b.npz",
+    19.2
+   ],
+   [
+    "c12_d0.npz",
+    9.1
+   ]
+  ],
+  "aly/other": [
+   [
+    "c12_d0.npz",
+    19.3
+   ],
+   [
+    "c11_d0.npz",
+    15.7
+   ],
+   [
+    "s1_d0.npz",
+    9.4
+   ],
+   [
+    "s4_d0.npz",
+    5.1
+   ]
+  ],
+  "sch/other": [
+   [
+    "c12_d0.npz",
+    18.0
+   ],
+   [
+    "c11_d0.npz",
+    17.3
+   ],
+   [
+    "s1_d0.npz",
+    8.9
+   ],
+   [
+    "s4_d0.npz",
+    4.9
+   ]
+  ],
+  "obs/other": [
+   [
+    "c12_d0.npz",
+    23.1
+   ],
+   [
+    "c11_d0.npz",
+    22.5
+   ],
+   [
+    "s3_d0.npz",
+    9.4
+   ],
+   [
+    "s4_d0.npz",
+    5.6
+   ]
+  ],
+  "uns/aw": [
+   [
+    "c13_a0.npz",
+    39.7
+   ],
+   [
+    "c12_u0.npz",
+    23.8
+   ],
+   [
+    "c12_u1.npz",
+    17.6
+   ],
+   [
+    "c12_d0.npz",
+    5.8
+   ]
+  ],
+  "uns/launch": [
+   [
+    "c12_u0.npz",
+    38.2
+   ],
+   [
+    "c12_u1.npz",
+    28.5
+   ],
+   [
+    "c11_d0.npz",
+    13.2
+   ],
+   [
+    "c12_d0.npz",
+    6.8
+   ]
+  ],
+  "uns/ovs": [
+   [
+    "c12_u0.npz",
+    47.5
+   ],
+   [
+    "c11_d0.npz",
+    33.4
+   ],
+   [
+    "c13_a0.npz",
+    8.7
+   ],
+   [
+    "c12_u1.npz",
+    6.7
+   ]
+  ],
+  "clo/ovs": [
+   [
+    "h15_b.npz",
+    48.8
+   ],
+   [
+    "h15_a.npz",
+    45.9
+   ],
+   [
+    "c11_d0.npz",
+    5.0
+   ],
+   [
+    "c12_d0.npz",
+    0.2
+   ]
+  ]
+ },
+ "s12_draw_fam": {
+  "map": 21.37,
+  "rot": 6.72,
+  "uns": 31.93,
+  "obs": 7.5,
+  "clo": 25.21,
+  "aly": 3.81,
+  "sch": 3.45
+ },
+ "s12_loss_fam": {
+  "map": 15.74,
+  "rot": 5.21,
+  "uns": 31.52,
+  "obs": 15.83,
+  "clo": 26.69,
+  "aly": 2.73,
+  "sch": 2.27
+ },
+ "natural_draw_fam": {
+  "map": 35.0,
+  "rot": 9.9,
+  "uns": 18.75,
+  "obs": 10.14,
+  "clo": 15.15,
+  "aly": 5.78,
+  "sch": 5.27
+ },
+ "natural_loss_fam": {
+  "map": 24.66,
+  "rot": 8.01,
+  "uns": 14.38,
+  "obs": 21.32,
+  "clo": 24.11,
+  "aly": 3.98,
+  "sch": 3.54
+ }
+}

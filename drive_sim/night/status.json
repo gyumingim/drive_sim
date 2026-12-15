@@ -1,0 +1,12 @@
+{
+ "started": "2026-12-10 03:56:25",
+ "cycle": 7,
+ "phase": "끝: 최종 평가 완료 (채택 s2)",
+ "eta": "--:--",
+ "log": "night/final_summary.md",
+ "note": "보기: 8850/index.html?cat=final",
+ "phase_started": "05:02:26",
+ "last_update": "2026-12-10 05:02:26",
+ "log_age_s": 19,
+ "pipeline_alive": false
+}

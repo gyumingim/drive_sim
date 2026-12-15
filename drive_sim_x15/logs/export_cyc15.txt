@@ -1,0 +1,4 @@
+clo {'s12': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok'], 's11': ['red', 'red', 'ok', 'fault', 'ok', 'ok', 'ok', 'ok'], 's10': ['ok', 'ok', 'fault', 'ok', 'ok', 'ok', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+uns_aw {'s12': ['ok', 'fault', 'ok', 'ok', 'ok', 'fault', 'ok', 'ok'], 's11': ['fault', 'ok', 'ok', 'ok', 'timeout', 'ok', 'ok', 'ok'], 's10': ['ok', 'fault', 'fault', 'fault', 'fault', 'ok', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rerun mismatches vs final json: {'clo:s12': [], 'clo:s11': [], 'clo:s10': [], 'uns_aw:s12': [], 'uns_aw:s11': [], 'uns_aw:s10': []}
+exported 16

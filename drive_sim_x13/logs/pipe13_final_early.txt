@@ -1,0 +1,4 @@
+[00:54:46] final c13c_s0 done
+[01:08:00] final c13f_s0 done
+[01:22:41] final c13c_s1 done
+[01:22:41] EARLY FINAL DONE

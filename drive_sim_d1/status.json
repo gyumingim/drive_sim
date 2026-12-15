@@ -1,0 +1,7 @@
+{
+ "phase": "B2_done",
+ "detail": "경고: 20 분 동안 파일 변화 없음 (멈춤?) 최근 로그 logs/eval_d1_b2_s33_evalr2.txt",
+ "updated": "2026-12-14 19:53:25",
+ "eta": "",
+ "resume": "cd S/drive_sim_d1 && bash pipe_d1.sh   (S = scratchpad; finished steps are skipped; before e1 ALL_DONE: bash wait_e1.sh)"
+}

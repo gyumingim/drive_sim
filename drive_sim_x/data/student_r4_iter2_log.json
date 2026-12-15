@@ -1,0 +1,39 @@
+{
+ "created": "2026-12-09 19:30:21",
+ "args": {
+  "data": "data/r4_d0.npz,data/r4_d1.npz,data/r4_d2.npz",
+  "out": "data/student_r4_iter2.pt",
+  "init": "data/student_r4_iter1.pt",
+  "epochs": 10,
+  "minutes": 12.5,
+  "bs": 512,
+  "lr": 0.0005,
+  "speed_noise": 0.3,
+  "speed_drop": 0.1,
+  "upweight": 5.0,
+  "max_steps": 2700
+ },
+ "n_train": 1050024,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.21714536472064694,
+   "val_l1": 0.15687464773654938,
+   "val_ade": 0.2721340999007225,
+   "val_fde": 0.4620231658220291,
+   "minutes": 8.38,
+   "steps": 2050
+  },
+  {
+   "epoch": 2,
+   "train_l1": 0.18405810615191093,
+   "val_l1": 0.14932966828346253,
+   "val_ade": 0.25901558846235273,
+   "val_fde": 0.4407413750886917,
+   "minutes": 11.08,
+   "steps": 650
+  }
+ ],
+ "train_minutes": 11.08
+}

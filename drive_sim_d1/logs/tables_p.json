@@ -1,0 +1,408 @@
+{
+ "created": "2026-12-14 03:33:55",
+ "shares": "logs/shares_p.json",
+ "files": [
+  "drive_sim_d1/data/d1_map_e.npz",
+  "drive_sim_d1/data/d1_map_d.npz",
+  "drive_sim_d1/data/d1_scen_e.npz",
+  "drive_sim_d1/data/d1_scen_d.npz",
+  "drive_sim_d1/data/d1_uns_aw.npz",
+  "drive_sim_d1/data/d1_uns_wide.npz",
+  "drive_sim_d1/data/d1_h15.npz",
+  "drive_sim_d1/data/d1_obs_d.npz"
+ ],
+ "bucket_table": [
+  {
+   "bucket": "map/other",
+   "n_train": 652229,
+   "n_val": 35307,
+   "draw": 21.0,
+   "loss": 15.734,
+   "mean_w": 1.039,
+   "passes": 5.28
+  },
+  {
+   "bucket": "rot/other",
+   "n_train": 208865,
+   "n_val": 10863,
+   "draw": 7.0,
+   "loss": 5.001,
+   "mean_w": 0.991,
+   "passes": 5.49
+  },
+  {
+   "bucket": "uns/ovs",
+   "n_train": 1936,
+   "n_val": 79,
+   "draw": 0.15,
+   "loss": 0.132,
+   "mean_w": 1.219,
+   "passes": 12.69
+  },
+  {
+   "bucket": "uns/aw",
+   "n_train": 77892,
+   "n_val": 4449,
+   "draw": 2.5,
+   "loss": 2.596,
+   "mean_w": 1.44,
+   "passes": 5.26
+  },
+  {
+   "bucket": "uns/launch",
+   "n_train": 45838,
+   "n_val": 2518,
+   "draw": 1.5,
+   "loss": 1.51,
+   "mean_w": 1.397,
+   "passes": 5.36
+  },
+  {
+   "bucket": "uns/other",
+   "n_train": 554197,
+   "n_val": 26663,
+   "draw": 27.85,
+   "loss": 25.981,
+   "mean_w": 1.294,
+   "passes": 8.23
+  },
+  {
+   "bucket": "obs/other",
+   "n_train": 238113,
+   "n_val": 14212,
+   "draw": 4.0,
+   "loss": 9.168,
+   "mean_w": 3.179,
+   "passes": 2.75
+  },
+  {
+   "bucket": "clo/turn",
+   "n_train": 206334,
+   "n_val": 12233,
+   "draw": 7.0,
+   "loss": 18.538,
+   "mean_w": 3.673,
+   "passes": 5.56
+  },
+  {
+   "bucket": "clo/ovs",
+   "n_train": 5138,
+   "n_val": 267,
+   "draw": 0.35,
+   "loss": 0.154,
+   "mean_w": 0.612,
+   "passes": 11.16
+  },
+  {
+   "bucket": "clo/postturn",
+   "n_train": 53595,
+   "n_val": 3067,
+   "draw": 1.5,
+   "loss": 0.662,
+   "mean_w": 0.612,
+   "passes": 4.59
+  },
+  {
+   "bucket": "clo/other",
+   "n_train": 459318,
+   "n_val": 25807,
+   "draw": 16.15,
+   "loss": 7.255,
+   "mean_w": 0.623,
+   "passes": 5.76
+  },
+  {
+   "bucket": "aly/other",
+   "n_train": 155233,
+   "n_val": 6236,
+   "draw": 4.0,
+   "loss": 2.947,
+   "mean_w": 1.022,
+   "passes": 4.22
+  },
+  {
+   "bucket": "sch/other",
+   "n_train": 142767,
+   "n_val": 9345,
+   "draw": 3.5,
+   "loss": 2.36,
+   "mean_w": 0.935,
+   "passes": 4.02
+  },
+  {
+   "bucket": "obs/dag",
+   "n_train": 312721,
+   "n_val": 17030,
+   "draw": 3.5,
+   "loss": 7.963,
+   "mean_w": 3.156,
+   "passes": 1.83
+  },
+  {
+   "bucket": "uns/mine",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "rot/mine",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/cf",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "rot/cf",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/pers",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "rot/pers",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "obs/dis",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/dis",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  }
+ ],
+ "family_table": {
+  "map": {
+   "draw": 21.0,
+   "loss": 15.73
+  },
+  "rot": {
+   "draw": 7.0,
+   "loss": 5.0
+  },
+  "uns": {
+   "draw": 32.0,
+   "loss": 30.22
+  },
+  "obs": {
+   "draw": 7.5,
+   "loss": 17.13
+  },
+  "clo": {
+   "draw": 25.0,
+   "loss": 26.61
+  },
+  "aly": {
+   "draw": 4.0,
+   "loss": 2.95
+  },
+  "sch": {
+   "draw": 3.5,
+   "loss": 2.36
+  }
+ },
+ "max_w": 6.0,
+ "file_stats": [
+  {
+   "file": "drive_sim_d1/data/d1_map_e.npz",
+   "tag": "",
+   "n": 462309,
+   "n_keep": 462309,
+   "policy": [],
+   "dropped": {},
+   "created": "2026-12-14 01:51:11",
+   "by_bucket": {
+    "map/other": 462309
+   },
+   "episodes": 3000
+  },
+  {
+   "file": "drive_sim_d1/data/d1_map_d.npz",
+   "tag": "dag",
+   "n": 225227,
+   "n_keep": 225227,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt",
+    "../drive_sim_r2/data/r2_s4.pt",
+    "../drive_sim_r2/data/r2_s5.pt"
+   ],
+   "dropped": {},
+   "created": "2026-12-14 01:58:14",
+   "by_bucket": {
+    "map/other": 225227
+   },
+   "episodes": 1500
+  },
+  {
+   "file": "drive_sim_d1/data/d1_scen_e.npz",
+   "tag": "",
+   "n": 1214829,
+   "n_keep": 1214681,
+   "policy": [],
+   "dropped": {
+    "man_cap": 148
+   },
+   "created": "2026-12-14 01:22:00",
+   "by_bucket": {
+    "rot/other": 137340,
+    "uns/ovs": 723,
+    "uns/aw": 27199,
+    "uns/launch": 22918,
+    "uns/other": 213268,
+    "obs/other": 252325,
+    "clo/turn": 99313,
+    "clo/ovs": 29,
+    "clo/postturn": 26636,
+    "clo/other": 240391,
+    "aly/other": 104752,
+    "sch/other": 89787
+   },
+   "episodes": 8000
+  },
+  {
+   "file": "drive_sim_d1/data/d1_scen_d.npz",
+   "tag": "dag",
+   "n": 753733,
+   "n_keep": 752856,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt",
+    "../drive_sim_r2/data/r2_s4.pt",
+    "../drive_sim_r2/data/r2_s5.pt"
+   ],
+   "dropped": {
+    "man_cap": 877
+   },
+   "created": "2026-12-14 01:41:53",
+   "by_bucket": {
+    "rot/other": 82388,
+    "uns/ovs": 657,
+    "uns/aw": 14333,
+    "uns/launch": 11487,
+    "uns/other": 141139,
+    "clo/turn": 67070,
+    "clo/ovs": 22,
+    "clo/postturn": 16203,
+    "clo/other": 148772,
+    "aly/other": 56717,
+    "sch/other": 62325,
+    "obs/dag": 151743
+   },
+   "episodes": 5000
+  },
+  {
+   "file": "drive_sim_d1/data/d1_uns_aw.npz",
+   "tag": "dag",
+   "n": 147453,
+   "n_keep": 147453,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt",
+    "../drive_sim_r2/data/r2_s4.pt",
+    "../drive_sim_r2/data/r2_s5.pt"
+   ],
+   "dropped": {},
+   "created": "2026-12-14 02:03:43",
+   "by_bucket": {
+    "uns/ovs": 310,
+    "uns/aw": 26129,
+    "uns/launch": 2272,
+    "uns/other": 118742
+   },
+   "episodes": 800
+  },
+  {
+   "file": "drive_sim_d1/data/d1_uns_wide.npz",
+   "tag": "",
+   "n": 134395,
+   "n_keep": 134395,
+   "policy": [],
+   "dropped": {},
+   "created": "2026-12-14 02:06:32",
+   "by_bucket": {
+    "uns/ovs": 325,
+    "uns/aw": 14680,
+    "uns/launch": 11679,
+    "uns/other": 107711
+   },
+   "episodes": 800
+  },
+  {
+   "file": "drive_sim_d1/data/d1_h15.npz",
+   "tag": "dag",
+   "n": 167323,
+   "n_keep": 167323,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt",
+    "../drive_sim_r2/data/r2_s4.pt",
+    "../drive_sim_r2/data/r2_s5.pt"
+   ],
+   "dropped": {
+    "man_cap": 0
+   },
+   "created": "2026-12-14 02:10:23",
+   "by_bucket": {
+    "clo/turn": 52184,
+    "clo/ovs": 5354,
+    "clo/postturn": 13823,
+    "clo/other": 95962
+   },
+   "episodes": 800
+  },
+  {
+   "file": "drive_sim_d1/data/d1_obs_d.npz",
+   "tag": "dag",
+   "n": 178008,
+   "n_keep": 178008,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt",
+    "../drive_sim_r2/data/r2_s4.pt",
+    "../drive_sim_r2/data/r2_s5.pt"
+   ],
+   "dropped": {},
+   "created": "2026-12-14 02:14:11",
+   "by_bucket": {
+    "obs/dag": 178008
+   },
+   "episodes": 1200
+  }
+ ]
+}

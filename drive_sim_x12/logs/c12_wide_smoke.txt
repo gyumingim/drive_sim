@@ -1,0 +1,82 @@
+uns 73000000 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 130, 'avg_speed': 6.89, 'reverse_m': 0.0, 'speeding': 0.0} 0.8s 
+uns 73000001 ok ['무신호 교차로', '일시정지(부도로)', '직진'] {'steps': 335, 'avg_speed': 2.41, 'reverse_m': 0.0, 'speeding': 0.0} 2.2s 
+uns 73000002 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 338, 'avg_speed': 2.33, 'reverse_m': 0.0, 'speeding': 0.0} 3.5s 
+uns 73000003 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 271, 'avg_speed': 3.06, 'reverse_m': 0.0, 'speeding': 0.0} 2.1s 
+uns 73000004 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 368, 'avg_speed': 2.29, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000005 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 168, 'avg_speed': 4.72, 'reverse_m': 0.0, 'speeding': 0.0} 2.0s 
+uns 73000006 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 219, 'avg_speed': 3.95, 'reverse_m': 0.0, 'speeding': 0.0} 2.0s 
+uns 73000007 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 152, 'avg_speed': 5.7, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000008 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 218, 'avg_speed': 3.92, 'reverse_m': 0.0, 'speeding': 0.0} 2.5s 
+uns 73000009 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 267, 'avg_speed': 2.89, 'reverse_m': 0.0, 'speeding': 0.0} 2.0s 
+uns 73000010 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 175, 'avg_speed': 4.85, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000011 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 194, 'avg_speed': 4.19, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000012 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 268, 'avg_speed': 2.65, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000013 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 233, 'avg_speed': 3.67, 'reverse_m': 0.0, 'speeding': 0.0} 1.0s 
+uns 73000014 ok ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 698, 'avg_speed': 1.13, 'reverse_m': 0.0, 'speeding': 0.0} 7.3s 
+uns 73000015 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 430, 'avg_speed': 2.15, 'reverse_m': 0.0, 'speeding': 0.0} 3.6s 
+uns 73000016 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 352, 'avg_speed': 2.45, 'reverse_m': 0.0, 'speeding': 0.0} 1.8s 
+uns 73000017 ok ['무신호 교차로', '일시정지(부도로)', '좌회전'] {'steps': 541, 'avg_speed': 1.68, 'reverse_m': 0.0, 'speeding': 0.0} 3.8s 
+uns 73000018 ok ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 294, 'avg_speed': 2.85, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000019 timeout ['무신호 교차로', '일시정지(부도로)', '좌회전'] {'steps': 1000, 'avg_speed': 0.22, 'reverse_m': 0.0, 'speeding': 0.0} 9.9s {'mode': 'drive', 's': np.float64(41.9), 'v': 0.0, 'route': 'ego arm3->arm2', 'turn_pending': False, 'events': []}
+uns 73000020 ok ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 242, 'avg_speed': 3.85, 'reverse_m': 0.0, 'speeding': 0.0} 1.1s 
+uns 73000021 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 570, 'avg_speed': 1.51, 'reverse_m': 0.0, 'speeding': 0.0} 3.9s 
+uns 73000022 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 310, 'avg_speed': 2.83, 'reverse_m': 0.0, 'speeding': 0.0} 4.1s 
+uns 73000023 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 485, 'avg_speed': 1.59, 'reverse_m': 0.0, 'speeding': 0.0} 3.7s 
+uns 73000024 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 307, 'avg_speed': 3.04, 'reverse_m': 0.0, 'speeding': 0.0} 2.6s 
+uns 73000025 ok ['무신호 교차로', '일시정지(부도로)', '좌회전'] {'steps': 499, 'avg_speed': 1.66, 'reverse_m': 0.0, 'speeding': 0.0} 2.0s 
+uns 73000026 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 550, 'avg_speed': 1.67, 'reverse_m': 0.0, 'speeding': 0.0} 5.4s 
+uns 73000027 ok ['무신호 교차로', '우선도로', '우회전'] {'steps': 193, 'avg_speed': 3.98, 'reverse_m': 0.0, 'speeding': 0.0} 2.2s 
+uns 73000028 timeout ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 1000, 'avg_speed': 0.26, 'reverse_m': 0.0, 'speeding': 0.0} 14.7s {'mode': 'drive', 's': np.float64(54.1), 'v': 0.0, 'route': 'ego arm3->arm0', 'turn_pending': False, 'events': []}
+uns 73000029 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 508, 'avg_speed': 1.63, 'reverse_m': 0.0, 'speeding': 0.0} 5.4s 
+uns 73000030 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 259, 'avg_speed': 3.1, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000031 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 273, 'avg_speed': 2.98, 'reverse_m': 0.0, 'speeding': 0.0} 2.5s 
+uns 73000032 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 679, 'avg_speed': 1.39, 'reverse_m': 0.0, 'speeding': 0.0} 9.4s 
+uns 73000033 timeout ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 1000, 'avg_speed': 0.27, 'reverse_m': 0.0, 'speeding': 0.0} 10.8s {'mode': 'drive', 's': np.float64(48.9), 'v': 0.0, 'route': 'ego arm1->arm2', 'turn_pending': False, 'events': []}
+uns 73000034 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 283, 'avg_speed': 3.3, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000035 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 240, 'avg_speed': 3.39, 'reverse_m': 0.0, 'speeding': 0.0} 1.0s 
+uns 73000036 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 181, 'avg_speed': 5.22, 'reverse_m': 0.0, 'speeding': 0.0} 1.1s 
+uns 73000037 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 410, 'avg_speed': 2.08, 'reverse_m': 0.0, 'speeding': 0.0} 2.6s 
+uns 73000038 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 143, 'avg_speed': 6.25, 'reverse_m': 0.0, 'speeding': 0.0} 0.9s 
+uns 73000039 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 383, 'avg_speed': 2.28, 'reverse_m': 0.0, 'speeding': 0.0} 3.2s 
+uns 73000040 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 129, 'avg_speed': 6.17, 'reverse_m': 0.0, 'speeding': 0.0} 0.8s 
+uns 73000041 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 166, 'avg_speed': 5.58, 'reverse_m': 0.0, 'speeding': 0.0} 0.9s 
+uns 73000042 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 224, 'avg_speed': 3.86, 'reverse_m': 0.0, 'speeding': 0.0} 2.0s 
+uns 73000043 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 324, 'avg_speed': 2.52, 'reverse_m': 0.0, 'speeding': 0.0} 2.7s 
+uns 73000044 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 302, 'avg_speed': 2.77, 'reverse_m': 0.0, 'speeding': 0.0} 1.8s 
+uns 73000045 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 656, 'avg_speed': 1.41, 'reverse_m': 0.0, 'speeding': 0.0} 4.0s 
+uns 73000046 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 293, 'avg_speed': 2.72, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000047 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 560, 'avg_speed': 1.43, 'reverse_m': 0.0, 'speeding': 0.0} 4.4s 
+uns 73000048 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 159, 'avg_speed': 5.99, 'reverse_m': 0.0, 'speeding': 0.0} 0.9s 
+uns 73000049 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 112, 'avg_speed': 7.04, 'reverse_m': 0.0, 'speeding': 0.0} 0.7s 
+uns 73000050 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 391, 'avg_speed': 2.17, 'reverse_m': 0.0, 'speeding': 0.0} 3.7s 
+uns 73000051 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 404, 'avg_speed': 2.37, 'reverse_m': 0.0, 'speeding': 0.0} 4.0s 
+uns 73000052 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 294, 'avg_speed': 2.67, 'reverse_m': 0.0, 'speeding': 0.0} 3.9s 
+uns 73000053 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 526, 'avg_speed': 1.4, 'reverse_m': 0.0, 'speeding': 0.0} 2.5s 
+uns 73000054 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 383, 'avg_speed': 2.05, 'reverse_m': 0.0, 'speeding': 0.0} 3.1s 
+uns 73000055 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 141, 'avg_speed': 5.63, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000056 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 281, 'avg_speed': 2.79, 'reverse_m': 0.0, 'speeding': 0.0} 2.2s 
+uns 73000057 unavoid ['무신호 교차로', '일시정지(부도로)', '직진'] {'steps': 344, 'avg_speed': 1.07, 'reverse_m': 0.0, 'speeding': 0.0} 2.2s {'mode': 'drive', 's': np.float64(59.4), 'v': 0.0, 'route': 'ego arm3->arm1', 'turn_pending': False, 'events': [{'t': 344, 'type': 'collision_ped', 'fault': False, 'why': 'hit while stopped', 'other': None}]}
+uns 73000058 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 143, 'avg_speed': 6.3, 'reverse_m': 0.0, 'speeding': 0.0} 0.7s 
+uns 73000059 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 214, 'avg_speed': 3.77, 'reverse_m': 0.0, 'speeding': 0.0} 1.7s 
+uns 73000060 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 144, 'avg_speed': 5.48, 'reverse_m': 0.0, 'speeding': 0.0} 0.9s 
+uns 73000061 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 365, 'avg_speed': 2.34, 'reverse_m': 0.0, 'speeding': 0.0} 3.5s 
+uns 73000062 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 347, 'avg_speed': 2.57, 'reverse_m': 0.0, 'speeding': 0.0} 3.2s 
+uns 73000063 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 195, 'avg_speed': 4.27, 'reverse_m': 0.0, 'speeding': 0.0} 1.2s 
+uns 73000064 ok ['무신호 교차로', '우선도로', '직진'] {'steps': 122, 'avg_speed': 7.19, 'reverse_m': 0.0, 'speeding': 0.0} 1.6s 
+uns 73000065 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 355, 'avg_speed': 2.24, 'reverse_m': 0.0, 'speeding': 0.0} 2.8s 
+uns 73000066 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 202, 'avg_speed': 4.03, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000067 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 164, 'avg_speed': 4.78, 'reverse_m': 0.0, 'speeding': 0.0} 1.5s 
+uns 73000068 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 337, 'avg_speed': 2.4, 'reverse_m': 0.0, 'speeding': 0.0} 2.6s 
+uns 73000069 ok ['무신호 교차로', '우선도로', '직진'] {'steps': 112, 'avg_speed': 8.62, 'reverse_m': 0.0, 'speeding': 0.0} 0.7s 
+uns 73000070 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 324, 'avg_speed': 2.76, 'reverse_m': 0.0, 'speeding': 0.0} 2.3s 
+uns 73000071 ok ['무신호 교차로', '4방향 일시정지', '우회전'] {'steps': 366, 'avg_speed': 2.44, 'reverse_m': 0.0, 'speeding': 0.0} 1.6s 
+uns 73000072 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 434, 'avg_speed': 1.84, 'reverse_m': 0.0, 'speeding': 0.0} 5.2s 
+uns 73000073 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 125, 'avg_speed': 7.04, 'reverse_m': 0.0, 'speeding': 0.0} 0.9s 
+uns 73000074 ok ['무신호 교차로', '비보호 좌회전', '좌회전'] {'steps': 149, 'avg_speed': 6.26, 'reverse_m': 0.0, 'speeding': 0.0} 1.1s 
+uns 73000075 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 377, 'avg_speed': 2.32, 'reverse_m': 0.0, 'speeding': 0.0} 4.1s 
+uns 73000076 ok ['무신호 교차로', '4방향 일시정지', '직진'] {'steps': 256, 'avg_speed': 3.18, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000077 ok ['무신호 교차로', '4방향 일시정지', '좌회전'] {'steps': 432, 'avg_speed': 1.83, 'reverse_m': 0.0, 'speeding': 0.0} 3.4s 
+uns 73000078 ok ['무신호 교차로', '일시정지(부도로)', '우회전'] {'steps': 293, 'avg_speed': 2.73, 'reverse_m': 0.0, 'speeding': 0.0} 1.4s 
+uns 73000079 ok ['무신호 교차로', '우선도로', '직진'] {'steps': 97, 'avg_speed': 8.57, 'reverse_m': 0.0, 'speeding': 0.0} 0.6s 
+{"uns": {"n": 80, "ok": 76, "outs": {"ok": 76, "timeout": 3, "unavoid": 1}}}
+total 76s

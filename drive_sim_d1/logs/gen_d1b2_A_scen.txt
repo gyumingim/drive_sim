@@ -1,0 +1,26 @@
+200/5000 episodes, 62s
+400/5000 episodes, 122s
+600/5000 episodes, 179s
+800/5000 episodes, 244s
+1000/5000 episodes, 290s
+1200/5000 episodes, 345s
+1400/5000 episodes, 399s
+1600/5000 episodes, 467s
+1800/5000 episodes, 515s
+2000/5000 episodes, 576s
+2200/5000 episodes, 633s
+2400/5000 episodes, 685s
+2600/5000 episodes, 741s
+2800/5000 episodes, 803s
+3000/5000 episodes, 863s
+3200/5000 episodes, 929s
+3400/5000 episodes, 985s
+3600/5000 episodes, 1047s
+3800/5000 episodes, 1098s
+4000/5000 episodes, 1163s
+4200/5000 episodes, 1224s
+4400/5000 episodes, 1289s
+4600/5000 episodes, 1345s
+4800/5000 episodes, 1398s
+5000/5000 episodes, 1461s
+{"samples": 860973, "samples_by_src": {"0": 248061, "1": 347682, "2": 86919, "3": 69286, "4": 58331, "5": 50694}, "driver_metrics_by_src": {"rot": {"n": 1366, "completed": 0.4275, "collision_car": 0.0469, "collision_ped": 0.0, "timeout": 0.4531, "coll_fault": 0.0439, "stuck_cut": 0.4517}, "uns": {"n": 892, "completed": 0.6603, "collision_car": 0.0348, "collision_ped": 0.0011, "timeout": 0.2915, "coll_fault": 0.0348, "stuck_cut": 0.2904}, "aly": {"n": 485, "completed": 0.9526, "collision_car": 0.0474, "collision_ped": 0.0, "timeout": 0.0, "coll_fault": 0.0371, "stuck_cut": 0.0}, "obs": {"n": 491, "completed": 0.9022, "collision_car": 0.0163, "collision_ped": 0.0, "timeout": 0.0815, "coll_fault": 0.0163, "stuck_cut": 0.0815}, "clo": {"n": 437, "completed": 0.9153, "collision_car": 0.0503, "collision_ped": 0.0, "timeout": 0.032, "coll_fault": 0.0503, "stuck_cut": 0.032}, "uny": {"n": 890, "completed": 0.5112, "collision_car": 0.064, "collision_ped": 0.0067, "timeout": 0.3798, "coll_fault": 0.0618, "stuck_cut": 0.3719}, "sch": {"n": 439, "completed": 0.9977, "collision_car": 0.0023, "collision_ped": 0.0, "timeout": 0.0, "coll_fault": 0.0023, "stuck_cut": 0.0}}, "cf": {"tried": 0, "flipped": 0, "by_kind": {"time": [0, 0], "ped": [0, 0], "order": [0, 0]}}, "fut_valid_frac": [0.9509, 0.9101], "seconds": 1465.3}

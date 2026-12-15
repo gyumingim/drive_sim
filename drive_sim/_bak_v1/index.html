@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교차로 주행 시뮬레이터</title>
+<style>
+  :root { --bg:#f3f4f6; --panel:rgba(255,255,255,.92); --fg:#111827; --mut:#6b7280; --line:#d1d5db; --acc:#2563eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0b0f17; --panel:rgba(17,24,39,.9); --fg:#e5e7eb; --mut:#9ca3af; --line:#374151; --acc:#60a5fa; }
+  }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:13px/1.4 system-ui,-apple-system,"Malgun Gothic",sans-serif; overflow:hidden; }
+  #view { position:fixed; inset:0; }
+  .panel { position:fixed; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; backdrop-filter:blur(6px); }
+  #ctl { top:10px; left:10px; width:300px; }
+  #stats { top:10px; right:10px; width:250px; }
+  #bar { left:50%; bottom:12px; transform:translateX(-50%); width:min(760px,calc(100% - 40px)); display:flex; gap:8px; align-items:center; }
+  h1 { font-size:15px; margin:0 0 8px; }
+  label.s { display:block; color:var(--mut); font-size:11px; margin:8px 0 3px; }
+  select, button { font:inherit; color:var(--fg); background:transparent; border:1px solid var(--line); border-radius:6px; padding:4px 8px; cursor:pointer; }
+  select { width:100%; background:var(--panel); }
+  button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .row { display:flex; gap:6px; flex-wrap:wrap; }
+  input[type=range] { flex:1; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  td, th { padding:3px 4px; border-bottom:1px solid var(--line); text-align:right; }
+  td:first-child, th:first-child { text-align:left; color:var(--mut); font-weight:normal; }
+  .tag { display:inline-block; font-size:11px; padding:1px 6px; border-radius:9px; border:1px solid var(--line); margin:2px 3px 0 0; }
+  #flash { position:fixed; inset:0; pointer-events:none; box-shadow: inset 0 0 120px 30px rgba(239,68,68,.85); opacity:0; transition:opacity .15s; }
+  #evt { position:fixed; top:14px; left:50%; transform:translateX(-50%); font-weight:600; color:#fff; background:#dc2626; padding:4px 12px; border-radius:8px; display:none; }
+  #time { min-width:70px; text-align:right; font-variant-numeric:tabular-nums; color:var(--mut); }
+  .mut { color:var(--mut); font-size:11px; }
+  #err { position:fixed; bottom:70px; left:10px; color:#dc2626; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="flash"></div>
+<div id="evt"></div>
+<div id="ctl" class="panel">
+  <h1>교차로 주행 데모</h1>
+  <label class="s">에피소드</label>
+  <select id="ep"></select>
+  <div id="tags"></div>
+  <label class="s">운전자</label>
+  <div class="row">
+    <button id="drvE" class="on">전문가</button>
+    <button id="drvS" disabled title="학생 모델은 아직 학습하지 않음">학생 (미학습)</button>
+  </div>
+  <label class="s">카메라</label>
+  <div class="row">
+    <button id="camTop" class="on">위에서</button>
+    <button id="camChase">뒤에서</button>
+  </div>
+  <div class="mut" style="margin-top:8px">파란 차 = 내 차 · 초록 선 = 계획 경로(4초) · 드래그로 회전</div>
+</div>
+<div id="stats" class="panel">
+  <b>이 에피소드</b>
+  <table id="epm"></table>
+  <div style="height:10px"></div>
+  <b>전체 평가 (100개)</b>
+  <table id="evalt"></table>
+  <div class="mut" id="evnote"></div>
+</div>
+<div id="bar" class="panel">
+  <button id="play">⏸</button>
+  <input id="slider" type="range" min="0" max="0" value="0">
+  <span id="time">0.0s</span>
+  <button class="spd" data-s="0.5">0.5×</button>
+  <button class="spd on" data-s="1">1×</button>
+  <button class="spd" data-s="2">2×</button>
+  <label class="mut"><input type="checkbox" id="loop" checked> 반복</label>
+</div>
+<div id="err"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

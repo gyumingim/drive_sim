@@ -1,0 +1,3 @@
+created 2026-12-11 18:30:21 inputs data/eval_s/{r2_s4,rl_s*,ctl_s*}_evalr1.json (uns family)
+rl arm-only uns faults by r2 outcome on the same seed: {'unavoid': 6, 'ok': 45}
+ctl arm-only uns faults by r2 outcome on the same seed: {'ok': 18, 'timeout': 3, 'unavoid': 1}

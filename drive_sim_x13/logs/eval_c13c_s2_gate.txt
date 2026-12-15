@@ -1,0 +1,6 @@
+200/1000 76s
+400/1000 164s
+600/1000 260s
+800/1000 351s
+1000/1000 379s
+EVAL13 c13c_s2 gate {"clo": {"n": 200, "ok": 182, "fault": 2, "unavoid": 0, "red": 16, "timeout": 0, "off": 0, "turnaround_n": 94, "turnaround_ok": 76, "postturn_viol": 16, "postturn_car_coll": 2, "postturn_car_fault": 2}, "uns_aw": {"n": 100, "ok": 90, "fault": 6, "unavoid": 1, "red": 2, "timeout": 1, "off": 0}, "uns": {"n": 300, "ok": 234, "fault": 12, "unavoid": 18, "red": 0, "timeout": 36, "off": 0}, "rot": {"n": 100, "ok": 91, "fault": 5, "unavoid": 0, "red": 0, "timeout": 2, "off": 2}, "obs": {"n": 100, "ok": 92, "fault": 3, "unavoid": 0, "red": 0, "timeout": 5, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 379s

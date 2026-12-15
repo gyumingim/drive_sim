@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ds1 — 방해물 민감도 시험</title>
+<style>
+body{font-family:system-ui,'Malgun Gothic',sans-serif;max-width:980px;margin:20px auto;padding:0 14px;color:#222;line-height:1.5}
+h1{font-size:1.35em} h2{font-size:1.1em;margin-top:1.4em}
+.box{border:1px solid #ccc;border-radius:8px;padding:10px 14px;background:#fafafa}
+.warn{background:#fff0f0;border-color:#e99;color:#a00}
+pre{background:#111;color:#ddd;padding:10px;border-radius:6px;overflow-x:auto;font-size:12px;white-space:pre-wrap}
+table{border-collapse:collapse;font-size:14px} td,th{border:1px solid #ccc;padding:4px 8px;text-align:right} th:first-child,td:first-child{text-align:left}
+.k{color:#666;width:7em;display:inline-block}
+</style></head><body>
+<h1>ds1 — 운전과 <b>상관없는</b> 차·사람·물체를 넣어도 학생(s1)이 그대로일까?</h1>
+<p>EVAL-R2 장면에 방해물(멀어지는 차, 길가를 걷는 사람, 길 밖에 선 차, 길 밖 물체)을 넣는다. 선생님 답은 그대로여야 하고, 학생 결과가 바뀌면 가짜 단서를 쓰는 것.</p>
+<div id="st" class="box">불러오는 중…</div>
+<div id="warn"></div>
+<h2>최근 로그</h2><pre id="tail"></pre>
+<h2>타당성 점검 (선생님)</h2><div id="val">아직 없음</div>
+<h2>결과 표</h2><div id="res">아직 없음 (평가가 끝나면 나타남)</div>
+<h2>파일</h2>
+<ul>
+<li><a href="decisions.md">decisions.md</a> (결정 기록, 결과 전에 씀)</li>
+<li><a href="RESULT.md">RESULT.md</a> (최종 보고)</li>
+<li><a href="logs/validity.md">logs/validity.md</a> (선생님 점검)</li>
+<li><a href="logs/table_ds1.md">logs/table_ds1.md</a> (결과 표)</li>
+<li><a href="png/">png/</a> (방해물 장면 그림)</li>
+</ul>
+<script>
+const PH={SETUP:'준비',REPRO:'깨끗한 판 재현 확인',VALID:'선생님 점검',S1_DALL:'s1 × D-all',S1_TYPES:'s1 × 종류별',R2_DALL:'r2 × D-all',DONE:'끝',FAILED:'실패'};
+function esc(s){return String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function md2html(t){const L=t.split('\n');let h='',inT=false;for(const l of L){if(l.startsWith('|')){const c=l.split('|').slice(1,-1).map(x=>x.trim());if(c.every(x=>/^-+$/.test(x)))continue;h+=(inT?'':'<table>')+'<tr>'+c.map(x=>'<td>'+esc(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')+'</td>').join('')+'</tr>';inT=true;continue}if(inT){h+='</table>';inT=false}
+if(l.startsWith('# '))h+='<h3>'+esc(l.slice(2))+'</h3>';else if(l.startsWith('## '))h+='<h4>'+esc(l.slice(3))+'</h4>';else if(l.trim())h+='<p>'+esc(l).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')+'</p>'}if(inT)h+='</table>';return h}
+async function load(){
+ try{const s=await (await fetch('status.json?'+Date.now())).json();
+  document.getElementById('st').innerHTML=`<div><span class=k>단계</span><b>${esc(PH[s.phase]||s.phase)}</b> — ${esc(s.detail)}</div><div><span class=k>남은 시간</span>${esc(s.eta||'-')}</div><div><span class=k>갱신</span>${esc(s.updated)}</div><div><span class=k>시작</span>${esc(s.started||'-')}</div><div><span class=k>다시 시작</span><code>${esc(s.resume||'')}</code></div>`;
+  document.getElementById('warn').innerHTML=s.warning?`<div class="box warn">${esc(s.warning)}</div>`:'';
+  document.getElementById('tail').textContent=(s.log_tail||[]).join('\n')||'(없음)';
+ }catch(e){document.getElementById('st').textContent='status.json 읽기 실패: '+e}
+ for(const [id,f] of [['val','logs/validity.md'],['res','logs/table_ds1.md']]){try{const r=await fetch(f+'?'+Date.now());if(r.ok)document.getElementById(id).innerHTML=md2html(await r.text())}catch(e){}}
+}
+load();setInterval(load,30000);
+</script>
+</body></html>

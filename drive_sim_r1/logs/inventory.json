@@ -1,0 +1,3645 @@
+{
+ "created": "2026-12-11 08:59:49",
+ "files": [
+  {
+   "file": "drive_sim/data/r4_d0.npz",
+   "n": 569672,
+   "n_keep": 569672,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "",
+   "dropped": {
+    "ambig": 0,
+    "old_man": 0,
+    "stale_obs": 0,
+    "old_stop": 0
+   },
+   "by_bucket": {
+    "map/other": 569672
+   },
+   "episodes": 3000,
+   "n_train_all": 540879,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 540879,
+     "wsum": 564315.0,
+     "w12sum": 564315.0,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 540879,
+   "phase_counts": {
+    "cruise": 540879,
+    "stop_hold": 0,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim/data/r4_d1.npz",
+   "n": 255531,
+   "n_keep": 255531,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_r4_iter0.pt",
+   "dropped": {
+    "ambig": 0,
+    "old_man": 0,
+    "stale_obs": 0,
+    "old_stop": 0
+   },
+   "by_bucket": {
+    "map/other": 255531
+   },
+   "episodes": 1500,
+   "n_train_all": 243892,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 243892,
+     "wsum": 258428.0,
+     "w12sum": 258428.0,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 243892,
+   "phase_counts": {
+    "cruise": 243892,
+    "stop_hold": 0,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim/data/r4_d2.npz",
+   "n": 276968,
+   "n_keep": 276968,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_r4_iter1.pt",
+   "dropped": {
+    "ambig": 0,
+    "old_man": 0,
+    "stale_obs": 0,
+    "old_stop": 0
+   },
+   "by_bucket": {
+    "map/other": 276968
+   },
+   "episodes": 1500,
+   "n_train_all": 265253,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 265253,
+     "wsum": 280005.0,
+     "w12sum": 280005.0,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 265253,
+   "phase_counts": {
+    "cruise": 265253,
+    "stop_hold": 0,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s1_d0.npz",
+   "n": 504757,
+   "n_keep": 433970,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "",
+   "dropped": {
+    "ambig": 10519,
+    "old_man": 7019,
+    "stale_obs": 48428,
+    "old_stop": 4821
+   },
+   "by_bucket": {
+    "map/other": 165487,
+    "rot/other": 88086,
+    "uns/other": 54497,
+    "clo/turn": 4686,
+    "clo/postturn": 1760,
+    "clo/other": 29793,
+    "aly/other": 47915,
+    "sch/other": 41746
+   },
+   "episodes": 3000,
+   "n_train_all": 479060,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 156471,
+     "wsum": 162955.0,
+     "w12sum": 162955.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 81931,
+     "wsum": 83859.0,
+     "w12sum": 79406.08709999999,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 52145,
+     "wsum": 54689.0,
+     "w12sum": 66600.32009999998,
+     "n_aw_ep": 20027
+    },
+    "clo/turn": {
+     "n": 4535,
+     "wsum": 27210.0,
+     "w12sum": 16657.962,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1704,
+     "wsum": 1704.0,
+     "w12sum": 1043.1887999999997,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 28558,
+     "wsum": 28626.0,
+     "w12sum": 17524.837199999994,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 46454,
+     "wsum": 47486.0,
+     "w12sum": 47353.0392,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 39681,
+     "wsum": 39701.0,
+     "w12sum": 37120.43500000001,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 411479,
+   "phase_counts": {
+    "cruise": 390425,
+    "stop_hold": 16519,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 4535,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s1_d1.npz",
+   "n": 236854,
+   "n_keep": 202113,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s1_iter0.pt",
+   "dropped": {
+    "ambig": 6555,
+    "old_man": 0,
+    "stale_obs": 25977,
+    "old_stop": 2209
+   },
+   "by_bucket": {
+    "map/other": 85016,
+    "rot/other": 36175,
+    "uns/other": 24102,
+    "clo/turn": 3717,
+    "clo/other": 10179,
+    "aly/other": 20755,
+    "sch/other": 22169
+   },
+   "episodes": 1500,
+   "n_train_all": 224631,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 81932,
+     "wsum": 85936.0,
+     "w12sum": 85936.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 34976,
+     "wsum": 68352.0,
+     "w12sum": 64722.5088,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 22495,
+     "wsum": 27739.0,
+     "w12sum": 33687.177599999995,
+     "n_aw_ep": 9792
+    },
+    "clo/turn": {
+     "n": 3560,
+     "wsum": 21360.0,
+     "w12sum": 13076.592000000002,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 9768,
+     "wsum": 10216.0,
+     "w12sum": 6254.235199999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 19093,
+     "wsum": 19997.0,
+     "w12sum": 19941.0084,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 21021,
+     "wsum": 21021.0,
+     "w12sum": 19654.635000000002,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 192845,
+   "phase_counts": {
+    "cruise": 188163,
+    "stop_hold": 1122,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 3560,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s1_d2.npz",
+   "n": 244824,
+   "n_keep": 211890,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s1_iter1.pt",
+   "dropped": {
+    "ambig": 6142,
+    "old_man": 2184,
+    "stale_obs": 21944,
+    "old_stop": 2664
+   },
+   "by_bucket": {
+    "map/other": 83120,
+    "rot/other": 42969,
+    "uns/other": 26890,
+    "clo/turn": 2462,
+    "clo/postturn": 657,
+    "clo/other": 14855,
+    "aly/other": 22011,
+    "sch/other": 18926
+   },
+   "episodes": 1500,
+   "n_train_all": 231678,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 77953,
+     "wsum": 81301.0,
+     "w12sum": 81301.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 40257,
+     "wsum": 64189.0,
+     "w12sum": 60780.564099999996,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 26161,
+     "wsum": 28705.0,
+     "w12sum": 34928.42249999999,
+     "n_aw_ep": 10120
+    },
+    "clo/turn": {
+     "n": 2462,
+     "wsum": 14772.0,
+     "w12sum": 9043.418400000002,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 657,
+     "wsum": 657.0,
+     "w12sum": 402.21539999999993,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 14625,
+     "wsum": 15529.0,
+     "w12sum": 9506.853799999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 20554,
+     "wsum": 20974.0,
+     "w12sum": 20915.2728,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 17987,
+     "wsum": 17987.0,
+     "w12sum": 16817.845,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 200656,
+   "phase_counts": {
+    "cruise": 195635,
+    "stop_hold": 2559,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 2462,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s2_d0.npz",
+   "n": 417831,
+   "n_keep": 291668,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "",
+   "dropped": {
+    "ambig": 8150,
+    "old_man": 14361,
+    "stale_obs": 99442,
+    "old_stop": 4210
+   },
+   "by_bucket": {
+    "map/other": 112880,
+    "rot/other": 38366,
+    "uns/other": 28756,
+    "clo/turn": 9055,
+    "clo/postturn": 3280,
+    "clo/other": 52215,
+    "aly/other": 25194,
+    "sch/other": 21922
+   },
+   "episodes": 2500,
+   "n_train_all": 396607,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 108186,
+     "wsum": 112850.0,
+     "w12sum": 112850.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 34896,
+     "wsum": 35632.0,
+     "w12sum": 33739.9408,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 27480,
+     "wsum": 28868.0,
+     "w12sum": 35154.4137,
+     "n_aw_ep": 11169
+    },
+    "clo/turn": {
+     "n": 8592,
+     "wsum": 51552.0,
+     "w12sum": 31560.134400000006,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 3108,
+     "wsum": 3108.0,
+     "w12sum": 1902.7175999999995,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 49427,
+     "wsum": 49527.0,
+     "w12sum": 30320.429399999994,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 24385,
+     "wsum": 24841.0,
+     "w12sum": 24771.445199999995,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 20761,
+     "wsum": 20777.0,
+     "w12sum": 19426.495000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 276835,
+   "phase_counts": {
+    "cruise": 261863,
+    "stop_hold": 6380,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 8592,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s2_d1.npz",
+   "n": 195396,
+   "n_keep": 144574,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s2_iter0.pt",
+   "dropped": {
+    "ambig": 4180,
+    "old_man": 5227,
+    "stale_obs": 39949,
+    "old_stop": 1466
+   },
+   "by_bucket": {
+    "map/other": 59091,
+    "rot/other": 23008,
+    "uns/other": 14073,
+    "clo/turn": 6302,
+    "clo/postturn": 552,
+    "clo/other": 20570,
+    "aly/other": 12186,
+    "sch/other": 8792
+   },
+   "episodes": 1200,
+   "n_train_all": 184913,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 55496,
+     "wsum": 57540.0,
+     "w12sum": 57540.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 21087,
+     "wsum": 33839.0,
+     "w12sum": 32042.1491,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 12651,
+     "wsum": 14159.0,
+     "w12sum": 17222.778599999998,
+     "n_aw_ep": 4968
+    },
+    "clo/turn": {
+     "n": 6302,
+     "wsum": 37812.0,
+     "w12sum": 23148.506400000002,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 552,
+     "wsum": 552.0,
+     "w12sum": 337.9344,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 19871,
+     "wsum": 20235.0,
+     "w12sum": 12387.866999999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12186,
+     "wsum": 12334.0,
+     "w12sum": 12299.464799999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8212,
+     "wsum": 8212.0,
+     "w12sum": 7678.220000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 136357,
+   "phase_counts": {
+    "cruise": 128567,
+    "stop_hold": 1488,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 6302,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s2_d2.npz",
+   "n": 195242,
+   "n_keep": 128202,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s2_iter1.pt",
+   "dropped": {
+    "ambig": 1980,
+    "old_man": 5366,
+    "stale_obs": 58395,
+    "old_stop": 1299
+   },
+   "by_bucket": {
+    "map/other": 56114,
+    "rot/other": 14455,
+    "uns/other": 15234,
+    "clo/turn": 4674,
+    "clo/other": 16007,
+    "aly/other": 11269,
+    "sch/other": 10449
+   },
+   "episodes": 1200,
+   "n_train_all": 186326,
+   "in_s12": true,
+   "stale_obs": true,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 54312,
+     "wsum": 57508.0,
+     "w12sum": 57508.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 13457,
+     "wsum": 13885.0,
+     "w12sum": 13147.706499999998,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 13933,
+     "wsum": 15321.0,
+     "w12sum": 18641.9754,
+     "n_aw_ep": 5725
+    },
+    "clo/turn": {
+     "n": 4620,
+     "wsum": 27720.0,
+     "w12sum": 16970.184,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 15421,
+     "wsum": 15421.0,
+     "w12sum": 9440.736199999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 11021,
+     "wsum": 11221.0,
+     "w12sum": 11189.581199999999,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 10114,
+     "wsum": 10114.0,
+     "w12sum": 9456.590000000004,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 122878,
+   "phase_counts": {
+    "cruise": 118126,
+    "stop_hold": 132,
+    "stop_done_go": 0,
+    "lane_borrow": 0,
+    "turn_approach": 4620,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s3_d0.npz",
+   "n": 420522,
+   "n_keep": 394631,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "",
+   "dropped": {
+    "ambig": 7511,
+    "old_man": 13750,
+    "old_stop": 4630
+   },
+   "by_bucket": {
+    "map/other": 112525,
+    "rot/other": 42264,
+    "uns/other": 31681,
+    "obs/other": 96258,
+    "clo/turn": 9196,
+    "clo/postturn": 3350,
+    "clo/other": 54700,
+    "aly/other": 24193,
+    "sch/other": 20464
+   },
+   "episodes": 2500,
+   "n_train_all": 399781,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 107300,
+     "wsum": 111872.0,
+     "w12sum": 111872.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 38808,
+     "wsum": 39692.0,
+     "w12sum": 37584.3548,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 29820,
+     "wsum": 31372.0,
+     "w12sum": 38202.6648,
+     "n_aw_ep": 10882
+    },
+    "obs/other": {
+     "n": 91696,
+     "wsum": 283926.0,
+     "w12sum": 269445.774,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 8858,
+     "wsum": 53148.0,
+     "w12sum": 32537.2056,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 3219,
+     "wsum": 3219.0,
+     "w12sum": 1970.6717999999996,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 52491,
+     "wsum": 52583.0,
+     "w12sum": 32191.312599999997,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 23384,
+     "wsum": 23888.0,
+     "w12sum": 23821.113599999997,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 19433,
+     "wsum": 19441.0,
+     "w12sum": 18177.335000000006,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 375009,
+   "phase_counts": {
+    "cruise": 319436,
+    "stop_hold": 8513,
+    "stop_done_go": 0,
+    "lane_borrow": 38202,
+    "turn_approach": 8858,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s3_d1.npz",
+   "n": 209020,
+   "n_keep": 185731,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s3_iter0.pt",
+   "dropped": {
+    "ambig": 4921,
+    "old_man": 16518,
+    "old_stop": 1850
+   },
+   "by_bucket": {
+    "map/other": 51635,
+    "rot/other": 24575,
+    "uns/other": 13807,
+    "obs/other": 45403,
+    "clo/turn": 4637,
+    "clo/postturn": 1000,
+    "clo/other": 21328,
+    "aly/other": 12140,
+    "sch/other": 11206
+   },
+   "episodes": 1200,
+   "n_train_all": 198300,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 49396,
+     "wsum": 51760.0,
+     "w12sum": 51760.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 24260,
+     "wsum": 33184.0,
+     "w12sum": 31421.929599999996,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 12932,
+     "wsum": 13520.0,
+     "w12sum": 16465.636499999997,
+     "n_aw_ep": 7128
+    },
+    "obs/other": {
+     "n": 43924,
+     "wsum": 139134.0,
+     "w12sum": 132038.16600000003,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4136,
+     "wsum": 24816.0,
+     "w12sum": 15192.355200000004,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 905,
+     "wsum": 905.0,
+     "w12sum": 554.0409999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 19590,
+     "wsum": 19622.0,
+     "w12sum": 12012.588399999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 11530,
+     "wsum": 12074.0,
+     "w12sum": 12040.1928,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 10622,
+     "wsum": 10622.0,
+     "w12sum": 9931.570000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 177295,
+   "phase_counts": {
+    "cruise": 151629,
+    "stop_hold": 4092,
+    "stop_done_go": 0,
+    "lane_borrow": 17438,
+    "turn_approach": 4136,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x/data/s3_d2.npz",
+   "n": 232423,
+   "n_keep": 173256,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s3_iter1.pt",
+   "dropped": {
+    "ambig": 2556,
+    "old_man": 55343,
+    "old_stop": 1268
+   },
+   "by_bucket": {
+    "map/other": 55236,
+    "rot/other": 19010,
+    "uns/other": 16218,
+    "obs/other": 40109,
+    "clo/turn": 5124,
+    "clo/postturn": 19,
+    "clo/other": 17333,
+    "aly/other": 11295,
+    "sch/other": 8912
+   },
+   "episodes": 1200,
+   "n_train_all": 220964,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": true,
+   "train_buckets": {
+    "map/other": {
+     "n": 51053,
+     "wsum": 52841.0,
+     "w12sum": 52841.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 18091,
+     "wsum": 19983.0,
+     "w12sum": 18921.9027,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 15096,
+     "wsum": 16516.0,
+     "w12sum": 20097.804900000003,
+     "n_aw_ep": 7177
+    },
+    "obs/other": {
+     "n": 37900,
+     "wsum": 119161.0,
+     "w12sum": 113083.789,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4954,
+     "wsum": 29724.0,
+     "w12sum": 18197.032800000004,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 19,
+     "wsum": 19.0,
+     "w12sum": 11.631799999999998,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 16660,
+     "wsum": 16776.0,
+     "w12sum": 10270.267199999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 11175,
+     "wsum": 11379.0,
+     "w12sum": 11347.138799999999,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8912,
+     "wsum": 8912.0,
+     "w12sum": 8332.720000000001,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 163860,
+   "phase_counts": {
+    "cruise": 142280,
+    "stop_hold": 385,
+    "stop_done_go": 0,
+    "lane_borrow": 16241,
+    "turn_approach": 4954,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x5/data/s4_d0.npz",
+   "n": 420149,
+   "n_keep": 404770,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "",
+   "dropped": {
+    "ambig": 9450,
+    "man_cap": 0,
+    "old_stop": 5929
+   },
+   "by_bucket": {
+    "map/other": 114105,
+    "rot/other": 42596,
+    "uns/other": 31667,
+    "obs/other": 59075,
+    "clo/turn": 32419,
+    "clo/postturn": 4703,
+    "clo/other": 71814,
+    "aly/other": 25908,
+    "sch/other": 22483
+   },
+   "episodes": 2500,
+   "n_train_all": 398936,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 109402,
+     "wsum": 114290.0,
+     "w12sum": 114290.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 40105,
+     "wsum": 41037.0,
+     "w12sum": 38857.9353,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 30699,
+     "wsum": 32423.0,
+     "w12sum": 39479.6652,
+     "n_aw_ep": 12359
+    },
+    "obs/other": {
+     "n": 54702,
+     "wsum": 173334.0,
+     "w12sum": 164493.96600000001,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 30471,
+     "wsum": 182826.0,
+     "w12sum": 111926.07720000003,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 4420,
+     "wsum": 4420.0,
+     "w12sum": 2705.924,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 67535,
+     "wsum": 67651.0,
+     "w12sum": 41415.9422,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 24950,
+     "wsum": 25486.0,
+     "w12sum": 25414.639199999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 21896,
+     "wsum": 21912.0,
+     "w12sum": 20487.720000000005,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 384180,
+   "phase_counts": {
+    "cruise": 322434,
+    "stop_hold": 7687,
+    "stop_done_go": 0,
+    "lane_borrow": 23588,
+    "turn_approach": 12102,
+    "turn_reverse": 5603,
+    "turn_forward": 11056,
+    "turn_cusp": 1710
+   }
+  },
+  {
+   "file": "drive_sim_x5/data/s4_d1.npz",
+   "n": 178910,
+   "n_keep": 174649,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s4_iter0.pt",
+   "dropped": {
+    "ambig": 2751,
+    "man_cap": 0,
+    "old_stop": 1510
+   },
+   "by_bucket": {
+    "map/other": 55283,
+    "rot/other": 21029,
+    "uns/other": 13823,
+    "obs/other": 26515,
+    "clo/turn": 12650,
+    "clo/postturn": 587,
+    "clo/other": 24977,
+    "aly/other": 8279,
+    "sch/other": 11506
+   },
+   "episodes": 1200,
+   "n_train_all": 170206,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 53061,
+     "wsum": 55357.0,
+     "w12sum": 55357.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 20416,
+     "wsum": 24020.0,
+     "w12sum": 22744.538,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 11934,
+     "wsum": 13218.0,
+     "w12sum": 16081.0857,
+     "n_aw_ep": 5535
+    },
+    "obs/other": {
+     "n": 25352,
+     "wsum": 80751.0,
+     "w12sum": 76632.699,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 12056,
+     "wsum": 72336.0,
+     "w12sum": 44284.09920000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 568,
+     "wsum": 568.0,
+     "w12sum": 347.7296,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 23829,
+     "wsum": 23837.0,
+     "w12sum": 14593.011399999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 8177,
+     "wsum": 8321.0,
+     "w12sum": 8297.701199999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 10785,
+     "wsum": 10785.0,
+     "w12sum": 10083.975000000002,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 166178,
+   "phase_counts": {
+    "cruise": 140657,
+    "stop_hold": 2394,
+    "stop_done_go": 0,
+    "lane_borrow": 11071,
+    "turn_approach": 6259,
+    "turn_reverse": 1382,
+    "turn_forward": 3523,
+    "turn_cusp": 892
+   }
+  },
+  {
+   "file": "drive_sim_x5/data/s4_d2.npz",
+   "n": 186879,
+   "n_keep": 181326,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s4_iter1.pt",
+   "dropped": {
+    "ambig": 3423,
+    "man_cap": 0,
+    "old_stop": 2130
+   },
+   "by_bucket": {
+    "map/other": 53221,
+    "rot/other": 18867,
+    "uns/other": 15970,
+    "obs/other": 28838,
+    "clo/turn": 12282,
+    "clo/postturn": 1460,
+    "clo/other": 28932,
+    "aly/other": 11158,
+    "sch/other": 10598
+   },
+   "episodes": 1200,
+   "n_train_all": 177590,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 50723,
+     "wsum": 52667.0,
+     "w12sum": 52667.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 17748,
+     "wsum": 22392.0,
+     "w12sum": 21202.984800000002,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 15861,
+     "wsum": 17133.0,
+     "w12sum": 20853.362699999998,
+     "n_aw_ep": 6932
+    },
+    "obs/other": {
+     "n": 27120,
+     "wsum": 80535.0,
+     "w12sum": 76427.71500000001,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 11529,
+     "wsum": 69174.0,
+     "w12sum": 42348.32280000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1364,
+     "wsum": 1364.0,
+     "w12sum": 835.0407999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 27363,
+     "wsum": 27439.0,
+     "w12sum": 16798.155799999993,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 10749,
+     "wsum": 11157.0,
+     "w12sum": 11125.7604,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 10147,
+     "wsum": 10147.0,
+     "w12sum": 9487.445000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 172604,
+   "phase_counts": {
+    "cruise": 149763,
+    "stop_hold": 641,
+    "stop_done_go": 0,
+    "lane_borrow": 10671,
+    "turn_approach": 4903,
+    "turn_reverse": 2168,
+    "turn_forward": 3991,
+    "turn_cusp": 467
+   }
+  },
+  {
+   "file": "drive_sim_x6/data/s5_d1.npz",
+   "n": 199816,
+   "n_keep": 188581,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/init_s4_iter1.pt",
+   "dropped": {
+    "ambig": 8342,
+    "man_cap": 0,
+    "old_stop": 2893
+   },
+   "by_bucket": {
+    "map/other": 32334,
+    "rot/other": 21397,
+    "uns/other": 47841,
+    "obs/other": 44152,
+    "clo/turn": 4473,
+    "clo/postturn": 476,
+    "clo/other": 9805,
+    "aly/other": 14492,
+    "sch/other": 13611
+   },
+   "episodes": 1200,
+   "n_train_all": 190118,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 31061,
+     "wsum": 32145.0,
+     "w12sum": 32145.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 18982,
+     "wsum": 21966.0,
+     "w12sum": 20799.6054,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 46768,
+     "wsum": 50336.0,
+     "w12sum": 61270.256399999984,
+     "n_aw_ep": 18911
+    },
+    "obs/other": {
+     "n": 41969,
+     "wsum": 115846.0,
+     "w12sum": 109937.854,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4473,
+     "wsum": 26838.0,
+     "w12sum": 16430.223600000005,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 476,
+     "wsum": 476.0,
+     "w12sum": 291.4072,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 9412,
+     "wsum": 9412.0,
+     "w12sum": 5762.026399999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12572,
+     "wsum": 12992.0,
+     "w12sum": 12955.622399999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 13495,
+     "wsum": 13495.0,
+     "w12sum": 12617.825000000006,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 179208,
+   "phase_counts": {
+    "cruise": 158294,
+    "stop_hold": 1696,
+    "stop_done_go": 0,
+    "lane_borrow": 14745,
+    "turn_approach": 1820,
+    "turn_reverse": 865,
+    "turn_forward": 1582,
+    "turn_cusp": 206
+   }
+  },
+  {
+   "file": "drive_sim_x6/data/s5_d2.npz",
+   "n": 259985,
+   "n_keep": 179933,
+   "label": "wps",
+   "has_sdone": false,
+   "policy": "data/student_s5_iter1.pt",
+   "dropped": {
+    "ambig": 77700,
+    "man_cap": 0,
+    "old_stop": 2352
+   },
+   "by_bucket": {
+    "map/other": 35409,
+    "rot/other": 23270,
+    "uns/other": 47515,
+    "obs/other": 33529,
+    "clo/turn": 4743,
+    "clo/postturn": 521,
+    "clo/other": 8739,
+    "aly/other": 12614,
+    "sch/other": 13593
+   },
+   "episodes": 1199,
+   "n_train_all": 247737,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 33451,
+     "wsum": 35559.0,
+     "w12sum": 35559.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 21509,
+     "wsum": 26193.0,
+     "w12sum": 24802.1517,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 45603,
+     "wsum": 50323.0,
+     "w12sum": 61227.19469999999,
+     "n_aw_ep": 17367
+    },
+    "obs/other": {
+     "n": 31831,
+     "wsum": 102666.0,
+     "w12sum": 97430.034,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4619,
+     "wsum": 27714.0,
+     "w12sum": 16966.510800000004,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 502,
+     "wsum": 502.0,
+     "w12sum": 307.32439999999997,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 8467,
+     "wsum": 8503.0,
+     "w12sum": 5205.536599999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 11883,
+     "wsum": 12187.0,
+     "w12sum": 12152.8764,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 13148,
+     "wsum": 13148.0,
+     "w12sum": 12293.380000000005,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 171013,
+   "phase_counts": {
+    "cruise": 151472,
+    "stop_hold": 835,
+    "stop_done_go": 0,
+    "lane_borrow": 14087,
+    "turn_approach": 1973,
+    "turn_reverse": 768,
+    "turn_forward": 1476,
+    "turn_cusp": 402
+   }
+  },
+  {
+   "file": "drive_sim_x7/data/s6_d0.npz",
+   "n": 115298,
+   "n_keep": 106138,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "",
+   "dropped": {
+    "old_stop": 9160
+   },
+   "by_bucket": {
+    "uns/aw": 8899,
+    "uns/launch": 2750,
+    "uns/other": 94489
+   },
+   "episodes": 600,
+   "n_train_all": 108507,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "uns/aw": {
+     "n": 8589,
+     "wsum": 9981.0,
+     "w12sum": 12132.9549,
+     "n_aw_ep": 8589
+    },
+    "uns/launch": {
+     "n": 2621,
+     "wsum": 3533.0,
+     "w12sum": 4284.8277,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 88516,
+     "wsum": 93024.0,
+     "w12sum": 113280.45209999998,
+     "n_aw_ep": 37416
+    }
+   },
+   "n_train_keep": 99726,
+   "phase_counts": {
+    "cruise": 83324,
+    "stop_hold": 0,
+    "stop_done_go": 16402,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x7/data/s6_d1.npz",
+   "n": 214425,
+   "n_keep": 193535,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "../drive_sim_x/data/student_s2.pt",
+   "dropped": {
+    "man_cap": 12966,
+    "old_stop": 7924
+   },
+   "by_bucket": {
+    "map/other": 31742,
+    "rot/other": 25981,
+    "uns/aw": 4501,
+    "uns/launch": 2740,
+    "uns/other": 51980,
+    "obs/other": 37722,
+    "clo/turn": 6231,
+    "clo/postturn": 95,
+    "clo/other": 7338,
+    "aly/other": 12948,
+    "sch/other": 12257
+   },
+   "episodes": 1200,
+   "n_train_all": 205684,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 30458,
+     "wsum": 31538.0,
+     "w12sum": 31538.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 24979,
+     "wsum": 40239.0,
+     "w12sum": 38102.30909999999,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 4454,
+     "wsum": 10366.0,
+     "w12sum": 12495.4464,
+     "n_aw_ep": 4454
+    },
+    "uns/launch": {
+     "n": 2682,
+     "wsum": 7974.0,
+     "w12sum": 9594.4851,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 49844,
+     "wsum": 51876.0,
+     "w12sum": 63183.650399999984,
+     "n_aw_ep": 23343
+    },
+    "obs/other": {
+     "n": 36235,
+     "wsum": 99681.0,
+     "w12sum": 94597.269,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 6026,
+     "wsum": 36156.0,
+     "w12sum": 22134.703200000007,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 76,
+     "wsum": 76.0,
+     "w12sum": 46.5272,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 6743,
+     "wsum": 6743.0,
+     "w12sum": 4128.064599999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12348,
+     "wsum": 12544.0,
+     "w12sum": 12508.876799999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 11567,
+     "wsum": 11571.0,
+     "w12sum": 10818.885000000006,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 185412,
+   "phase_counts": {
+    "cruise": 156985,
+    "stop_hold": 1928,
+    "stop_done_go": 7851,
+    "lane_borrow": 12622,
+    "turn_approach": 1526,
+    "turn_reverse": 2084,
+    "turn_forward": 2266,
+    "turn_cusp": 150
+   }
+  },
+  {
+   "file": "drive_sim_x7/data/s6_d2.npz",
+   "n": 209939,
+   "n_keep": 191460,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/student_s6_iter1.pt",
+   "dropped": {
+    "man_cap": 1938,
+    "old_stop": 16541
+   },
+   "by_bucket": {
+    "map/other": 34066,
+    "rot/other": 23940,
+    "uns/aw": 6790,
+    "uns/launch": 2647,
+    "uns/other": 56680,
+    "obs/other": 29987,
+    "clo/turn": 3959,
+    "clo/postturn": 300,
+    "clo/other": 7551,
+    "aly/other": 12230,
+    "sch/other": 13310
+   },
+   "episodes": 1199,
+   "n_train_all": 200282,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 32284,
+     "wsum": 33492.0,
+     "w12sum": 33492.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 22016,
+     "wsum": 26208.0,
+     "w12sum": 24816.355199999998,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 6775,
+     "wsum": 25255.0,
+     "w12sum": 30346.7295,
+     "n_aw_ep": 6775
+    },
+    "uns/launch": {
+     "n": 2627,
+     "wsum": 5623.0,
+     "w12sum": 6783.0942,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 55083,
+     "wsum": 70575.0,
+     "w12sum": 85657.86899999998,
+     "n_aw_ep": 22664
+    },
+    "obs/other": {
+     "n": 28789,
+     "wsum": 93235.0,
+     "w12sum": 88480.015,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 3541,
+     "wsum": 21246.0,
+     "w12sum": 13006.801200000004,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 258,
+     "wsum": 258.0,
+     "w12sum": 157.94759999999997,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 6725,
+     "wsum": 6757.0,
+     "w12sum": 4136.635399999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 11819,
+     "wsum": 12163.0,
+     "w12sum": 12128.943599999999,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 12610,
+     "wsum": 12610.0,
+     "w12sum": 11790.350000000002,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 182527,
+   "phase_counts": {
+    "cruise": 150193,
+    "stop_hold": 564,
+    "stop_done_go": 15367,
+    "lane_borrow": 12862,
+    "turn_approach": 1138,
+    "turn_reverse": 0,
+    "turn_forward": 2274,
+    "turn_cusp": 129
+   }
+  },
+  {
+   "file": "drive_sim_x7/data/s6_d3.npz",
+   "n": 194946,
+   "n_keep": 188670,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/student_s6_iter2.pt",
+   "dropped": {
+    "man_cap": 932,
+    "old_stop": 5344
+   },
+   "by_bucket": {
+    "map/other": 33045,
+    "rot/other": 23385,
+    "uns/aw": 2460,
+    "uns/launch": 1905,
+    "uns/other": 51788,
+    "obs/other": 39358,
+    "clo/turn": 2215,
+    "clo/other": 6010,
+    "aly/other": 14240,
+    "sch/other": 14264
+   },
+   "episodes": 1200,
+   "n_train_all": 185632,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 31184,
+     "wsum": 32196.0,
+     "w12sum": 32196.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 22083,
+     "wsum": 25207.0,
+     "w12sum": 23868.508299999998,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 2433,
+     "wsum": 4917.0,
+     "w12sum": 5934.6468,
+     "n_aw_ep": 2433
+    },
+    "uns/launch": {
+     "n": 1874,
+     "wsum": 2462.0,
+     "w12sum": 2987.0403,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 49859,
+     "wsum": 53267.0,
+     "w12sum": 64846.63229999998,
+     "n_aw_ep": 18361
+    },
+    "obs/other": {
+     "n": 37808,
+     "wsum": 112232.0,
+     "w12sum": 106508.168,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 2060,
+     "wsum": 12360.0,
+     "w12sum": 7566.792000000001,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 5544,
+     "wsum": 5552.0,
+     "w12sum": 3398.9343999999996,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 13244,
+     "wsum": 13560.0,
+     "w12sum": 13522.032,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 13681,
+     "wsum": 13681.0,
+     "w12sum": 12791.735000000006,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 179770,
+   "phase_counts": {
+    "cruise": 154772,
+    "stop_hold": 1697,
+    "stop_done_go": 6389,
+    "lane_borrow": 14852,
+    "turn_approach": 1235,
+    "turn_reverse": 21,
+    "turn_forward": 785,
+    "turn_cusp": 19
+   }
+  },
+  {
+   "file": "drive_sim_x8/data/s7_d0.npz",
+   "n": 169461,
+   "n_keep": 164856,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 4605
+   },
+   "by_bucket": {
+    "map/other": 29229,
+    "rot/other": 19403,
+    "uns/aw": 2882,
+    "uns/launch": 1110,
+    "uns/other": 34346,
+    "obs/other": 15730,
+    "clo/turn": 11897,
+    "clo/postturn": 1683,
+    "clo/other": 26360,
+    "aly/other": 13157,
+    "sch/other": 9059
+   },
+   "episodes": 1000,
+   "n_train_all": 161352,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 27910,
+     "wsum": 29118.0,
+     "w12sum": 29118.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 19403,
+     "wsum": 19823.0,
+     "w12sum": 18770.3987,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 2718,
+     "wsum": 3202.0,
+     "w12sum": 3891.4832999999994,
+     "n_aw_ep": 2718
+    },
+    "uns/launch": {
+     "n": 1079,
+     "wsum": 1355.0,
+     "w12sum": 1645.089,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 33063,
+     "wsum": 34603.0,
+     "w12sum": 42141.2142,
+     "n_aw_ep": 13611
+    },
+    "obs/other": {
+     "n": 14993,
+     "wsum": 43798.0,
+     "w12sum": 41564.301999999996,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 10949,
+     "wsum": 65694.0,
+     "w12sum": 40217.86680000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1552,
+     "wsum": 1552.0,
+     "w12sum": 950.1343999999997,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 24769,
+     "wsum": 25321.0,
+     "w12sum": 15501.516199999995,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12269,
+     "wsum": 12457.0,
+     "w12sum": 12422.120399999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8367,
+     "wsum": 8375.0,
+     "w12sum": 7830.625000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 157072,
+   "phase_counts": {
+    "cruise": 128179,
+    "stop_hold": 3682,
+    "stop_done_go": 8533,
+    "lane_borrow": 5729,
+    "turn_approach": 4244,
+    "turn_reverse": 2007,
+    "turn_forward": 4047,
+    "turn_cusp": 651
+   }
+  },
+  {
+   "file": "drive_sim_x8/data/s7s0_d1.npz",
+   "n": 154193,
+   "n_keep": 148388,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/s7s0_iter0.pt",
+   "dropped": {
+    "man_cap": 1020,
+    "old_stop": 4785
+   },
+   "by_bucket": {
+    "map/other": 31196,
+    "rot/other": 16983,
+    "uns/aw": 1354,
+    "uns/launch": 1359,
+    "uns/other": 25947,
+    "obs/other": 22918,
+    "clo/turn": 9316,
+    "clo/postturn": 343,
+    "clo/other": 17502,
+    "aly/other": 11039,
+    "sch/other": 10431
+   },
+   "episodes": 999,
+   "n_train_all": 146811,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 29932,
+     "wsum": 31848.0,
+     "w12sum": 31848.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 15917,
+     "wsum": 18873.0,
+     "w12sum": 17870.843699999998,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 1138,
+     "wsum": 1954.0,
+     "w12sum": 2362.4526,
+     "n_aw_ep": 1138
+    },
+    "uns/launch": {
+     "n": 1359,
+     "wsum": 3331.0,
+     "w12sum": 4013.5674,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 24223,
+     "wsum": 26255.0,
+     "w12sum": 31954.213499999998,
+     "n_aw_ep": 10886
+    },
+    "obs/other": {
+     "n": 21381,
+     "wsum": 70595.0,
+     "w12sum": 66994.655,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9116,
+     "wsum": 54696.0,
+     "w12sum": 33484.8912,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 343,
+     "wsum": 343.0,
+     "w12sum": 209.98459999999997,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 16875,
+     "wsum": 17227.0,
+     "w12sum": 10546.369399999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 10916,
+     "wsum": 11136.0,
+     "w12sum": 11104.8192,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 9956,
+     "wsum": 9960.0,
+     "w12sum": 9312.600000000006,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 141156,
+   "phase_counts": {
+    "cruise": 117996,
+    "stop_hold": 711,
+    "stop_done_go": 3539,
+    "lane_borrow": 9794,
+    "turn_approach": 4569,
+    "turn_reverse": 1175,
+    "turn_forward": 2659,
+    "turn_cusp": 713
+   }
+  },
+  {
+   "file": "drive_sim_x8/data/s7s0_d2.npz",
+   "n": 155186,
+   "n_keep": 150304,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/s7s0_iter1.pt",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 4882
+   },
+   "by_bucket": {
+    "map/other": 27975,
+    "rot/other": 18375,
+    "uns/aw": 1011,
+    "uns/launch": 678,
+    "uns/other": 24559,
+    "obs/other": 24027,
+    "clo/turn": 9597,
+    "clo/postturn": 1113,
+    "clo/other": 21716,
+    "aly/other": 12722,
+    "sch/other": 8531
+   },
+   "episodes": 1000,
+   "n_train_all": 146409,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 25957,
+     "wsum": 27373.0,
+     "w12sum": 27373.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 17098,
+     "wsum": 18278.0,
+     "w12sum": 17307.4382,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 950,
+     "wsum": 1442.0,
+     "w12sum": 1746.0303000000001,
+     "n_aw_ep": 950
+    },
+    "uns/launch": {
+     "n": 608,
+     "wsum": 880.0,
+     "w12sum": 1066.206,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 23169,
+     "wsum": 24341.0,
+     "w12sum": 29641.556399999994,
+     "n_aw_ep": 10710
+    },
+    "obs/other": {
+     "n": 23011,
+     "wsum": 75034.0,
+     "w12sum": 71207.266,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9087,
+     "wsum": 54522.0,
+     "w12sum": 33378.36840000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1056,
+     "wsum": 1056.0,
+     "w12sum": 646.4831999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 20712,
+     "wsum": 21520.0,
+     "w12sum": 13174.543999999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12223,
+     "wsum": 12499.0,
+     "w12sum": 12464.002799999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 7950,
+     "wsum": 7950.0,
+     "w12sum": 7433.250000000004,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 141821,
+   "phase_counts": {
+    "cruise": 117257,
+    "stop_hold": 591,
+    "stop_done_go": 4487,
+    "lane_borrow": 10399,
+    "turn_approach": 3261,
+    "turn_reverse": 1616,
+    "turn_forward": 3151,
+    "turn_cusp": 1059
+   }
+  },
+  {
+   "file": "drive_sim_x8/data/s7s1_d1.npz",
+   "n": 140031,
+   "n_keep": 137481,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/s7s1_iter0.pt",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 2550
+   },
+   "by_bucket": {
+    "map/other": 28219,
+    "rot/other": 16354,
+    "uns/aw": 817,
+    "uns/launch": 816,
+    "uns/other": 22828,
+    "obs/other": 25128,
+    "clo/turn": 6166,
+    "clo/postturn": 19,
+    "clo/other": 14960,
+    "aly/other": 11068,
+    "sch/other": 11106
+   },
+   "episodes": 1000,
+   "n_train_all": 133499,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 27474,
+     "wsum": 28654.0,
+     "w12sum": 28654.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 15778,
+     "wsum": 18022.0,
+     "w12sum": 17065.031799999997,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 736,
+     "wsum": 1308.0,
+     "w12sum": 1580.8077,
+     "n_aw_ep": 736
+    },
+    "uns/launch": {
+     "n": 809,
+     "wsum": 2665.0,
+     "w12sum": 3204.5205,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 21465,
+     "wsum": 22193.0,
+     "w12sum": 27033.848699999995,
+     "n_aw_ep": 9466
+    },
+    "obs/other": {
+     "n": 24148,
+     "wsum": 81769.0,
+     "w12sum": 77598.781,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 5778,
+     "wsum": 34668.0,
+     "w12sum": 21223.749600000003,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 14040,
+     "wsum": 14040.0,
+     "w12sum": 8595.287999999997,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 10609,
+     "wsum": 10809.0,
+     "w12sum": 10778.734799999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 10295,
+     "wsum": 10299.0,
+     "w12sum": 9629.565000000002,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 131132,
+   "phase_counts": {
+    "cruise": 109811,
+    "stop_hold": 2078,
+    "stop_done_go": 1948,
+    "lane_borrow": 11517,
+    "turn_approach": 3721,
+    "turn_reverse": 284,
+    "turn_forward": 1474,
+    "turn_cusp": 299
+   }
+  },
+  {
+   "file": "drive_sim_x8/data/s7s1_d2.npz",
+   "n": 159391,
+   "n_keep": 153283,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/s7s1_iter1.pt",
+   "dropped": {
+    "man_cap": 13,
+    "old_stop": 6095
+   },
+   "by_bucket": {
+    "map/other": 29785,
+    "rot/other": 15426,
+    "uns/aw": 949,
+    "uns/launch": 1362,
+    "uns/other": 25139,
+    "obs/other": 28944,
+    "clo/turn": 10465,
+    "clo/postturn": 1056,
+    "clo/other": 20793,
+    "aly/other": 10705,
+    "sch/other": 8659
+   },
+   "episodes": 999,
+   "n_train_all": 152442,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 28613,
+     "wsum": 29825.0,
+     "w12sum": 29825.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 15039,
+     "wsum": 15539.0,
+     "w12sum": 14713.879099999996,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 949,
+     "wsum": 1321.0,
+     "w12sum": 1601.3784000000003,
+     "n_aw_ep": 949
+    },
+    "uns/launch": {
+     "n": 1322,
+     "wsum": 4238.0,
+     "w12sum": 5096.807699999999,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 24381,
+     "wsum": 26041.0,
+     "w12sum": 31702.157399999996,
+     "n_aw_ep": 10051
+    },
+    "obs/other": {
+     "n": 27445,
+     "wsum": 89468.0,
+     "w12sum": 84905.13200000001,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9777,
+     "wsum": 58662.0,
+     "w12sum": 35912.87640000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 999,
+     "wsum": 999.0,
+     "w12sum": 611.5877999999998,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 19612,
+     "wsum": 19856.0,
+     "w12sum": 12155.8432,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 9819,
+     "wsum": 10011.0,
+     "w12sum": 9982.9692,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8549,
+     "wsum": 8553.0,
+     "w12sum": 7997.055000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 146505,
+   "phase_counts": {
+    "cruise": 119686,
+    "stop_hold": 671,
+    "stop_done_go": 3996,
+    "lane_borrow": 12375,
+    "turn_approach": 3702,
+    "turn_reverse": 1815,
+    "turn_forward": 3182,
+    "turn_cusp": 1078
+   }
+  },
+  {
+   "file": "drive_sim_x9/data/s8s0_d1.npz",
+   "n": 157938,
+   "n_keep": 152903,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "../drive_sim_x8/data/student_s7.pt",
+   "dropped": {
+    "man_cap": 42,
+    "old_stop": 4993
+   },
+   "by_bucket": {
+    "map/other": 26856,
+    "rot/other": 17445,
+    "uns/aw": 1406,
+    "uns/launch": 1024,
+    "uns/other": 25661,
+    "obs/other": 26118,
+    "clo/turn": 12131,
+    "clo/postturn": 1187,
+    "clo/other": 23812,
+    "aly/other": 8864,
+    "sch/other": 8399
+   },
+   "episodes": 999,
+   "n_train_all": 148361,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 24049,
+     "wsum": 25173.0,
+     "w12sum": 25173.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 17245,
+     "wsum": 19653.0,
+     "w12sum": 18609.4257,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 1361,
+     "wsum": 1841.0,
+     "w12sum": 2232.6548999999995,
+     "n_aw_ep": 1361
+    },
+    "uns/launch": {
+     "n": 1024,
+     "wsum": 1644.0,
+     "w12sum": 1989.2241000000001,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 24952,
+     "wsum": 29984.0,
+     "w12sum": 36428.616599999994,
+     "n_aw_ep": 12002
+    },
+    "obs/other": {
+     "n": 24205,
+     "wsum": 80478.0,
+     "w12sum": 76373.622,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 11111,
+     "wsum": 66666.0,
+     "w12sum": 40812.925200000005,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1072,
+     "wsum": 1072.0,
+     "w12sum": 656.2783999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 22234,
+     "wsum": 22650.0,
+     "w12sum": 13866.329999999996,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 8370,
+     "wsum": 8618.0,
+     "w12sum": 8593.869599999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 7937,
+     "wsum": 7941.0,
+     "w12sum": 7424.835000000004,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 143560,
+   "phase_counts": {
+    "cruise": 114876,
+    "stop_hold": 1327,
+    "stop_done_go": 4997,
+    "lane_borrow": 11249,
+    "turn_approach": 4392,
+    "turn_reverse": 2101,
+    "turn_forward": 3474,
+    "turn_cusp": 1144
+   }
+  },
+  {
+   "file": "drive_sim_x9/data/s8s1_d1.npz",
+   "n": 158114,
+   "n_keep": 153039,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "../drive_sim_x8/data/student_s7.pt",
+   "dropped": {
+    "man_cap": 42,
+    "old_stop": 5033
+   },
+   "by_bucket": {
+    "map/other": 27890,
+    "rot/other": 18972,
+    "uns/aw": 777,
+    "uns/launch": 819,
+    "uns/other": 26427,
+    "obs/other": 26454,
+    "clo/turn": 9361,
+    "clo/postturn": 1063,
+    "clo/other": 20857,
+    "aly/other": 10314,
+    "sch/other": 10105
+   },
+   "episodes": 1000,
+   "n_train_all": 150001,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 27066,
+     "wsum": 28290.0,
+     "w12sum": 28290.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 17468,
+     "wsum": 20256.0,
+     "w12sum": 19180.4064,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 743,
+     "wsum": 1095.0,
+     "w12sum": 1326.3795,
+     "n_aw_ep": 743
+    },
+    "uns/launch": {
+     "n": 748,
+     "wsum": 1548.0,
+     "w12sum": 1867.9572,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 25127,
+     "wsum": 26619.0,
+     "w12sum": 32410.650599999997,
+     "n_aw_ep": 9197
+    },
+    "obs/other": {
+     "n": 24722,
+     "wsum": 76419.0,
+     "w12sum": 72521.631,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 8964,
+     "wsum": 53784.0,
+     "w12sum": 32926.56480000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1025,
+     "wsum": 1025.0,
+     "w12sum": 627.5049999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 19970,
+     "wsum": 20338.0,
+     "w12sum": 12450.9236,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 10063,
+     "wsum": 10327.0,
+     "w12sum": 10298.0844,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 9401,
+     "wsum": 9405.0,
+     "w12sum": 8793.675000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 145297,
+   "phase_counts": {
+    "cruise": 122196,
+    "stop_hold": 720,
+    "stop_done_go": 3112,
+    "lane_borrow": 10305,
+    "turn_approach": 3523,
+    "turn_reverse": 1612,
+    "turn_forward": 2853,
+    "turn_cusp": 976
+   }
+  },
+  {
+   "file": "drive_sim_x10/data/c10_d0.npz",
+   "n": 156269,
+   "n_keep": 150072,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "../drive_sim_x9/data/s8s0.pt",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 6197
+   },
+   "by_bucket": {
+    "map/other": 27637,
+    "rot/other": 13439,
+    "uns/aw": 1027,
+    "uns/launch": 902,
+    "uns/other": 25521,
+    "obs/other": 28398,
+    "clo/turn": 10342,
+    "clo/postturn": 1106,
+    "clo/other": 22623,
+    "aly/other": 9959,
+    "sch/other": 9118
+   },
+   "episodes": 1000,
+   "n_train_all": 147919,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 26907,
+     "wsum": 29007.0,
+     "w12sum": 29007.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 13001,
+     "wsum": 16249.0,
+     "w12sum": 15386.1781,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 1022,
+     "wsum": 1486.0,
+     "w12sum": 1800.3234000000002,
+     "n_aw_ep": 1022
+    },
+    "uns/launch": {
+     "n": 791,
+     "wsum": 935.0,
+     "w12sum": 1136.2694999999999,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 24348,
+     "wsum": 25756.0,
+     "w12sum": 31360.724399999996,
+     "n_aw_ep": 11313
+    },
+    "obs/other": {
+     "n": 26705,
+     "wsum": 85162.0,
+     "w12sum": 80818.73800000001,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9491,
+     "wsum": 56946.0,
+     "w12sum": 34862.34120000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 1010,
+     "wsum": 1010.0,
+     "w12sum": 618.3219999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 21296,
+     "wsum": 21532.0,
+     "w12sum": 13181.890399999998,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 9260,
+     "wsum": 9372.0,
+     "w12sum": 9345.7584,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8668,
+     "wsum": 8668.0,
+     "w12sum": 8104.580000000004,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 142499,
+   "phase_counts": {
+    "cruise": 115524,
+    "stop_hold": 1767,
+    "stop_done_go": 4032,
+    "lane_borrow": 11685,
+    "turn_approach": 3925,
+    "turn_reverse": 1827,
+    "turn_forward": 2818,
+    "turn_cusp": 921
+   }
+  },
+  {
+   "file": "drive_sim_x10/data/c10_d1.npz",
+   "n": 159150,
+   "n_keep": 153298,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "../drive_sim_x9/data/s8s0.pt",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 5852
+   },
+   "by_bucket": {
+    "map/other": 29172,
+    "rot/other": 20224,
+    "uns/aw": 1576,
+    "uns/launch": 781,
+    "uns/other": 24165,
+    "obs/other": 24764,
+    "clo/turn": 10652,
+    "clo/postturn": 1038,
+    "clo/other": 21965,
+    "aly/other": 10230,
+    "sch/other": 8731
+   },
+   "episodes": 1000,
+   "n_train_all": 151078,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 28958,
+     "wsum": 30690.0,
+     "w12sum": 30690.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 19524,
+     "wsum": 25736.0,
+     "w12sum": 24369.418399999995,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 1412,
+     "wsum": 2340.0,
+     "w12sum": 2830.3019999999997,
+     "n_aw_ep": 1412
+    },
+    "uns/launch": {
+     "n": 754,
+     "wsum": 982.0,
+     "w12sum": 1191.5733,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 22579,
+     "wsum": 23907.0,
+     "w12sum": 29108.8683,
+     "n_aw_ep": 10633
+    },
+    "obs/other": {
+     "n": 23655,
+     "wsum": 75989.0,
+     "w12sum": 72113.56100000002,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9843,
+     "wsum": 59058.0,
+     "w12sum": 36155.307600000015,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 944,
+     "wsum": 944.0,
+     "w12sum": 577.9168,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 20458,
+     "wsum": 20718.0,
+     "w12sum": 12683.559599999997,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 9490,
+     "wsum": 9746.0,
+     "w12sum": 9718.711200000002,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 7930,
+     "wsum": 7930.0,
+     "w12sum": 7414.550000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 145547,
+   "phase_counts": {
+    "cruise": 119069,
+    "stop_hold": 1520,
+    "stop_done_go": 4661,
+    "lane_borrow": 10454,
+    "turn_approach": 3940,
+    "turn_reverse": 1996,
+    "turn_forward": 2879,
+    "turn_cusp": 1028
+   }
+  },
+  {
+   "file": "drive_sim_x10/data/c10_e0.npz",
+   "n": 72721,
+   "n_keep": 69916,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 2805
+   },
+   "by_bucket": {
+    "clo/turn": 20097,
+    "clo/postturn": 2873,
+    "clo/other": 46946
+   },
+   "episodes": 500,
+   "n_train_all": 69692,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "clo/turn": {
+     "n": 19294,
+     "wsum": 115764.0,
+     "w12sum": 70870.72080000001,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 2759,
+     "wsum": 2759.0,
+     "w12sum": 1689.0597999999998,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 44939,
+     "wsum": 45867.0,
+     "w12sum": 28079.77739999999,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 66992,
+   "phase_counts": {
+    "cruise": 43119,
+    "stop_hold": 0,
+    "stop_done_go": 4579,
+    "lane_borrow": 0,
+    "turn_approach": 7571,
+    "turn_reverse": 3601,
+    "turn_forward": 7018,
+    "turn_cusp": 1104
+   }
+  },
+  {
+   "file": "drive_sim_x11/data/c11_d0.npz",
+   "n": 161109,
+   "n_keep": 161101,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s9.pt",
+   "dropped": {
+    "man_cap": 8
+   },
+   "by_bucket": {
+    "map/other": 28342,
+    "rot/other": 20093,
+    "uns/ovs": 875,
+    "uns/aw": 2145,
+    "uns/launch": 3138,
+    "uns/other": 28938,
+    "obs/other": 26135,
+    "clo/turn": 8939,
+    "clo/ovs": 287,
+    "clo/postturn": 2345,
+    "clo/other": 21984,
+    "aly/other": 8828,
+    "sch/other": 9052
+   },
+   "episodes": 1000,
+   "n_train_all": 153263,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 27277,
+     "wsum": 29025.0,
+     "w12sum": 29025.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 19699,
+     "wsum": 20515.0,
+     "w12sum": 19425.6535,
+     "n_aw_ep": 0
+    },
+    "uns/ovs": {
+     "n": 850,
+     "wsum": 850.0,
+     "w12sum": 1036.0649999999998,
+     "n_aw_ep": 137
+    },
+    "uns/aw": {
+     "n": 2029,
+     "wsum": 2397.0,
+     "w12sum": 2913.0093,
+     "n_aw_ep": 2029
+    },
+    "uns/launch": {
+     "n": 3004,
+     "wsum": 3548.0,
+     "w12sum": 4311.8052,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 27060,
+     "wsum": 29372.0,
+     "w12sum": 35746.9098,
+     "n_aw_ep": 10616
+    },
+    "obs/other": {
+     "n": 24531,
+     "wsum": 78045.0,
+     "w12sum": 74064.70500000002,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 8353,
+     "wsum": 50118.0,
+     "w12sum": 30682.239600000004,
+     "n_aw_ep": 0
+    },
+    "clo/ovs": {
+     "n": 274,
+     "wsum": 274.0,
+     "w12sum": 167.7428,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 2197,
+     "wsum": 2197.0,
+     "w12sum": 1345.0033999999998,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 20570,
+     "wsum": 20850.0,
+     "w12sum": 12764.369999999997,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 8711,
+     "wsum": 8907.0,
+     "w12sum": 8882.060399999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 8700,
+     "wsum": 8700.0,
+     "w12sum": 8134.500000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 153255,
+   "phase_counts": {
+    "cruise": 124491,
+    "stop_hold": 3970,
+    "stop_done_go": 5751,
+    "lane_borrow": 10690,
+    "turn_approach": 3381,
+    "turn_reverse": 1482,
+    "turn_forward": 2949,
+    "turn_cusp": 541
+   }
+  },
+  {
+   "file": "drive_sim_x11/data/c11_x1.npz",
+   "n": 160041,
+   "n_keep": 156822,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "data/student_s9.pt",
+   "dropped": {
+    "man_cap": 0,
+    "old_stop": 3219
+   },
+   "by_bucket": {
+    "map/other": 56152,
+    "rot/other": 23353,
+    "uns/aw": 1090,
+    "uns/launch": 552,
+    "uns/other": 19388,
+    "obs/other": 14934,
+    "clo/turn": 4533,
+    "clo/postturn": 604,
+    "clo/other": 10461,
+    "aly/other": 12809,
+    "sch/other": 12946
+   },
+   "episodes": 1000,
+   "n_train_all": 152520,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 53693,
+     "wsum": 59253.0,
+     "w12sum": 59253.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 22246,
+     "wsum": 22726.0,
+     "w12sum": 21519.2494,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 981,
+     "wsum": 1341.0,
+     "w12sum": 1626.0399000000004,
+     "n_aw_ep": 981
+    },
+    "uns/launch": {
+     "n": 520,
+     "wsum": 744.0,
+     "w12sum": 901.5696,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 18664,
+     "wsum": 20288.0,
+     "w12sum": 24690.676199999998,
+     "n_aw_ep": 9553
+    },
+    "obs/other": {
+     "n": 13893,
+     "wsum": 43748.0,
+     "w12sum": 41516.852,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4380,
+     "wsum": 26280.0,
+     "w12sum": 16088.616000000002,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 585,
+     "wsum": 585.0,
+     "w12sum": 358.13699999999994,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 9904,
+     "wsum": 10036.0,
+     "w12sum": 6144.039199999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 12432,
+     "wsum": 12632.0,
+     "w12sum": 12596.630399999998,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 12143,
+     "wsum": 12143.0,
+     "w12sum": 11353.705000000005,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 149441,
+   "phase_counts": {
+    "cruise": 134085,
+    "stop_hold": 1553,
+    "stop_done_go": 3464,
+    "lane_borrow": 5959,
+    "turn_approach": 1759,
+    "turn_reverse": 751,
+    "turn_forward": 1551,
+    "turn_cusp": 319
+   }
+  },
+  {
+   "file": "drive_sim_x11/data/c11_x2.npz",
+   "n": 171139,
+   "n_keep": 167971,
+   "label": "wps",
+   "has_sdone": true,
+   "policy": "",
+   "dropped": {
+    "man_cap": 474,
+    "old_stop": 2694
+   },
+   "by_bucket": {
+    "map/other": 56032,
+    "rot/other": 25107,
+    "uns/aw": 1648,
+    "uns/launch": 409,
+    "uns/other": 21236,
+    "obs/other": 17112,
+    "clo/turn": 4833,
+    "clo/postturn": 664,
+    "clo/other": 10081,
+    "aly/other": 15308,
+    "sch/other": 15541
+   },
+   "episodes": 1000,
+   "n_train_all": 163337,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 53688,
+     "wsum": 56296.0,
+     "w12sum": 56296.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 24421,
+     "wsum": 25033.0,
+     "w12sum": 23703.7477,
+     "n_aw_ep": 0
+    },
+    "uns/aw": {
+     "n": 1602,
+     "wsum": 1874.0,
+     "w12sum": 2277.7925999999998,
+     "n_aw_ep": 1602
+    },
+    "uns/launch": {
+     "n": 386,
+     "wsum": 530.0,
+     "w12sum": 642.615,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 19839,
+     "wsum": 20831.0,
+     "w12sum": 25367.469899999996,
+     "n_aw_ep": 8463
+    },
+    "obs/other": {
+     "n": 15131,
+     "wsum": 50931.0,
+     "w12sum": 48333.519,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 4833,
+     "wsum": 28998.0,
+     "w12sum": 17752.575600000004,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 664,
+     "wsum": 664.0,
+     "w12sum": 406.5007999999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 9921,
+     "wsum": 10177.0,
+     "w12sum": 6230.359399999999,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 14925,
+     "wsum": 15197.0,
+     "w12sum": 15154.448399999997,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 14822,
+     "wsum": 14826.0,
+     "w12sum": 13862.310000000005,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 160232,
+   "phase_counts": {
+    "cruise": 140556,
+    "stop_hold": 3136,
+    "stop_done_go": 4583,
+    "lane_borrow": 7124,
+    "turn_approach": 1838,
+    "turn_reverse": 975,
+    "turn_forward": 1757,
+    "turn_cusp": 263
+   }
+  },
+  {
+   "file": "drive_sim_x12/data/c12_d0.npz",
+   "n": 161640,
+   "n_keep": 161640,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s10.pt",
+   "dropped": {
+    "man_cap": 0
+   },
+   "by_bucket": {
+    "map/other": 30439,
+    "rot/other": 17026,
+    "uns/ovs": 93,
+    "uns/aw": 2356,
+    "uns/launch": 1592,
+    "uns/other": 28664,
+    "obs/other": 26391,
+    "clo/turn": 9840,
+    "clo/ovs": 10,
+    "clo/postturn": 2327,
+    "clo/other": 22180,
+    "aly/other": 10905,
+    "sch/other": 9817
+   },
+   "episodes": 1000,
+   "n_train_all": 154835,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "map/other": {
+     "n": 29426,
+     "wsum": 30718.0,
+     "w12sum": 30718.0,
+     "n_aw_ep": 0
+    },
+    "rot/other": {
+     "n": 16095,
+     "wsum": 16735.0,
+     "w12sum": 15846.371499999997,
+     "n_aw_ep": 0
+    },
+    "uns/ovs": {
+     "n": 93,
+     "wsum": 93.0,
+     "w12sum": 113.35770000000001,
+     "n_aw_ep": 9
+    },
+    "uns/aw": {
+     "n": 2318,
+     "wsum": 2626.0,
+     "w12sum": 3193.5549,
+     "n_aw_ep": 2318
+    },
+    "uns/launch": {
+     "n": 1538,
+     "wsum": 1718.0,
+     "w12sum": 2089.8176999999996,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 27882,
+     "wsum": 29518.0,
+     "w12sum": 35940.8397,
+     "n_aw_ep": 12504
+    },
+    "obs/other": {
+     "n": 25258,
+     "wsum": 82955.0,
+     "w12sum": 78724.29500000001,
+     "n_aw_ep": 0
+    },
+    "clo/turn": {
+     "n": 9239,
+     "wsum": 55434.0,
+     "w12sum": 33936.694800000005,
+     "n_aw_ep": 0
+    },
+    "clo/ovs": {
+     "n": 10,
+     "wsum": 10.0,
+     "w12sum": 6.121999999999999,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 2196,
+     "wsum": 2196.0,
+     "w12sum": 1344.3912,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 21094,
+     "wsum": 21342.0,
+     "w12sum": 13065.572399999997,
+     "n_aw_ep": 0
+    },
+    "aly/other": {
+     "n": 10674,
+     "wsum": 10990.0,
+     "w12sum": 10959.228,
+     "n_aw_ep": 0
+    },
+    "sch/other": {
+     "n": 9012,
+     "wsum": 9012.0,
+     "w12sum": 8426.220000000003,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 154835,
+   "phase_counts": {
+    "cruise": 125421,
+    "stop_hold": 2366,
+    "stop_done_go": 6300,
+    "lane_borrow": 11509,
+    "turn_approach": 3657,
+    "turn_reverse": 1629,
+    "turn_forward": 3176,
+    "turn_cusp": 777
+   }
+  },
+  {
+   "file": "drive_sim_x12/data/c12_u0.npz",
+   "n": 149266,
+   "n_keep": 149266,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s10.pt",
+   "dropped": {},
+   "by_bucket": {
+    "uns/ovs": 1217,
+    "uns/aw": 9875,
+    "uns/launch": 9773,
+    "uns/other": 128401
+   },
+   "episodes": 800,
+   "n_train_all": 140084,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "uns/ovs": {
+     "n": 1209,
+     "wsum": 1209.0,
+     "w12sum": 1473.6500999999998,
+     "n_aw_ep": 36
+    },
+    "uns/aw": {
+     "n": 9438,
+     "wsum": 10650.0,
+     "w12sum": 12952.6515,
+     "n_aw_ep": 9438
+    },
+    "uns/launch": {
+     "n": 8667,
+     "wsum": 10183.0,
+     "w12sum": 12376.243199999999,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 120770,
+     "wsum": 147850.0,
+     "w12sum": 179574.60000000003,
+     "n_aw_ep": 50630
+    }
+   },
+   "n_train_keep": 140084,
+   "phase_counts": {
+    "cruise": 120351,
+    "stop_hold": 4667,
+    "stop_done_go": 15066,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x12/data/c12_u1.npz",
+   "n": 75332,
+   "n_keep": 75332,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "",
+   "dropped": {},
+   "by_bucket": {
+    "uns/ovs": 171,
+    "uns/aw": 7397,
+    "uns/launch": 6671,
+    "uns/other": 61093
+   },
+   "episodes": 400,
+   "n_train_all": 71604,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "uns/ovs": {
+     "n": 171,
+     "wsum": 171.0,
+     "w12sum": 208.43189999999998,
+     "n_aw_ep": 5
+    },
+    "uns/aw": {
+     "n": 6991,
+     "wsum": 7859.0,
+     "w12sum": 9558.8286,
+     "n_aw_ep": 6991
+    },
+    "uns/launch": {
+     "n": 6475,
+     "wsum": 7163.0,
+     "w12sum": 8714.7267,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 57967,
+     "wsum": 60763.0,
+     "w12sum": 73997.9652,
+     "n_aw_ep": 23634
+    }
+   },
+   "n_train_keep": 71604,
+   "phase_counts": {
+    "cruise": 55860,
+    "stop_hold": 6122,
+    "stop_done_go": 9622,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x13/data/c13_a0.npz",
+   "n": 114920,
+   "n_keep": 114920,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s10.pt",
+   "dropped": {},
+   "by_bucket": {
+    "uns/ovs": 221,
+    "uns/aw": 16614,
+    "uns/launch": 1519,
+    "uns/other": 96566
+   },
+   "episodes": 600,
+   "n_train_all": 109076,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "uns/ovs": {
+     "n": 221,
+     "wsum": 221.0,
+     "w12sum": 269.3768999999999,
+     "n_aw_ep": 20
+    },
+    "uns/aw": {
+     "n": 15724,
+     "wsum": 17820.0,
+     "w12sum": 21671.280000000002,
+     "n_aw_ep": 15724
+    },
+    "uns/launch": {
+     "n": 1485,
+     "wsum": 1785.0,
+     "w12sum": 2168.649,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 91646,
+     "wsum": 110302.0,
+     "w12sum": 134006.35979999998,
+     "n_aw_ep": 77550
+    }
+   },
+   "n_train_keep": 109076,
+   "phase_counts": {
+    "cruise": 94604,
+    "stop_hold": 2601,
+    "stop_done_go": 11871,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x13/data/p0_fresh.npz",
+   "n": 73256,
+   "n_keep": 73256,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s10.pt",
+   "dropped": {},
+   "by_bucket": {
+    "uns/ovs": 413,
+    "uns/aw": 5309,
+    "uns/launch": 4827,
+    "uns/other": 62707
+   },
+   "episodes": 400,
+   "n_train_all": 70219,
+   "in_s12": false,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "uns/ovs": {
+     "n": 411,
+     "wsum": 411.0,
+     "w12sum": 500.96789999999993,
+     "n_aw_ep": 18
+    },
+    "uns/aw": {
+     "n": 5024,
+     "wsum": 5616.0,
+     "w12sum": 6831.3564,
+     "n_aw_ep": 5024
+    },
+    "uns/launch": {
+     "n": 4641,
+     "wsum": 5481.0,
+     "w12sum": 6660.9459,
+     "n_aw_ep": 0
+    },
+    "uns/other": {
+     "n": 60143,
+     "wsum": 64931.0,
+     "w12sum": 79031.2794,
+     "n_aw_ep": 24768
+    }
+   },
+   "n_train_keep": 70219,
+   "phase_counts": {
+    "cruise": 59382,
+    "stop_hold": 1994,
+    "stop_done_go": 8843,
+    "lane_borrow": 0,
+    "turn_approach": 0,
+    "turn_reverse": 0,
+    "turn_forward": 0,
+    "turn_cusp": 0
+   }
+  },
+  {
+   "file": "drive_sim_x15/data/h15_a.npz",
+   "n": 83749,
+   "n_keep": 83749,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/student_s10.pt",
+   "dropped": {
+    "man_cap": 0
+   },
+   "by_bucket": {
+    "clo/turn": 26147,
+    "clo/ovs": 2624,
+    "clo/postturn": 6951,
+    "clo/other": 48027
+   },
+   "episodes": 400,
+   "n_train_all": 80165,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "clo/turn": {
+     "n": 25121,
+     "wsum": 150726.0,
+     "w12sum": 92274.4572,
+     "n_aw_ep": 0
+    },
+    "clo/ovs": {
+     "n": 2499,
+     "wsum": 2499.0,
+     "w12sum": 1529.8878,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 6696,
+     "wsum": 6696.0,
+     "w12sum": 4099.291199999998,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 45849,
+     "wsum": 46869.0,
+     "w12sum": 28693.20179999999,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 80165,
+   "phase_counts": {
+    "cruise": 44718,
+    "stop_hold": 4079,
+    "stop_done_go": 6247,
+    "lane_borrow": 0,
+    "turn_approach": 9927,
+    "turn_reverse": 4283,
+    "turn_forward": 8790,
+    "turn_cusp": 2121
+   }
+  },
+  {
+   "file": "drive_sim_x15/data/h15_b.npz",
+   "n": 83000,
+   "n_keep": 83000,
+   "label": "wps_fix11",
+   "has_sdone": true,
+   "policy": "data/c14f_s2.pt",
+   "dropped": {
+    "man_cap": 0
+   },
+   "by_bucket": {
+    "clo/turn": 26177,
+    "clo/ovs": 2793,
+    "clo/postturn": 6701,
+    "clo/other": 47329
+   },
+   "episodes": 400,
+   "n_train_all": 78648,
+   "in_s12": true,
+   "stale_obs": false,
+   "old_man": false,
+   "train_buckets": {
+    "clo/turn": {
+     "n": 24920,
+     "wsum": 149520.0,
+     "w12sum": 91536.14400000001,
+     "n_aw_ep": 0
+    },
+    "clo/ovs": {
+     "n": 2656,
+     "wsum": 2656.0,
+     "w12sum": 1626.0031999999997,
+     "n_aw_ep": 0
+    },
+    "clo/postturn": {
+     "n": 6381,
+     "wsum": 6381.0,
+     "w12sum": 3906.448199999999,
+     "n_aw_ep": 0
+    },
+    "clo/other": {
+     "n": 44691,
+     "wsum": 45859.0,
+     "w12sum": 28074.87979999999,
+     "n_aw_ep": 0
+    }
+   },
+   "n_train_keep": 78648,
+   "phase_counts": {
+    "cruise": 44400,
+    "stop_hold": 4144,
+    "stop_done_go": 5184,
+    "lane_borrow": 0,
+    "turn_approach": 9739,
+    "turn_reverse": 4454,
+    "turn_forward": 8436,
+    "turn_cusp": 2291
+   }
+  }
+ ],
+ "buckets": [
+  "map/other",
+  "rot/other",
+  "uns/ovs",
+  "uns/aw",
+  "uns/launch",
+  "uns/other",
+  "obs/other",
+  "clo/turn",
+  "clo/ovs",
+  "clo/postturn",
+  "clo/other",
+  "aly/other",
+  "sch/other"
+ ]
+}

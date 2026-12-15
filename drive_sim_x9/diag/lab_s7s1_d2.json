@@ -1,0 +1,22 @@
+{
+ "file": "../drive_sim_x8/data/s7s1_d2.npz",
+ "created": "2026-12-10 12:41:28",
+ "man_samples": 6505,
+ "analysed": 6505,
+ "episodes": 74,
+ "slack_now_lt0": 0,
+ "slack_now_lt03": 188,
+ "label_pen_all": 0.0002,
+ "label_pen_given_near": 0.0,
+ "label_reduces_given_near": 0.0,
+ "label_empty_given_near": 0.3085,
+ "label_empty_all": 0.1777,
+ "slack_now_pct": [
+  0.145,
+  0.409,
+  0.563,
+  0.825,
+  1.336
+ ],
+ "ep_with_contact_state": 0
+}

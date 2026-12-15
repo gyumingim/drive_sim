@@ -1,0 +1,23 @@
+[02:14:49] start npc r2_s3
+[02:16:35] start npc r2_s3
+[02:40:49] npc r2_s3 exit 0 ok True
+[02:40:49] start npc r2_s4
+[02:59:59] npc r2_s4 exit 0 ok True
+[02:59:59] start npc r2_s5
+[03:19:34] npc r2_s5 exit 0 ok True
+[03:19:34] start npc expert
+[03:49:34] npc expert exit 0 ok True
+[03:49:34] start evalr2 d1_base_s10
+[04:57:52] evalr2 d1_base_s10 exit 0 ok True
+[04:57:52] start npc d1_base_s11
+[05:33:18] npc d1_base_s11 exit 0 ok True
+[05:33:18] start npc d1_base_s12
+[06:08:19] npc d1_base_s12 exit 0 ok True
+[06:08:19] start npc d1_p_s13
+[06:45:04] npc d1_p_s13 exit 0 ok True
+[06:45:04] start evalr2 d1_p_s15
+[08:24:47] evalr2 d1_p_s15 exit 0 ok True
+[08:24:47] start evalr2 d1_all_s19
+[10:14:53] evalr2 d1_all_s19 exit 1 ok False
+[10:14:53] queue empty
+[10:14:53] WORKER DONE

@@ -1,0 +1,5 @@
+[18:37:42] gen11 s9 (data/student_s9.pt)
+EVAL s9_gen11 {"tee": {"n": 50, "success": 0.88, "coll_fault": 0.0, "timeout": 0.12, "coll_any": 0.0, "vs_r4_fail": [0, 1], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.0, "t
+[18:40:44] gen11 s2 (../drive_sim_x/data/student_s2.pt)
+EVAL s2_gen11 {"tee": {"n": 50, "success": 0.92, "coll_fault": 0.0, "timeout": 0.08, "coll_any": 0.0, "vs_r4_fail": [1, 0], "r4_success": 0.9}, "skew": {"n": 50, "success": 1.0, "coll_fault": 0.0, "ti
+[18:43:43] GEN EVAL DONE

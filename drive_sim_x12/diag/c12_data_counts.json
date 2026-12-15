@@ -1,0 +1,203 @@
+{
+ "created": "2026-12-10 21:05:40",
+ "files": [
+  "../drive_sim_x11/data/c11_d0.npz",
+  "../drive_sim_x11/data/c11_x1.npz",
+  "../drive_sim_x11/data/c11_x2.npz",
+  "../drive_sim_x10/data/c10_d0.npz",
+  "../drive_sim_x10/data/c10_d1.npz",
+  "../drive_sim_x10/data/c10_e0.npz",
+  "../drive_sim_x9/data/s8s0_d1.npz"
+ ],
+ "counts": {
+  "../drive_sim_x11/data/c11_d0.npz": {
+   "uns": {
+    "samples": 35096,
+    "episodes": 180,
+    "window": 9179,
+    "window_sdone1": 4293,
+    "window_car40": 9071,
+    "hold": 4492,
+    "creep": 2006,
+    "go": 2681,
+    "car40_hold": 4483,
+    "car40_go": 2601
+   },
+   "clo": {
+    "samples": 33563,
+    "episodes": 251,
+    "window": 1461,
+    "window_sdone1": 1461,
+    "window_car40": 955,
+    "hold": 97,
+    "creep": 271,
+    "go": 1093,
+    "car40_hold": 97,
+    "car40_go": 675
+   },
+   "total": 161109
+  },
+  "../drive_sim_x11/data/c11_x1.npz": {
+   "uns": {
+    "samples": 23385,
+    "episodes": 131,
+    "window": 5222,
+    "window_sdone1": 2568,
+    "window_car40": 5143,
+    "hold": 2002,
+    "creep": 1318,
+    "go": 1902,
+    "car40_hold": 1981,
+    "car40_go": 1848
+   },
+   "clo": {
+    "samples": 16462,
+    "episodes": 117,
+    "window": 853,
+    "window_sdone1": 853,
+    "window_car40": 645,
+    "hold": 156,
+    "creep": 159,
+    "go": 538,
+    "car40_hold": 151,
+    "car40_go": 366
+   },
+   "total": 160041
+  },
+  "../drive_sim_x11/data/c11_x2.npz": {
+   "uns": {
+    "samples": 25305,
+    "episodes": 122,
+    "window": 5626,
+    "window_sdone1": 3393,
+    "window_car40": 5595,
+    "hold": 3455,
+    "creep": 788,
+    "go": 1383,
+    "car40_hold": 3451,
+    "car40_go": 1365
+   },
+   "clo": {
+    "samples": 16734,
+    "episodes": 98,
+    "window": 1101,
+    "window_sdone1": 1101,
+    "window_car40": 604,
+    "hold": 260,
+    "creep": 193,
+    "go": 648,
+    "car40_hold": 252,
+    "car40_go": 280
+   },
+   "total": 171139
+  },
+  "../drive_sim_x10/data/c10_d0.npz": {
+   "uns": {
+    "samples": 32222,
+    "episodes": 177,
+    "window": 8275,
+    "window_sdone1": 2768,
+    "window_car40": 8197,
+    "hold": 3541,
+    "creep": 2115,
+    "go": 2619,
+    "car40_hold": 3512,
+    "car40_go": 2571
+   },
+   "clo": {
+    "samples": 35496,
+    "episodes": 271,
+    "window": 1346,
+    "window_sdone1": 1346,
+    "window_car40": 773,
+    "hold": 222,
+    "creep": 212,
+    "go": 912,
+    "car40_hold": 216,
+    "car40_go": 436
+   },
+   "total": 156269
+  },
+  "../drive_sim_x10/data/c10_d1.npz": {
+   "uns": {
+    "samples": 31074,
+    "episodes": 168,
+    "window": 8884,
+    "window_sdone1": 3275,
+    "window_car40": 8730,
+    "hold": 4066,
+    "creep": 2382,
+    "go": 2436,
+    "car40_hold": 3992,
+    "car40_go": 2359
+   },
+   "clo": {
+    "samples": 34955,
+    "episodes": 263,
+    "window": 1519,
+    "window_sdone1": 1519,
+    "window_car40": 1024,
+    "hold": 277,
+    "creep": 311,
+    "go": 931,
+    "car40_hold": 275,
+    "car40_go": 530
+   },
+   "total": 159150
+  },
+  "../drive_sim_x10/data/c10_e0.npz": {
+   "uns": {
+    "samples": 0,
+    "episodes": 0,
+    "window": 0,
+    "window_sdone1": 0,
+    "window_car40": 0,
+    "hold": 0,
+    "creep": 0,
+    "go": 0,
+    "car40_hold": 0,
+    "car40_go": 0
+   },
+   "clo": {
+    "samples": 72721,
+    "episodes": 500,
+    "window": 4067,
+    "window_sdone1": 4067,
+    "window_car40": 2847,
+    "hold": 1015,
+    "creep": 633,
+    "go": 2419,
+    "car40_hold": 1008,
+    "car40_go": 1418
+   },
+   "total": 72721
+  },
+  "../drive_sim_x9/data/s8s0_d1.npz": {
+   "uns": {
+    "samples": 31564,
+    "episodes": 172,
+    "window": 7575,
+    "window_sdone1": 3628,
+    "window_car40": 7534,
+    "hold": 2589,
+    "creep": 1689,
+    "go": 3297,
+    "car40_hold": 2568,
+    "car40_go": 3277
+   },
+   "clo": {
+    "samples": 38692,
+    "episodes": 276,
+    "window": 1156,
+    "window_sdone1": 1156,
+    "window_car40": 754,
+    "hold": 212,
+    "creep": 120,
+    "go": 824,
+    "car40_hold": 206,
+    "car40_go": 435
+   },
+   "total": 157938
+  }
+ }
+}

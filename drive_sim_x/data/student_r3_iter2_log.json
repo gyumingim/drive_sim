@@ -1,0 +1,47 @@
+{
+ "created": "2026-12-09 17:59:38",
+ "args": {
+  "data": "data/r3_d0.npz,data/r3_d1.npz,data/r3_d2.npz",
+  "out": "data/student_r3_iter2.pt",
+  "epochs": 3,
+  "minutes": 9.5,
+  "bs": 512,
+  "lr": 0.0005,
+  "aug": 1,
+  "layers": 3,
+  "d": 64,
+  "route_feat": 0,
+  "view": "90,24,60",
+  "perceived": 1,
+  "speed_noise": 0.3,
+  "speed_drop": 0.1,
+  "upweight": 5.0,
+  "init": "data/student_r3_iter1.pt",
+  "max_steps": 2500
+ },
+ "data": "data/r3_d0.npz,data/r3_d1.npz,data/r3_d2.npz",
+ "n_train": 888103,
+ "n_val": 20000,
+ "params": 135504,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.20338220399350032,
+   "val_l1": 0.11893705949187279,
+   "val_ade": 0.19812528640031815,
+   "val_fde": 0.3058715254068375,
+   "minutes": 8.15,
+   "steps": 1734
+  },
+  {
+   "epoch": 2,
+   "train_l1": 0.16572833994422295,
+   "val_l1": 0.11192810982465744,
+   "val_ade": 0.18748794943094255,
+   "val_fde": 0.28452759236097336,
+   "minutes": 9.56,
+   "steps": 297
+  }
+ ],
+ "train_minutes": 9.56
+}

@@ -1,0 +1,8 @@
+100/611 36s
+200/611 69s
+300/611 103s
+400/611 116s
+500/611 134s
+600/611 153s
+611/611 163s
+DONE r2_s3 clean ninth {"summary_score": 0.9647, "total_fault": 7, "total_n": 611, "total_timeout": 14} 163s

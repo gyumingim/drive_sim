@@ -1,0 +1,10 @@
+[03:23:46] final s10 (procs 3)
+[03:23:47] final s10 done
+[03:23:48] final expert (procs 3)
+[03:23:49] final expert done
+[03:23:49] final s9 (procs 3)
+[03:23:50] final s9 done
+[03:23:50] final c14r_s0 (procs 3)
+final failed c14r_s0
+[03:24:57] final c14r_s0 done
+[03:24:58] final c14b_s0 (procs 3)

@@ -1,0 +1,6 @@
+worst families (r1 - s12 success): {'uns': -0.3648, 'rot': -0.09, 'aly': -0.04}
+uns {'r1': ['red', 'fault', 'fault', 'red', 'red', 'red', 'ok', 'ok'], 's12': ['ok', 'ok', 'fault', 'ok', 'ok', 'ok', 'unavoid', 'fault'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rot {'r1': ['off', 'off', 'fault', 'fault', 'off', 'off', 'ok', 'ok'], 's12': ['ok', 'ok', 'ok', 'ok', 'fault', 'ok', 'fault', 'fault'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+aly {'r1': ['fault', 'fault', 'fault', 'fault', 'fault', 'fault', 'ok', 'ok'], 's12': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'fault', 'fault'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rerun mismatches vs EVAL-R1 json: {'uns:r1': [], 'uns:s12': [], 'uns:expert': [], 'rot:r1': [], 'rot:s12': [], 'rot:expert': [], 'aly:r1': [], 'aly:s12': [], 'aly:expert': []}
+exported 24

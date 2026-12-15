@@ -1,0 +1,62 @@
+{
+ "created": "2026-12-09 18:48:46",
+ "episodes": 3000,
+ "seed0": 1000000,
+ "samples": 569672,
+ "policy": "",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics": {
+  "collision_car": 0.013,
+  "collision_ped": 0.004333333333333333,
+  "red": 0.0,
+  "off_route": 0.0,
+  "completed": 0.9196666666666666,
+  "coll_fault": 0.005333333333333333,
+  "coll_unavoid": 0.012,
+  "progress": 0.9602080641019322,
+  "steps": 379.32533333333333,
+  "avg_speed": 3.005153232499622,
+  "timeout": 0.063
+ },
+ "map_kinds": {
+  "tee": 614,
+  "curve": 433,
+  "skew": 588,
+  "four": 854,
+  "double": 511
+ },
+ "near_violators": {
+  "aggr": 2131,
+  "dash": 1001,
+  "cutin": 1667,
+  "distr": 1209,
+  "redrun": 209
+ },
+ "ambush": {
+  "None": 1465,
+  "dash": 407,
+  "cutin": 373,
+  "distr": 356,
+  "redrun": 399
+ },
+ "seconds": 576.5
+}

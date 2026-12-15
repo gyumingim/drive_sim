@@ -1,0 +1,148 @@
+{
+ "created": "2026-12-10 04:13:58",
+ "episodes": 1200,
+ "seed0": 32000000,
+ "samples": 209939,
+ "policy": "data/student_s6_iter1.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.15,
+ "fams": [
+  "uns",
+  "uns",
+  "uns",
+  "rot",
+  "obs",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "clo": {
+   "n": 104,
+   "completed": 0.8846,
+   "collision_car": 0.0865,
+   "collision_ped": 0.0,
+   "timeout": 0.0288,
+   "avg_speed": 7.9894
+  },
+  "uns": {
+   "n": 340,
+   "completed": 0.7,
+   "collision_car": 0.0235,
+   "collision_ped": 0.0676,
+   "timeout": 0.2088,
+   "avg_speed": 2.4838
+  },
+  "obs": {
+   "n": 216,
+   "completed": 0.838,
+   "collision_car": 0.1528,
+   "collision_ped": 0.0,
+   "timeout": 0.0093,
+   "avg_speed": 7.3052
+  },
+  "map": {
+   "n": 190,
+   "completed": 0.9,
+   "collision_car": 0.0368,
+   "collision_ped": 0.0,
+   "timeout": 0.0632,
+   "avg_speed": 3.0719
+  },
+  "rot": {
+   "n": 129,
+   "completed": 0.7984,
+   "collision_car": 0.0543,
+   "collision_ped": 0.0,
+   "timeout": 0.0155,
+   "avg_speed": 4.4178
+  },
+  "sch": {
+   "n": 115,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.8089
+  },
+  "aly": {
+   "n": 105,
+   "completed": 0.9143,
+   "collision_car": 0.0857,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.5507
+  }
+ },
+ "samples_by_src": {
+  "-1": 34066,
+  "0": 23940,
+  "1": 82420,
+  "2": 29987,
+  "3": 13986,
+  "4": 12230,
+  "5": 13310
+ },
+ "man_samples": 4607,
+ "map_kinds": {
+  "aly": 105,
+  "skew": 36,
+  "clo": 104,
+  "curve": 33,
+  "four": 53,
+  "sch": 115,
+  "uns": 340,
+  "double": 23,
+  "obs": 216,
+  "tee": 45,
+  "rot": 129
+ },
+ "near_violators": {
+  "redrun": 13,
+  "dash": 50,
+  "cutin": 86,
+  "aggr": 142,
+  "distr": 68
+ },
+ "ambush": {
+  "None": 1110,
+  "redrun": 14,
+  "dash": 25,
+  "cutin": 19,
+  "distr": 31
+ },
+ "skipped": [
+  {
+   "error": "IndexError('index 28 is out of bounds for dimension 0 with size 27')",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_x7\\gen_s.py\", line 46, in run\n    return _run(args)\n  File \"C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_x7\\gen_s.py\", line 81, in _run\n    act = student_s.plan_s(_net, w)\n  File \"C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_x7\\student_s.py\", line 76, in plan_s\n    toks, pad = tokens_world(net, w)\n                ~~~~~~~~~~~~^^^^^^^^\n  File \"C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_x7\\student_s.py\", line 55, in tokens_world\n    M = _M[w.mp.name]; b = scen.batch_s(w, M, getattr(net, 'max_obj', None) or scen.MAX_OBJ)\n                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_x7\\scen.py\", line 1704, in batch_s\n    b['lane_route'] = M['route_mask'][w.route.id].unsqueeze(0)\n                      ~~~~~~~~~~~~~~~^^^^^^^^^^^^\nIndexError: index 28 is out of bounds for dimension 0 with size 27\n",
+   "job": [
+    "32000209",
+    "2",
+    "0.5",
+    "data/student_s6_iter1.pt",
+    "rot"
+   ]
+  }
+ ],
+ "seconds": 417.8
+}

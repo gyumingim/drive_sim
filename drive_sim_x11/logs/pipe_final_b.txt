@@ -1,0 +1,3 @@
+[18:13:50] s9 (data/student_s9.pt) seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL s9_final11 {"scen_rot_test": {"n": 200, "success": 0.87, "timeout": 0.03, "coll_any": 0.09, "coll_fault": 0.08}, "scen_uns_test": {"n": 200, "success": 0.76, "timeout": 0.1, "coll_any": 0.135, "coll_fault": 0.035}, "scen_obs_test": {"n": 200, "success": 0.865, "timeout": 0.09, "coll_any": 0.045
+[18:28:50] FINAL EVAL DONE final11

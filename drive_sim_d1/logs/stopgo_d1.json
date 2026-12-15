@@ -1,0 +1,50 @@
+{
+ "created": "2026-12-14 11:34:26",
+ "files": [
+  "drive_sim_d1/data/d1_map_e.npz",
+  "drive_sim_d1/data/d1_map_d.npz",
+  "drive_sim_d1/data/d1_scen_e.npz",
+  "drive_sim_d1/data/d1_scen_d.npz",
+  "drive_sim_d1/data/d1_uns_aw.npz",
+  "drive_sim_d1/data/d1_uns_wide.npz",
+  "drive_sim_d1/data/d1_h15.npz",
+  "drive_sim_d1/data/d1_obs_d.npz"
+ ],
+ "counts": {
+  "map": {
+   "n": 687536,
+   "stopped": 291276,
+   "stop_go": 2168
+  },
+  "rot": {
+   "n": 219728,
+   "stopped": 47155,
+   "stop_go": 1845
+  },
+  "uns": {
+   "n": 713572,
+   "stopped": 236267,
+   "stop_go": 4171
+  },
+  "obs": {
+   "n": 582076,
+   "stopped": 44391,
+   "stop_go": 2170
+  },
+  "clo": {
+   "n": 766784,
+   "stopped": 47638,
+   "stop_go": 3136
+  },
+  "aly": {
+   "n": 161469,
+   "stopped": 1500,
+   "stop_go": 429
+  },
+  "sch": {
+   "n": 152112,
+   "stopped": 0,
+   "stop_go": 0
+  }
+ }
+}

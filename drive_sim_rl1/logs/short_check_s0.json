@@ -1,0 +1,65 @@
+{
+ "created": "2026-12-11 16:16:30",
+ "inputs": [
+  "logs/sanity_rl.json",
+  "logs/rl_s0_log.jsonl"
+ ],
+ "r2_mini": {
+  "ok": 89,
+  "timeout": 4,
+  "fault": 1,
+  "ret": null
+ },
+ "mini": [
+  {
+   "it": 10,
+   "ok": 90,
+   "fault": 1,
+   "unavoid": 2,
+   "timeout": 3,
+   "red": 0,
+   "off": 0,
+   "ret": 4.8187,
+   "still": 0.23,
+   "speed": 3.851
+  },
+  {
+   "it": 20,
+   "ok": 87,
+   "fault": 2,
+   "unavoid": 2,
+   "timeout": 5,
+   "red": 0,
+   "off": 0,
+   "ret": 4.5445,
+   "still": 0.241,
+   "speed": 3.874
+  },
+  {
+   "it": 30,
+   "ok": 89,
+   "fault": 0,
+   "unavoid": 2,
+   "timeout": 5,
+   "red": 0,
+   "off": 0,
+   "ret": 4.8233,
+   "still": 0.227,
+   "speed": 3.946
+  },
+  {
+   "it": 40,
+   "ok": 88,
+   "fault": 1,
+   "unavoid": 2,
+   "timeout": 5,
+   "red": 0,
+   "off": 0,
+   "ret": 4.6885,
+   "still": 0.22,
+   "speed": 3.916
+  }
+ ],
+ "fails": [],
+ "passed": true
+}

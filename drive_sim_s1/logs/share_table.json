@@ -1,0 +1,421 @@
+{
+ "created": "2026-12-14 22:06:02",
+ "inputs": {
+  "manifest": "logs/manifest_s1.json",
+  "shares": "logs/shares_s1.json"
+ },
+ "rows": [
+  {
+   "file": "drive_sim_d1/data/d1_map_e.npz",
+   "tag": "",
+   "new": false,
+   "policy": "expert (DART 0/0.5/1)",
+   "dpert": false,
+   "episodes_run": 3000,
+   "samples": 462309,
+   "train": 438208,
+   "still": 3943,
+   "completed": 0.6547,
+   "created": "2026-12-14 01:51:11",
+   "by_kind": {
+    "four": {
+     "ep": 808,
+     "n": 115233,
+     "still": 979
+    },
+    "tee": {
+     "ep": 587,
+     "n": 84107,
+     "still": 723
+    },
+    "skew": {
+     "ep": 638,
+     "n": 89930,
+     "still": 807
+    },
+    "curve": {
+     "ep": 490,
+     "n": 71291,
+     "still": 600
+    },
+    "double": {
+     "ep": 477,
+     "n": 101748,
+     "still": 834
+    },
+    "y": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "five": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    }
+   }
+  },
+  {
+   "file": "drive_sim_d1/data/d1_map_d.npz",
+   "tag": "dag",
+   "new": false,
+   "policy": "r2_s3.pt,r2_s4.pt,r2_s5.pt",
+   "dpert": false,
+   "episodes_run": 1500,
+   "samples": 225227,
+   "train": 214021,
+   "still": 2733,
+   "completed": 0.6613,
+   "created": "2026-12-14 01:58:14",
+   "by_kind": {
+    "four": {
+     "ep": 423,
+     "n": 60505,
+     "still": 571
+    },
+    "tee": {
+     "ep": 282,
+     "n": 37888,
+     "still": 306
+    },
+    "skew": {
+     "ep": 312,
+     "n": 40852,
+     "still": 825
+    },
+    "curve": {
+     "ep": 228,
+     "n": 34016,
+     "still": 492
+    },
+    "double": {
+     "ep": 255,
+     "n": 51966,
+     "still": 539
+    },
+    "y": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "five": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    }
+   }
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_A_map.npz",
+   "tag": "dag",
+   "new": false,
+   "policy": "d1_base_s10.pt,d1_base_s11.pt,d1_base_s12.pt",
+   "dpert": true,
+   "episodes_run": 1000,
+   "samples": 190283,
+   "train": 181115,
+   "still": 39961,
+   "completed": 0.594,
+   "created": "2026-12-14 10:46:44",
+   "by_kind": {
+    "four": {
+     "ep": 263,
+     "n": 48114,
+     "still": 10196
+    },
+    "tee": {
+     "ep": 204,
+     "n": 36802,
+     "still": 7942
+    },
+    "skew": {
+     "ep": 204,
+     "n": 34978,
+     "still": 7017
+    },
+    "curve": {
+     "ep": 183,
+     "n": 35796,
+     "still": 8230
+    },
+    "double": {
+     "ep": 146,
+     "n": 34593,
+     "still": 6576
+    },
+    "y": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "five": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    }
+   }
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_B_map.npz",
+   "tag": "dag",
+   "new": false,
+   "policy": "d1_b2a_s30.pt,d1_b2a_s30.pt,d1_base_s10.pt",
+   "dpert": true,
+   "episodes_run": 800,
+   "samples": 145580,
+   "train": 138735,
+   "still": 22578,
+   "completed": 0.635,
+   "created": "2026-12-14 11:34:23",
+   "by_kind": {
+    "four": {
+     "ep": 214,
+     "n": 36757,
+     "still": 5265
+    },
+    "tee": {
+     "ep": 174,
+     "n": 31411,
+     "still": 5724
+    },
+    "skew": {
+     "ep": 153,
+     "n": 24927,
+     "still": 4467
+    },
+    "curve": {
+     "ep": 131,
+     "n": 22317,
+     "still": 3530
+    },
+    "double": {
+     "ep": 128,
+     "n": 30168,
+     "still": 3592
+    },
+    "y": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "five": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    }
+   }
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_e.npz",
+   "tag": "",
+   "new": true,
+   "policy": "expert (DART 0/0.5/1)",
+   "dpert": false,
+   "episodes_run": 1500,
+   "samples": 207947,
+   "train": 197576,
+   "still": 1839,
+   "completed": 0.6793,
+   "created": "2026-12-14 21:59:45",
+   "by_kind": {
+    "four": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "tee": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "skew": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "curve": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "double": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "y": {
+     "ep": 738,
+     "n": 102223,
+     "still": 880
+    },
+    "five": {
+     "ep": 762,
+     "n": 105724,
+     "still": 959
+    }
+   }
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_d.npz",
+   "tag": "dag",
+   "new": true,
+   "policy": "r2_s3.pt,r2_s4.pt,r2_s5.pt",
+   "dpert": false,
+   "episodes_run": 750,
+   "samples": 100807,
+   "train": 95721,
+   "still": 4689,
+   "completed": 0.6493,
+   "created": "2026-12-14 22:02:16",
+   "by_kind": {
+    "four": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "tee": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "skew": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "curve": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "double": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "y": {
+     "ep": 358,
+     "n": 47123,
+     "still": 804
+    },
+    "five": {
+     "ep": 392,
+     "n": 53684,
+     "still": 3885
+    }
+   }
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_a.npz",
+   "tag": "dag",
+   "new": true,
+   "policy": "d1_base_s10.pt,d1_base_s11.pt,d1_base_s12.pt",
+   "dpert": true,
+   "episodes_run": 500,
+   "samples": 82208,
+   "train": 78792,
+   "still": 17484,
+   "completed": 0.594,
+   "created": "2026-12-14 22:04:19",
+   "by_kind": {
+    "four": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "tee": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "skew": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "curve": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "double": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "y": {
+     "ep": 248,
+     "n": 40571,
+     "still": 8356
+    },
+    "five": {
+     "ep": 252,
+     "n": 41637,
+     "still": 9128
+    }
+   }
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_b.npz",
+   "tag": "dag",
+   "new": true,
+   "policy": "d1_b2a_s30.pt,d1_b2a_s30.pt,d1_base_s10.pt",
+   "dpert": true,
+   "episodes_run": 400,
+   "samples": 64020,
+   "train": 61127,
+   "still": 9548,
+   "completed": 0.635,
+   "created": "2026-12-14 22:05:58",
+   "by_kind": {
+    "four": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "tee": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "skew": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "curve": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "double": {
+     "ep": 0,
+     "n": 0,
+     "still": 0
+    },
+    "y": {
+     "ep": 187,
+     "n": 29608,
+     "still": 4094
+    },
+    "five": {
+     "ep": 213,
+     "n": 34412,
+     "still": 5454
+    }
+   }
+  }
+ ],
+ "map_samples_total": 1478381,
+ "new_samples": 454982,
+ "new_share_of_map": 0.3078,
+ "map_draw": 0.21,
+ "new_draw": 0.0646,
+ "old_draw": 0.1454,
+ "dag_share_map_base2": 0.5483,
+ "dag_share_map_s1": 0.5466,
+ "dag_share_new": 0.543,
+ "still_frac_old": 0.0676,
+ "still_frac_new": 0.0738,
+ "ok": true
+}

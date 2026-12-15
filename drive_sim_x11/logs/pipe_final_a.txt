@@ -1,0 +1,5 @@
+[17:37:23] expert () seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL expert_final11 {"scen_rot_test": {"n": 200, "success": 0.94, "timeout": 0.05, "coll_any": 0.01, "coll_fault": 0.005}, "scen_uns_test": {"n": 200, "success": 0.815, "timeout": 0.135, "coll_any": 0.05, "coll_fault": 0.0}, "scen_obs_test": {"n": 200, "success": 0.875, "timeout": 0.125, "coll_any":
+[17:49:49] s2 (../drive_sim_x/data/student_s2.pt) seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL s2_final11 {"scen_rot_test": {"n": 200, "success": 0.84, "timeout": 0.085, "coll_any": 0.065, "coll_fault": 0.06}, "scen_uns_test": {"n": 200, "success": 0.59, "timeout": 0.115, "coll_any": 0.14, "coll_fault": 0.065}, "scen_obs_test": {"n": 200, "success": 0.705, "timeout": 0.085, "coll_any": 0
+[18:11:34] FINAL EVAL DONE final11

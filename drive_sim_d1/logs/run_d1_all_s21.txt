@@ -1,0 +1,2 @@
+[06:44:48] START d1_all_s21 steps 32000 
+[07:08:09] DONE d1_all_s21

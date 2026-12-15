@@ -1,0 +1,9 @@
+200/1600 148s
+400/1600 359s
+600/1600 549s
+800/1600 725s
+1000/1600 1029s
+1200/1600 1152s
+1400/1600 1202s
+1600/1600 1274s
+EVAL13 s9 final {"clo": {"n": 200, "ok": 185, "fault": 1, "unavoid": 1, "red": 13, "timeout": 0, "off": 0, "turnaround_n": 104, "turnaround_ok": 89, "postturn_viol": 13, "postturn_car_coll": 2, "postturn_car_fault": 1}, "uns_aw": {"n": 100, "ok": 88, "fault": 7, "unavoid": 1, "red": 2, "timeout": 2, "off": 0}, "uns": {"n": 500, "ok": 374, "fault": 14, "unavoid": 54, "red": 7, "timeout": 50, "off": 1}, "rot": {"n": 200, "ok": 183, "fault": 10, "unavoid": 1, "red": 0, "timeout": 4, "off": 2}, "obs": {"n": 200, "ok": 159, "fault": 9, "unavoid": 0, "red": 0, "timeout": 32, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1274s

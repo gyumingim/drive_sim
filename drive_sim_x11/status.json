@@ -1,0 +1,10 @@
+{
+ "phase": "done",
+ "step": "final",
+ "started": "2026-12-10 17:13:25",
+ "updated": "2026-12-10 19:50:30",
+ "note": "cycle 11 done: cause = creep 0.26-0.28 m/s (label straddles 0.5 m deadzone); fix arm post-turn viol 1.5 vs ctl 11.5; 4 gate passes; c11f_s1 adopted (s10); RESULT.md verified",
+ "eta": "-",
+ "adoption_rule": "gate3 (target clo) vs s9_ref11; candidates c11{c,f,x}_s{0,1}; adopt GATE PASS with max dev success total, tie -> fewer post-turn stop viol; none -> s9 stays. See decisions.md 17:27",
+ "adoption_rule_written": "2026-12-10 17:27"
+}

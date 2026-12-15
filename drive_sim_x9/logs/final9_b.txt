@@ -1,0 +1,3 @@
+[13:59:55] s8s0 (data/s8s0.pt) seeds 910000.. x200
+FAILED s8s0
+[14:04:05] s7 (../drive_sim_x8/data/student_s7.pt) seeds 900100.. x200

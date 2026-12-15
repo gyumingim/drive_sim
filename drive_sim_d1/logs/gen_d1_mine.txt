@@ -1,0 +1,23 @@
+200/4575 episodes, 99s
+400/4575 episodes, 189s
+600/4575 episodes, 282s
+800/4575 episodes, 408s
+1000/4575 episodes, 486s
+1200/4575 episodes, 610s
+1400/4575 episodes, 694s
+1600/4575 episodes, 766s
+1800/4575 episodes, 858s
+2000/4575 episodes, 984s
+2200/4575 episodes, 1080s
+2400/4575 episodes, 1199s
+2600/4575 episodes, 1328s
+2800/4575 episodes, 1447s
+3000/4575 episodes, 1544s
+3200/4575 episodes, 1611s
+3400/4575 episodes, 1696s
+3600/4575 episodes, 1834s
+3800/4575 episodes, 1951s
+4000/4575 episodes, 2075s
+4200/4575 episodes, 2212s
+4400/4575 episodes, 2317s
+{"samples": 833741, "samples_by_src": {"0": 404250, "1": 429491}, "driver_metrics_by_src": {"uns": {"n": 2300, "completed": 0.603, "collision_car": 0.0922, "collision_ped": 0.0048, "timeout": 0.3, "coll_fault": 0.09, "stuck_cut": 0.2978}, "rot": {"n": 2275, "completed": 0.4426, "collision_car": 0.102, "collision_ped": 0.0, "timeout": 0.4497, "coll_fault": 0.0993, "stuck_cut": 0.4484}}, "cf": {"tried": 0, "flipped": 0, "by_kind": {"time": [0, 0], "ped": [0, 0], "order": [0, 0]}}, "fut_valid_frac": [0.9627, 0.9267], "seconds": 2439.1}

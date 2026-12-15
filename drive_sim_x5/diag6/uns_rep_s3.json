@@ -1,0 +1,1314 @@
+{
+"created": "2026-12-10 02:07:25",
+"ckpt": "data/student_s3.pt",
+"rows": [
+{
+"seed": 900000,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 332.0,
+"avg_speed": 2.8551790016785987,
+"timeout": 0.0
+}
+},
+{
+"seed": 900001,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 444.0,
+"avg_speed": 2.0466964728170725,
+"timeout": 0.0
+}
+},
+{
+"seed": 900002,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 431.0,
+"avg_speed": 2.026805616530174,
+"timeout": 0.0
+}
+},
+{
+"seed": 900003,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 259.0,
+"avg_speed": 3.489146148905981,
+"timeout": 0.0
+}
+},
+{
+"seed": 900004,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 220.0,
+"avg_speed": 3.729512948094986,
+"timeout": 0.0
+}
+},
+{
+"seed": 900005,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 393.0,
+"avg_speed": 2.0167508197077395,
+"timeout": 0.0
+}
+},
+{
+"seed": 900006,
+"out": "fault",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 1.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 1.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.5617871794834506,
+"steps": 354.0,
+"avg_speed": 1.265352008405562,
+"timeout": 0.0
+}
+},
+{
+"seed": 900007,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 139.0,
+"avg_speed": 5.926826472128218,
+"timeout": 0.0
+}
+},
+{
+"seed": 900008,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 206.0,
+"avg_speed": 4.575597145913963,
+"timeout": 0.0
+}
+},
+{
+"seed": 900009,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 158.0,
+"avg_speed": 5.2297406274217435,
+"timeout": 0.0
+}
+},
+{
+"seed": 900010,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 176.0,
+"avg_speed": 5.422024741424541,
+"timeout": 0.0
+}
+},
+{
+"seed": 900011,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 687.0,
+"avg_speed": 1.2539010387751846,
+"timeout": 0.0
+}
+},
+{
+"seed": 900012,
+"out": "unavoid",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 1.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 1.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.46524797961008246,
+"steps": 153.0,
+"avg_speed": 2.733328784239236,
+"timeout": 0.0
+}
+},
+{
+"seed": 900013,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 536.0,
+"avg_speed": 1.7056258769582533,
+"timeout": 0.0
+}
+},
+{
+"seed": 900014,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 418.0,
+"avg_speed": 1.9657985524664698,
+"timeout": 0.0
+}
+},
+{
+"seed": 900015,
+"out": "timeout",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.37452952613901097,
+"steps": 1000.0,
+"avg_speed": 0.29710816703550835,
+"timeout": 1.0
+}
+},
+{
+"seed": 900016,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 318.0,
+"avg_speed": 2.486435435641662,
+"timeout": 0.0
+}
+},
+{
+"seed": 900017,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 156.0,
+"avg_speed": 5.316079707106024,
+"timeout": 0.0
+}
+},
+{
+"seed": 900018,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 220.0,
+"avg_speed": 4.377830220085486,
+"timeout": 0.0
+}
+},
+{
+"seed": 900019,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 140.0,
+"avg_speed": 6.081726471473876,
+"timeout": 0.0
+}
+},
+{
+"seed": 900020,
+"out": "unavoid",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 1.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 1.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.47206257178535405,
+"steps": 213.0,
+"avg_speed": 1.9827854008597114,
+"timeout": 0.0
+}
+},
+{
+"seed": 900021,
+"out": "timeout",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.3674601405780013,
+"steps": 1000.0,
+"avg_speed": 0.336973087886559,
+"timeout": 1.0
+}
+},
+{
+"seed": 900022,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"우선도로",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 105.0,
+"avg_speed": 7.859010016647036,
+"timeout": 0.0
+}
+},
+{
+"seed": 900023,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 199.0,
+"avg_speed": 4.652721672766719,
+"timeout": 0.0
+}
+},
+{
+"seed": 900024,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 452.0,
+"avg_speed": 1.9336842789051198,
+"timeout": 0.0
+}
+},
+{
+"seed": 900025,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 200.0,
+"avg_speed": 4.259307691016378,
+"timeout": 0.0
+}
+},
+{
+"seed": 900026,
+"out": "timeout",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.2480404255963005,
+"steps": 1000.0,
+"avg_speed": 0.18728823944286896,
+"timeout": 1.0
+}
+},
+{
+"seed": 900027,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 679.0,
+"avg_speed": 1.325293064534718,
+"timeout": 0.0
+}
+},
+{
+"seed": 900028,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 181.0,
+"avg_speed": 4.687561906422755,
+"timeout": 0.0
+}
+},
+{
+"seed": 900029,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"우선도로",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 133.0,
+"avg_speed": 6.156141240385853,
+"timeout": 0.0
+}
+},
+{
+"seed": 900030,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 170.0,
+"avg_speed": 4.916683331284271,
+"timeout": 0.0
+}
+},
+{
+"seed": 900031,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 187.0,
+"avg_speed": 4.423432459644131,
+"timeout": 0.0
+}
+},
+{
+"seed": 900032,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 429.0,
+"avg_speed": 1.9248075034795296,
+"timeout": 0.0
+}
+},
+{
+"seed": 900033,
+"out": "fault",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 1.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 1.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.5450005289247573,
+"steps": 432.0,
+"avg_speed": 0.9680234089125631,
+"timeout": 0.0
+}
+},
+{
+"seed": 900034,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 179.0,
+"avg_speed": 5.23773229860785,
+"timeout": 0.0
+}
+},
+{
+"seed": 900035,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 176.0,
+"avg_speed": 5.4221175561780806,
+"timeout": 0.0
+}
+},
+{
+"seed": 900036,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 134.0,
+"avg_speed": 5.939425794549437,
+"timeout": 0.0
+}
+},
+{
+"seed": 900037,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 159.0,
+"avg_speed": 5.349126586790806,
+"timeout": 0.0
+}
+},
+{
+"seed": 900038,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 205.0,
+"avg_speed": 4.371277597545011,
+"timeout": 0.0
+}
+},
+{
+"seed": 900039,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 179.0,
+"avg_speed": 5.179946206953227,
+"timeout": 0.0
+}
+},
+{
+"seed": 900040,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 443.0,
+"avg_speed": 1.6766808822142776,
+"timeout": 0.0
+}
+},
+{
+"seed": 900041,
+"out": "fault",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 1.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 1.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.5106942921579839,
+"steps": 124.0,
+"avg_speed": 3.546633448550159,
+"timeout": 0.0
+}
+},
+{
+"seed": 900042,
+"out": "timeout",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.414964764082431,
+"steps": 1000.0,
+"avg_speed": 0.35857110822713223,
+"timeout": 1.0
+}
+},
+{
+"seed": 900043,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 182.0,
+"avg_speed": 4.880916567171268,
+"timeout": 0.0
+}
+},
+{
+"seed": 900044,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 351.0,
+"avg_speed": 2.569365675506948,
+"timeout": 0.0
+}
+},
+{
+"seed": 900045,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"우선도로",
+"직진"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 174.0,
+"avg_speed": 5.254886205303888,
+"timeout": 0.0
+}
+},
+{
+"seed": 900046,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"우선도로",
+"우회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 118.0,
+"avg_speed": 6.090799019240004,
+"timeout": 0.0
+}
+},
+{
+"seed": 900047,
+"out": "unavoid",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 1.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 0.0,
+"coll_fault": 0.0,
+"coll_unavoid": 1.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 0.4351311818062161,
+"steps": 576.0,
+"avg_speed": 0.6350581176106884,
+"timeout": 0.0
+}
+},
+{
+"seed": 900048,
+"out": "red",
+"tags": [
+"무신호 교차로",
+"일시정지(부도로)",
+"우회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 1.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 473.0,
+"avg_speed": 1.5082231019567276,
+"timeout": 0.0
+}
+},
+{
+"seed": 900049,
+"out": "ok",
+"tags": [
+"무신호 교차로",
+"비보호 좌회전",
+"좌회전"
+],
+"m": {
+"collision_car": 0.0,
+"collision_ped": 0.0,
+"collision_obj": 0.0,
+"red": 0.0,
+"off_route": 0.0,
+"completed": 1.0,
+"coll_fault": 0.0,
+"coll_unavoid": 0.0,
+"stop_viol": 0.0,
+"speeding": 0.0,
+"reverse_m": 0.0,
+"progress": 1.0,
+"steps": 173.0,
+"avg_speed": 4.720877192556301,
+"timeout": 0.0
+}
+}
+],
+"summary": {
+"fault": 3,
+"ok": 25,
+"red": 15,
+"unavoid": 3,
+"timeout": 4
+},
+"sec": 147.84110045433044
+}

@@ -1,0 +1,38 @@
+{
+ "created": "2026-12-09 21:38:01",
+ "args": {
+  "data": "data/smoke/s_d0.npz,data/smoke/s_d1.npz",
+  "out": "data/smoke/student_s_smoke1.pt",
+  "init": "data/smoke/student_s_smoke.pt",
+  "epochs": 1,
+  "minutes": 1.0,
+  "bs": 128,
+  "lr": 0.0007,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 3.0,
+  "threads": 2,
+  "max_steps": 3
+ },
+ "init": {
+  "full": "data/smoke/student_s_smoke.pt"
+ },
+ "n_train": 1088,
+ "n_val": 335,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.7103470166524252,
+   "val_ade": 4.167975425720215,
+   "val_fde": 7.24036979675293,
+   "val_ade_by_src": {
+    "map": 0.897,
+    "rot": 5.924
+   },
+   "val_ade_man": null,
+   "minutes": 0.01,
+   "steps": 3
+  }
+ ],
+ "train_minutes": 0.01
+}

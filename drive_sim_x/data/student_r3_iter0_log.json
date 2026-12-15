@@ -1,0 +1,65 @@
+{
+ "created": "2026-12-09 17:21:24",
+ "args": {
+  "data": "data/r3_d0.npz",
+  "out": "data/student_r3_iter0.pt",
+  "epochs": 6,
+  "minutes": 13.0,
+  "bs": 512,
+  "lr": 0.001,
+  "aug": 1,
+  "layers": 3,
+  "d": 64,
+  "route_feat": 0,
+  "view": "90,24,60",
+  "perceived": 1,
+  "speed_noise": 0.3,
+  "speed_drop": 0.1,
+  "upweight": 5.0,
+  "init": "",
+  "max_steps": 3400
+ },
+ "data": "data/r3_d0.npz",
+ "n_train": 444002,
+ "n_val": 20000,
+ "params": 135504,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.7851635553157591,
+   "val_l1": 0.24830133020877837,
+   "val_ade": 0.4193802922964096,
+   "val_fde": 0.700010621547699,
+   "minutes": 3.38,
+   "steps": 867
+  },
+  {
+   "epoch": 2,
+   "train_l1": 0.27503265794516984,
+   "val_l1": 0.15956700593233109,
+   "val_ade": 0.26767210066318514,
+   "val_fde": 0.45026194453239443,
+   "minutes": 6.79,
+   "steps": 867
+  },
+  {
+   "epoch": 3,
+   "train_l1": 0.19080984759152003,
+   "val_l1": 0.11649084761738777,
+   "val_ade": 0.19635086208581926,
+   "val_fde": 0.3300312221050262,
+   "minutes": 10.1,
+   "steps": 867
+  },
+  {
+   "epoch": 4,
+   "train_l1": 0.15801455384941512,
+   "val_l1": 0.10225311294198036,
+   "val_ade": 0.1731388658285141,
+   "val_fde": 0.28278366327285764,
+   "minutes": 13.05,
+   "steps": 744
+  }
+ ],
+ "train_minutes": 13.05
+}

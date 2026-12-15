@@ -1,0 +1,61 @@
+loaded drive_sim/data/r4_d0.npz: 569672 -> 569672 (w>0), label wps, 1s
+loaded drive_sim/data/r4_d1.npz: 255531 -> 255531 (w>0), label wps, 1s
+loaded drive_sim/data/r4_d2.npz: 276968 -> 276968 (w>0), label wps, 2s
+loaded drive_sim_x/data/s1_d0.npz: 504757 -> 433970 (w>0), label wps, 3s
+loaded drive_sim_x/data/s1_d1.npz: 236854 -> 202113 (w>0), label wps, 4s
+loaded drive_sim_x/data/s1_d2.npz: 244824 -> 211890 (w>0), label wps, 4s
+loaded drive_sim_x/data/s2_d0.npz: 417831 -> 291668 (w>0), label wps, 6s
+loaded drive_sim_x/data/s2_d1.npz: 195396 -> 144574 (w>0), label wps, 7s
+loaded drive_sim_x/data/s2_d2.npz: 195242 -> 128202 (w>0), label wps, 8s
+loaded drive_sim_x/data/s3_d0.npz: 420522 -> 394631 (w>0), label wps, 9s
+loaded drive_sim_x/data/s3_d1.npz: 209020 -> 185731 (w>0), label wps, 9s
+loaded drive_sim_x/data/s3_d2.npz: 232423 -> 173256 (w>0), label wps, 10s
+loaded drive_sim_x5/data/s4_d0.npz: 420149 -> 404770 (w>0), label wps, 11s
+loaded drive_sim_x5/data/s4_d1.npz: 178910 -> 174649 (w>0), label wps, 11s
+loaded drive_sim_x5/data/s4_d2.npz: 186879 -> 181326 (w>0), label wps, 12s
+loaded drive_sim_x6/data/s5_d1.npz: 199816 -> 188581 (w>0), label wps, 13s
+loaded drive_sim_x6/data/s5_d2.npz: 259985 -> 179933 (w>0), label wps, 13s
+loaded drive_sim_x7/data/s6_d0.npz: 115298 -> 106138 (w>0), label wps, 14s
+loaded drive_sim_x7/data/s6_d1.npz: 214425 -> 193535 (w>0), label wps, 14s
+loaded drive_sim_x7/data/s6_d2.npz: 209939 -> 191460 (w>0), label wps, 15s
+loaded drive_sim_x7/data/s6_d3.npz: 194946 -> 188670 (w>0), label wps, 15s
+loaded drive_sim_x8/data/s7_d0.npz: 169461 -> 164856 (w>0), label wps, 16s
+loaded drive_sim_x8/data/s7s0_d1.npz: 154193 -> 148388 (w>0), label wps, 16s
+loaded drive_sim_x8/data/s7s0_d2.npz: 155186 -> 150304 (w>0), label wps, 16s
+loaded drive_sim_x8/data/s7s1_d1.npz: 140031 -> 137481 (w>0), label wps, 17s
+loaded drive_sim_x8/data/s7s1_d2.npz: 159391 -> 153283 (w>0), label wps, 17s
+loaded drive_sim_x9/data/s8s0_d1.npz: 157938 -> 152903 (w>0), label wps, 18s
+loaded drive_sim_x9/data/s8s1_d1.npz: 158114 -> 153039 (w>0), label wps, 18s
+loaded drive_sim_x10/data/c10_d0.npz: 156269 -> 150072 (w>0), label wps, 18s
+loaded drive_sim_x10/data/c10_d1.npz: 159150 -> 153298 (w>0), label wps, 19s
+loaded drive_sim_x10/data/c10_e0.npz: 72721 -> 69916 (w>0), label wps, 19s
+loaded drive_sim_x11/data/c11_d0.npz: 161109 -> 161101 (w>0), label wps_fix11, 19s
+loaded drive_sim_x11/data/c11_x1.npz: 160041 -> 156822 (w>0), label wps, 20s
+loaded drive_sim_x11/data/c11_x2.npz: 171139 -> 167971 (w>0), label wps, 20s
+loaded drive_sim_x12/data/c12_d0.npz: 161640 -> 161640 (w>0), label wps_fix11, 21s
+loaded drive_sim_x12/data/c12_u0.npz: 149266 -> 149266 (w>0), label wps_fix11, 21s
+loaded drive_sim_x12/data/c12_u1.npz: 75332 -> 75332 (w>0), label wps_fix11, 21s
+loaded drive_sim_x13/data/c13_a0.npz: 114920 -> 114920 (w>0), label wps_fix11, 22s
+loaded drive_sim_x13/data/p0_fresh.npz: 73256 -> 73256 (w>0), label wps_fix11, 22s
+loaded drive_sim_x15/data/h15_a.npz: 83749 -> 83749 (w>0), label wps_fix11, 22s
+loaded drive_sim_x15/data/h15_b.npz: 83000 -> 83000 (w>0), label wps_fix11, 22s
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 22s
+loaded drive_sim_r2/data/r2o_d1.npz: 58650 -> 58650 (w>0), label wps_fix11, 23s
+loaded drive_sim_r2/data/r2o_d2.npz: 58128 -> 58128 (w>0), label wps_fix11, 23s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 2574697, "n_val": 126707, "draw": 21.0, "loss": 15.491, "mean_w": 1.049, "passes": 1.34}
+  {"bucket": "rot/other", "n_train": 728535, "n_val": 43038, "draw": 7.0, "loss": 5.615, "mean_w": 1.14, "passes": 1.57}
+  {"bucket": "uns/ovs", "n_train": 2955, "n_val": 35, "draw": 0.15, "loss": 0.129, "mean_w": 1.219, "passes": 8.32}
+  {"bucket": "uns/aw", "n_train": 77387, "n_val": 3496, "draw": 2.5, "loss": 3.211, "mean_w": 1.826, "passes": 5.29}
+  {"bucket": "uns/launch", "n_train": 45014, "n_val": 2360, "draw": 1.5, "loss": 1.939, "mean_w": 1.838, "passes": 5.46}
+  {"bucket": "uns/other", "n_train": 1254158, "n_val": 64439, "draw": 27.85, "loss": 26.353, "mean_w": 1.345, "passes": 3.64}
+  {"bucket": "obs/other", "n_train": 746404, "n_val": 41595, "draw": 4.0, "loss": 8.353, "mean_w": 2.969, "passes": 0.88}
+  {"bucket": "clo/turn", "n_train": 303050, "n_val": 16268, "draw": 7.0, "loss": 18.088, "mean_w": 3.673, "passes": 3.78}
+  {"bucket": "clo/ovs", "n_train": 5439, "n_val": 275, "draw": 0.35, "loss": 0.151, "mean_w": 0.612, "passes": 10.54}
+  {"bucket": "clo/postturn", "n_train": 47307, "n_val": 2526, "draw": 1.5, "loss": 0.646, "mean_w": 0.612, "passes": 5.2}
+  {"bucket": "clo/other", "n_train": 758963, "n_val": 40779, "draw": 16.15, "loss": 7.044, "mean_w": 0.62, "passes": 3.49}
+  {"bucket": "aly/other", "n_train": 425285, "n_val": 19450, "draw": 4.0, "loss": 2.872, "mean_w": 1.021, "passes": 1.54}
+  {"bucket": "sch/other", "n_train": 387802, "n_val": 19901, "draw": 3.5, "loss": 2.303, "mean_w": 0.935, "passes": 1.48}
+  {"bucket": "obs/dag", "n_train": 165252, "n_val": 8894, "draw": 3.5, "loss": 7.805, "mean_w": 3.17, "passes": 3.47}
+FAMILY TABLE {"map": {"draw": 21.0, "loss": 15.49}, "rot": {"draw": 7.0, "loss": 5.62}, "uns": {"draw": 32.0, "loss": 31.63}, "obs": {"draw": 7.5, "loss": 16.16}, "clo": {"draw": 25.0, "loss": 25.93}, "aly": {"draw": 4.0, "loss": 2.87}, "sch": {"draw": 3.5, "loss": 2.3}}
+TABLES ONLY -> logs/tables_r2.json

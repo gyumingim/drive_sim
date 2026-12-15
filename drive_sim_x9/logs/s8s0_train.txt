@@ -1,0 +1,42 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+loaded data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+samples train 5619261 val 20000 maps 34900 prep 18s
+init {"full": "../drive_sim_x8/data/student_s7.pt"}
+start x man cap 8.0: 71310 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14959 of 80927 weighted man samples
+total weight cap 6.0: 5964 samples capped
+phase counts (weight>0) {"cruise": 4883458, "stop_hold": 89679, "stop_done_go": 60970, "lane_borrow": 209302, "turn_approach": 96558, "turn_reverse": 19368, "turn_forward": 39431, "turn_cusp": 7169}
+lane-borrow samples 321885 (x6.0, 5.45%), turn-around incl. approach 297253 (x6.0, 5.03%)
+start-moving samples 190883 (x5.0), turn-around samples 200695 (x6.0), by src {-1: 2318115, 0: 551346, 1: 817803, 2: 798114, 3: 824558, 4: 315767, 5: 285574}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 309713 new train samples, ~1.24 passes over them
+expected loss share % {"map": 19.7, "rot": 8.1, "uns": 13.6, "obs": 22.4, "clo": 28.7, "aly": 4.1, "sch": 3.4, "turn-around (man)": 11.0}
+expected loss share by phase % {"cruise": 58.1, "stop_hold": 1.4, "stop_done_go": 2.5, "lane_borrow": 18.2, "turn_approach": 8.9, "turn_reverse": 3.3, "turn_forward": 6.2, "turn_cusp": 1.4}
+{"epoch": 1, "train_l1": 0.2739099541064855, "val_ade": 0.4456016719341278, "val_fde": 0.8182949423789978, "val_ade_by_src": {"map": 0.261, "rot": 0.807, "uns": 0.423, "obs": 0.561, "clo": 0.436, "aly": 0.942, "sch": 0.278}, "val_ade_man": 1.143, "val_phase_acc": 0.9617, "val_phase_acc_by": {"cruise": 0.982, "stop_hold": 0.584, "stop_done_go": 0.992, "lane_borrow": 0.927, "turn_approach": 1.0, "turn_reverse": 0.4, "turn_forward": 0.956, "turn_cusp": 0.694}, "minutes": 22.22, "steps": 925}
+time budget reached
+done 22.22 min

@@ -1,0 +1,10 @@
+{
+ "started": "2026-12-10 14:44:48",
+ "phase": "data",
+ "step": "dagger",
+ "note": "DAgger 2x1000 eps (s8s0 policy, dual labels old/fix10, seeds 53.0M/53.1M) running",
+ "eta": "~17:45",
+ "updated": "2026-12-10 14:52:38",
+ "adoption_rule": "gate3 (x9 rules) vs s2_ref10 (x10 code); candidates c10f_s0,c10f_s1,c10c_s0,c10c_s1; adopt GATE PASS with max dev success total, tie -> fewer clo contacts; none -> s2 stays. Night sets only for scen-part passers. Fix-effect claim needs both fix seeds < paired control in final clo contacts. See decisions.md",
+ "adoption_rule_written": "2026-12-10 14:53:30"
+}

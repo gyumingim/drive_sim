@@ -1,0 +1,57 @@
+[04:14:09] DAgger 2 exists, reused
+man share 2.2 %
+[04:14:09] iter2 train
+init {"full": "data/student_s6_iter1.pt"}
+start x man cap 8.0: 70331 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 177281 old man-mode samples (files < 99)
+weight 0 for 294135 old obs samples (files < 9)
+new-data share 0.5: 308789 new train samples, ~1.24 passes over them
+expected loss share % {"map": 20.1, "rot": 7.3, "uns": 35.2, "obs": 21.4, "clo": 9.3, "aly": 3.4, "sch": 3.2, "turn-around (man)": 0.0}
+done 10.48 min
+gate eval s6_iter2 done 04:33:31
+[s6_iter2] rot: 41->45 /50 (+4) fault 4->4 
+[s6_iter2] uns: 67->76 /100 (+9) fault 4->3 stop-viol 16->4 timeout 7->13 
+[s6_iter2] obs: 41->44 /50 (+3) fault 8->0 under 0.02->0.0 
+[s6_iter2] clo: 29->29 /50 (+0) fault 0->5 turnaround 0/21->0/21 FAIL
+[s6_iter2] aly: 50->50 /50 (+0) fault 0->0 
+[s6_iter2] sch: 50->50 /50 (+0) fault 0->0 
+[s6_iter2] orig: success 0.970->0.970 fault 0->0 /100 
+[s6_iter2] tee: success 0.920->0.900 fault 0->0 /50 
+[s6_iter2] skew: success 1.000->0.980 fault 0->0 /50 
+[s6_iter2] narrow: success 0.960->0.960 fault 0->0 /50 
+[s6_iter2] double: success 1.000->1.000 fault 0->0 /50 
+[s6_iter2] curve: success 0.940->0.960 fault 0->0 /50 
+[s6_iter2] pers: success 0.883->0.870 fault 7->9 /300 
+[s6_iter2] persbig: success 0.905->0.887 fault 17->24 /1000 FAIL
+[s6_iter2] GATE FAIL
+data/eval_s/s6_iter2.json 21 {'timeout during turn': 9, 'collision during turn': 12}
+[04:33:32] DAgger 3
+man share 0.9 %
+[04:38:27] iter3 train
+init {"full": "data/student_s6_iter2.pt"}
+start x man cap 8.0: 70905 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 179084 old man-mode samples (files < 99)
+weight 0 for 294135 old obs samples (files < 9)
+new-data share 0.5: 294139 new train samples, ~1.31 passes over them
+expected loss share % {"map": 20.8, "rot": 7.7, "uns": 29.4, "obs": 24.9, "clo": 9.6, "aly": 3.9, "sch": 3.7, "turn-around (man)": 0.0}
+done 9.71 min
+gate eval s6_iter3 done 04:55:25
+[s6_iter3] rot: 41->45 /50 (+4) fault 4->3 
+[s6_iter3] uns: 67->77 /100 (+10) fault 4->5 stop-viol 16->4 timeout 7->8 
+[s6_iter3] obs: 41->22 /50 (-19) fault 8->23 under 0.02->0.46 FAIL
+[s6_iter3] clo: 29->29 /50 (+0) fault 0->2 turnaround 0/21->0/21 FAIL
+[s6_iter3] aly: 50->50 /50 (+0) fault 0->0 
+[s6_iter3] sch: 50->50 /50 (+0) fault 0->0 
+[s6_iter3] orig: success 0.970->0.970 fault 0->0 /100 
+[s6_iter3] tee: success 0.920->0.880 fault 0->0 /50 
+[s6_iter3] skew: success 1.000->0.980 fault 0->0 /50 
+[s6_iter3] narrow: success 0.960->0.940 fault 0->0 /50 
+[s6_iter3] double: success 1.000->1.000 fault 0->0 /50 
+[s6_iter3] curve: success 0.940->0.940 fault 0->0 /50 
+[s6_iter3] pers: success 0.883->0.883 fault 7->6 /300 
+[s6_iter3] persbig: success 0.905->0.894 fault 17->18 /1000 
+[s6_iter3] GATE FAIL
+data/eval_s/s6_iter3.json 21 {'collision during turn': 4, 'timeout during turn': 17}
+[04:55:26] PIPELINE DONE

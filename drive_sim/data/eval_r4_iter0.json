@@ -1,0 +1,2968 @@
+{
+ "created": "2026-12-09 19:04:14",
+ "tag": "r4_iter0",
+ "ckpt": "data/student_r4_iter0.pt",
+ "seeds": [
+  100000,
+  100099
+ ],
+ "deadzone": 0.5,
+ "controller": "shared pure-pursuit + speed-from-waypoints (sim.World.control)",
+ "metrics": {
+  "expert": {
+   "completed": 0.96,
+   "progress": 0.9788,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.04,
+   "avg_speed": 3.5828
+  },
+  "student": {
+   "completed": 0.96,
+   "progress": 0.9785,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "red": 0.0,
+   "off_route": 0.0,
+   "timeout": 0.04,
+   "avg_speed": 3.4461
+  }
+ },
+ "per_seed": [
+  {
+   "seed": 100000,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 434,
+    "avg_speed": 2.17016306928979,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 441,
+    "avg_speed": 2.148319041841725,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100001,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 158,
+    "avg_speed": 6.086113657634005,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 167,
+    "avg_speed": 5.770946271013907,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100002,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 273,
+    "avg_speed": 3.1460447895512633,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 278,
+    "avg_speed": 3.073442480961976,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100003,
+   "tags": [
+    "직진",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 94,
+    "avg_speed": 8.784422203288676,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 97,
+    "avg_speed": 8.549436186304009,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100004,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 295,
+    "avg_speed": 3.26541022231561,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 298,
+    "avg_speed": 3.235386334690607,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100005,
+   "tags": [
+    "직진"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 97,
+    "avg_speed": 8.886318570638505,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 99,
+    "avg_speed": 8.725991885212315,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100006,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 233,
+    "avg_speed": 3.5122488795323443,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 236,
+    "avg_speed": 3.4512286848756695,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100007,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 497,
+    "avg_speed": 2.0050541097101795,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 497,
+    "avg_speed": 1.9847420517676744,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100008,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 161,
+    "avg_speed": 5.441223145816702,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 164,
+    "avg_speed": 5.305563269359682,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100009,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 351,
+    "avg_speed": 2.6757180510740732,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 351,
+    "avg_speed": 2.6489164427006706,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100010,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 186,
+    "avg_speed": 5.316856231039389,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 199,
+    "avg_speed": 4.9587296016547295,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100011,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 343,
+    "avg_speed": 2.6422607870203714,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 341,
+    "avg_speed": 2.6522070043353216,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100012,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 476,
+    "avg_speed": 1.7702921252330646,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 476,
+    "avg_speed": 1.7522768575072216,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100013,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 151,
+    "avg_speed": 6.335279701603364,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 155,
+    "avg_speed": 6.142685590681714,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100014,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 217,
+    "avg_speed": 4.587526098269585,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 225,
+    "avg_speed": 4.419628023336012,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100015,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 420,
+    "avg_speed": 2.372490720258689,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 427,
+    "avg_speed": 2.338343301996797,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100016,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 288,
+    "avg_speed": 3.1728141054331194,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 290,
+    "avg_speed": 3.1391994332760147,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100017,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 418,
+    "avg_speed": 2.0299010648019684,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 419,
+    "avg_speed": 2.0286906344502422,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100018,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 460,
+    "avg_speed": 1.7849625492411023,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 464,
+    "avg_speed": 1.7753153627951912,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100019,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 398,
+    "avg_speed": 1.6591199215159476,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 402,
+    "avg_speed": 1.651571532149745,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100020,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 410,
+    "avg_speed": 2.0813861183539735,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 410,
+    "avg_speed": 2.0464665728505085,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100021,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 181,
+    "avg_speed": 4.530652524835401,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 185,
+    "avg_speed": 4.4683418159639015,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100022,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 386,
+    "avg_speed": 1.9520173986361242,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 390,
+    "avg_speed": 1.9422456037759952,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100023,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 177,
+    "avg_speed": 5.576975917179228,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 179,
+    "avg_speed": 5.503357852490093,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100024,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 208,
+    "avg_speed": 4.238349554667338,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 214,
+    "avg_speed": 4.157058955026251,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100025,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 225,
+    "avg_speed": 3.735801898921523,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 228,
+    "avg_speed": 3.721543925309488,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100026,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 154,
+    "avg_speed": 4.667903867283146,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 159,
+    "avg_speed": 4.536955006512675,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100027,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 335,
+    "avg_speed": 2.195244864179792,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 337,
+    "avg_speed": 2.1935690884894186,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100028,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 150,
+    "avg_speed": 6.7288978072825145,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 157,
+    "avg_speed": 6.39239487491359,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100029,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.46607115142742844,
+    "steps": 600,
+    "avg_speed": 0.7480324770280832,
+    "timeout": 1
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.4643073679056413,
+    "steps": 600,
+    "avg_speed": 0.7447833750608887,
+    "timeout": 1
+   }
+  },
+  {
+   "seed": 100030,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 358,
+    "avg_speed": 2.8509625696948273,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 356,
+    "avg_speed": 2.8543567136283943,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100031,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 182,
+    "avg_speed": 4.806238065371106,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 183,
+    "avg_speed": 4.751805903480789,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100032,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 307,
+    "avg_speed": 2.89400082284763,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 309,
+    "avg_speed": 2.8599437063289694,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100033,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 281,
+    "avg_speed": 2.719855487993135,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 281,
+    "avg_speed": 2.688699551438446,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100034,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 454,
+    "avg_speed": 2.162452032212401,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 455,
+    "avg_speed": 2.1382317763128897,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100035,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 494,
+    "avg_speed": 1.7176543804171889,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 497,
+    "avg_speed": 1.7110498942251675,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100036,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 270,
+    "avg_speed": 2.725844247621491,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 272,
+    "avg_speed": 2.6822917062423053,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100037,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.4572356105625259,
+    "steps": 600,
+    "avg_speed": 0.7338222878604524,
+    "timeout": 1
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.40119061409294576,
+    "steps": 600,
+    "avg_speed": 0.6431652331161275,
+    "timeout": 1
+   }
+  },
+  {
+   "seed": 100038,
+   "tags": [
+    "직진"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 88,
+    "avg_speed": 8.457242963022146,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 88,
+    "avg_speed": 8.471497601829572,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100039,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 450,
+    "avg_speed": 1.706636559713735,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 453,
+    "avg_speed": 1.6887847855036122,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100040,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 293,
+    "avg_speed": 3.116043558371409,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 298,
+    "avg_speed": 3.077491074834757,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100041,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 351,
+    "avg_speed": 2.559679332584706,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 352,
+    "avg_speed": 2.5470601048524517,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100042,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 270,
+    "avg_speed": 3.59340780905794,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 573,
+    "avg_speed": 1.678305836000053,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100043,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 398,
+    "avg_speed": 2.5305398589396773,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 398,
+    "avg_speed": 2.5097623050428695,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100044,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 188,
+    "avg_speed": 3.936567200559602,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 222,
+    "avg_speed": 3.31349589253127,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100045,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 455,
+    "avg_speed": 1.918668154851845,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 458,
+    "avg_speed": 1.916649663573503,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100046,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 161,
+    "avg_speed": 5.269463574378232,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 165,
+    "avg_speed": 5.1482055841084575,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100047,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 441,
+    "avg_speed": 1.937705988811239,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 446,
+    "avg_speed": 1.9341050687710233,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100048,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 393,
+    "avg_speed": 2.2199232081152536,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 394,
+    "avg_speed": 2.201495051866204,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100049,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 397,
+    "avg_speed": 2.3202132764451253,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 400,
+    "avg_speed": 2.3154103028532296,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100050,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 374,
+    "avg_speed": 2.6796284082034836,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 375,
+    "avg_speed": 2.670894485660775,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100051,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 309,
+    "avg_speed": 3.0104410244511524,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.5226845893853784,
+    "steps": 600,
+    "avg_speed": 0.8032174127472743,
+    "timeout": 1
+   }
+  },
+  {
+   "seed": 100052,
+   "tags": [
+    "좌회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 189,
+    "avg_speed": 4.46723806333018,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 190,
+    "avg_speed": 4.435836060022976,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100053,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 260,
+    "avg_speed": 2.9225956170766842,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 262,
+    "avg_speed": 2.890783967619919,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100054,
+   "tags": [
+    "직진"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 90,
+    "avg_speed": 9.036341608608407,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 94,
+    "avg_speed": 8.739662584043183,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100055,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 168,
+    "avg_speed": 4.409988233164825,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 174,
+    "avg_speed": 4.251468841454303,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100056,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 237,
+    "avg_speed": 4.1750051877452625,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 234,
+    "avg_speed": 4.183547037461038,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100057,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 446,
+    "avg_speed": 1.9370449921034323,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 449,
+    "avg_speed": 1.9365950187745389,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100058,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 192,
+    "avg_speed": 4.576690276289327,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 196,
+    "avg_speed": 4.429335698957811,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100059,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 142,
+    "avg_speed": 6.513969337240412,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 144,
+    "avg_speed": 6.389362135882719,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100060,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 413,
+    "avg_speed": 2.149094449195056,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 417,
+    "avg_speed": 2.135880225890933,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100061,
+   "tags": [
+    "직진"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 109,
+    "avg_speed": 7.449430591903972,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 112,
+    "avg_speed": 7.2622654661752515,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100062,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 354,
+    "avg_speed": 2.7711013654281462,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 355,
+    "avg_speed": 2.7490342005577517,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100063,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 322,
+    "avg_speed": 2.265770761563193,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 324,
+    "avg_speed": 2.249218000696461,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100064,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 243,
+    "avg_speed": 3.7074036300907665,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 255,
+    "avg_speed": 3.5620622652777034,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100065,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 213,
+    "avg_speed": 3.6693827071225584,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 218,
+    "avg_speed": 3.6034566806194115,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100066,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.46931596715952717,
+    "steps": 600,
+    "avg_speed": 0.7524451160636235,
+    "timeout": 1
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.4632651576169685,
+    "steps": 600,
+    "avg_speed": 0.7412302966954495,
+    "timeout": 1
+   }
+  },
+  {
+   "seed": 100067,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 187,
+    "avg_speed": 4.0919436169919345,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 195,
+    "avg_speed": 3.8822429890327164,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100068,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 152,
+    "avg_speed": 5.278400011906438,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 157,
+    "avg_speed": 5.104381834191784,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100069,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 189,
+    "avg_speed": 5.278304269202083,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 203,
+    "avg_speed": 4.876242845664355,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100070,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 260,
+    "avg_speed": 3.535942324698575,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 265,
+    "avg_speed": 3.4741825880894925,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100071,
+   "tags": [
+    "직진",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 120,
+    "avg_speed": 8.039481230970813,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 124,
+    "avg_speed": 7.798303437654848,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100072,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 410,
+    "avg_speed": 1.9569878068656874,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 410,
+    "avg_speed": 1.9260558904827365,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100073,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 425,
+    "avg_speed": 1.7541250003149218,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 426,
+    "avg_speed": 1.757344139156128,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100074,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 344,
+    "avg_speed": 2.892248110414386,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 345,
+    "avg_speed": 2.893777349415376,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100075,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 333,
+    "avg_speed": 2.755224566631305,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 335,
+    "avg_speed": 2.7277389462125985,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100076,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 300,
+    "avg_speed": 3.047033256575179,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 301,
+    "avg_speed": 3.031112443115798,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100077,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 253,
+    "avg_speed": 3.1391673736371732,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 251,
+    "avg_speed": 3.1526538180465566,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100078,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 440,
+    "avg_speed": 1.5510305167139915,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 441,
+    "avg_speed": 1.5468373803142457,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100079,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 399,
+    "avg_speed": 1.7253304486866083,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 396,
+    "avg_speed": 1.7295007457048934,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100080,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 230,
+    "avg_speed": 3.068132006729926,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 233,
+    "avg_speed": 3.0284759625277666,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100081,
+   "tags": [
+    "우회전"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 158,
+    "avg_speed": 5.535527853557864,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 165,
+    "avg_speed": 5.351904015477454,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100082,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 277,
+    "avg_speed": 3.1460489093250903,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 281,
+    "avg_speed": 3.1049815061133335,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100083,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 368,
+    "avg_speed": 2.7289687849348057,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 368,
+    "avg_speed": 2.70514907946275,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100084,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 396,
+    "avg_speed": 2.489932468478951,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 398,
+    "avg_speed": 2.464360779984546,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100085,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 329,
+    "avg_speed": 2.637991745895891,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 331,
+    "avg_speed": 2.5906892558324603,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100086,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 500,
+    "avg_speed": 1.9637283736564246,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 500,
+    "avg_speed": 1.9565089313355957,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100087,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 242,
+    "avg_speed": 3.312010753920897,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 243,
+    "avg_speed": 3.3104860857299894,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100088,
+   "tags": [
+    "좌회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 215,
+    "avg_speed": 3.7783311212354858,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 214,
+    "avg_speed": 3.7747833227423606,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100089,
+   "tags": [
+    "좌회전",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 163,
+    "avg_speed": 6.221351319923657,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 459,
+    "avg_speed": 2.2071172835351707,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100090,
+   "tags": [
+    "직진",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 0,
+    "progress": 0.48240057604993797,
+    "steps": 600,
+    "avg_speed": 0.7818521054440223,
+    "timeout": 1
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 419,
+    "avg_speed": 2.36768343266503,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100091,
+   "tags": [
+    "직진"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 113,
+    "avg_speed": 8.616250386361905,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 115,
+    "avg_speed": 8.436135190642545,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100092,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 262,
+    "avg_speed": 3.0629234307501982,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 271,
+    "avg_speed": 2.974666959021929,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100093,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 336,
+    "avg_speed": 2.607544207388335,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 343,
+    "avg_speed": 2.576396126148667,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100094,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 510,
+    "avg_speed": 1.9385859360565099,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 512,
+    "avg_speed": 1.9080424866604868,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100095,
+   "tags": [
+    "직진",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 162,
+    "avg_speed": 6.188899710334405,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 163,
+    "avg_speed": 6.177565259790726,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100096,
+   "tags": [
+    "좌회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 426,
+    "avg_speed": 2.4165837042284806,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 422,
+    "avg_speed": 2.4265773683883562,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100097,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 288,
+    "avg_speed": 2.3229186952120155,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 290,
+    "avg_speed": 2.3082539338699872,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100098,
+   "tags": [
+    "우회전",
+    "빨간불"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 124,
+    "avg_speed": 5.581197644891968,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 129,
+    "avg_speed": 5.425967107497746,
+    "timeout": 0
+   }
+  },
+  {
+   "seed": 100099,
+   "tags": [
+    "우회전",
+    "빨간불",
+    "보행자"
+   ],
+   "expert": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 173,
+    "avg_speed": 4.062983591184173,
+    "timeout": 0
+   },
+   "student": {
+    "collision_car": 0,
+    "collision_ped": 0,
+    "red": 0,
+    "off_route": 0,
+    "completed": 1,
+    "progress": 1.0,
+    "steps": 176,
+    "avg_speed": 3.9872938942199925,
+    "timeout": 0
+   }
+  }
+ ]
+}

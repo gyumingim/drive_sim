@@ -1,0 +1,107 @@
+== anchors
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 0s
+ANCHORS data/_smoke_anchors.json count [1338, 4243, 577, 664, 1393, 1033, 1618, 717, 1617, 1271, 749, 253, 4, 526, 1924, 2073] len [0.0, 39.0, 21.4, 9.1, 29.7, 31.7, 27.3, 24.3, 2.9, 27.6, 13.8, 18.4, 0.9, 19.7, 39.0, 35.4]
+== base
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 0s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/aw", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/launch", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/turn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/postturn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "aly/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "sch/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/dag", "n_train": 54437, "n_val": 2931, "draw": 100.0, "loss": 100.0, "mean_w": 3.237, "passes": 0.04}
+FAMILY TABLE {"map": {"draw": 0.0, "loss": 0.0}, "rot": {"draw": 0.0, "loss": 0.0}, "uns": {"draw": 0.0, "loss": 0.0}, "obs": {"draw": 100.0, "loss": 100.0}, "clo": {"draw": 0.0, "loss": 0.0}, "aly": {"draw": 0.0, "loss": 0.0}, "sch": {"draw": 0.0, "loss": 0.0}}
+GPU store 56437 samples, 0.00 GB allocated, build 0s; util 1, 51, 54.76, 3833
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"step": 10, "train_loss": 8.42626, "m3_col_pen": null, "m3_off_pen": null, "lr": 0.000525, "steps_per_s": 10.09, "gpu": "2, 51, 54.80, 3839", "val_loss": 6.41244, "val_ade": 10.4635, "val_fde": 21.1609, "val_phase_acc": 0.0415, "val_ade_by_bucket": {"obs/dag": 10.464}}
+{"step": 20, "train_loss": 5.39135, "m3_col_pen": null, "m3_off_pen": null, "lr": 0.0001586, "steps_per_s": 9.98, "gpu": "2, 51, 54.31, 3835", "val_loss": 4.5563, "val_ade": 7.8274, "val_fde": 16.9924, "val_phase_acc": 0.5735, "val_ade_by_bucket": {"obs/dag": 7.827}}
+{"step": 30, "train_loss": 4.48968, "m3_col_pen": null, "m3_off_pen": null, "lr": 2.1e-06, "steps_per_s": 10.19, "gpu": "0, 51, 54.72, 3835", "val_loss": 4.27741, "val_ade": 7.4468, "val_fde": 16.2781, "val_phase_acc": 0.572, "val_ade_by_bucket": {"obs/dag": 7.447}}
+DONE TRAIN data/_smoke_base.pt 30 steps
+== orig
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 0s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/aw", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/launch", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/turn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/postturn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "aly/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "sch/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/dag", "n_train": 54437, "n_val": 2931, "draw": 100.0, "loss": 100.0, "mean_w": 3.237, "passes": 0.04}
+FAMILY TABLE {"map": {"draw": 0.0, "loss": 0.0}, "rot": {"draw": 0.0, "loss": 0.0}, "uns": {"draw": 0.0, "loss": 0.0}, "obs": {"draw": 100.0, "loss": 100.0}, "clo": {"draw": 0.0, "loss": 0.0}, "aly": {"draw": 0.0, "loss": 0.0}, "sch": {"draw": 0.0, "loss": 0.0}}
+GPU store 56437 samples, 0 GB allocated, build 0s; util 2, 51, 54.59, 3832
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"step": 10, "train_loss": 8.42626, "lr": 0.000525, "steps_per_s": 9.69, "gpu": "0, 51, 54.23, 3832", "val_loss": 6.41244, "val_ade": 10.4635, "val_fde": 21.1609, "val_phase_acc": 0.0415, "val_ade_by_bucket": {"obs/dag": 10.464}}
+{"step": 20, "train_loss": 5.39135, "lr": 0.0001586, "steps_per_s": 9.12, "gpu": "1, 51, 54.52, 3832", "val_loss": 4.5563, "val_ade": 7.8274, "val_fde": 16.9924, "val_phase_acc": 0.5735, "val_ade_by_bucket": {"obs/dag": 7.827}}
+{"step": 30, "train_loss": 4.48968, "lr": 2.1e-06, "steps_per_s": 9.65, "gpu": "2, 51, 54.70, 3832", "val_loss": 4.27741, "val_ade": 7.4468, "val_fde": 16.2781, "val_phase_acc": 0.572, "val_ade_by_bucket": {"obs/dag": 7.447}}
+DONE TRAIN data/_smoke_orig.pt 30 steps
+== mm
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 0s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/aw", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/launch", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/turn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/postturn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "aly/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "sch/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/dag", "n_train": 54437, "n_val": 2931, "draw": 100.0, "loss": 100.0, "mean_w": 3.237, "passes": 0.04}
+FAMILY TABLE {"map": {"draw": 0.0, "loss": 0.0}, "rot": {"draw": 0.0, "loss": 0.0}, "uns": {"draw": 0.0, "loss": 0.0}, "obs": {"draw": 100.0, "loss": 100.0}, "clo": {"draw": 0.0, "loss": 0.0}, "aly": {"draw": 0.0, "loss": 0.0}, "sch": {"draw": 0.0, "loss": 0.0}}
+GPU store 56437 samples, 0.00 GB allocated, build 0s; util 0, 51, 54.34, 3833
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"step": 10, "train_loss": 1.73591, "m3_col_pen": null, "m3_off_pen": null, "lr": 0.000525, "steps_per_s": 8.35, "gpu": "0, 51, 54.62, 3833", "val_mode_acc": 0.1815, "val_winner_ade": 1.1041, "val_loss": 1.38921, "val_ade": 6.7972, "val_fde": 12.8147, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.797}}
+{"step": 20, "train_loss": 1.29044, "m3_col_pen": null, "m3_off_pen": null, "lr": 0.0001586, "steps_per_s": 9.01, "gpu": "2, 51, 54.65, 3831", "val_mode_acc": 0.1815, "val_winner_ade": 1.0382, "val_loss": 1.2905, "val_ade": 6.8637, "val_fde": 13.0058, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.864}}
+{"step": 30, "train_loss": 1.24639, "m3_col_pen": null, "m3_off_pen": null, "lr": 2.1e-06, "steps_per_s": 9.27, "gpu": "2, 51, 54.30, 3831", "val_mode_acc": 0.1815, "val_winner_ade": 1.0299, "val_loss": 1.27762, "val_ade": 6.8283, "val_fde": 13.0294, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.828}}
+DONE TRAIN data/_smoke_mm.pt 30 steps
+== mm_m3
+loaded drive_sim_r2/data/r2o_d0.npz: 57368 -> 57368 (w>0), label wps_fix11, 0s
+FUT attached [{"file": "drive_sim_r2/data/r2o_d0.npz", "n": 57368, "with_agents": 39018}]
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/aw", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/launch", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/turn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/ovs", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/postturn", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "clo/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "aly/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "sch/other", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/dag", "n_train": 54437, "n_val": 2931, "draw": 100.0, "loss": 100.0, "mean_w": 3.237, "passes": 0.04}
+FAMILY TABLE {"map": {"draw": 0.0, "loss": 0.0}, "rot": {"draw": 0.0, "loss": 0.0}, "uns": {"draw": 0.0, "loss": 0.0}, "obs": {"draw": 100.0, "loss": 100.0}, "clo": {"draw": 0.0, "loss": 0.0}, "aly": {"draw": 0.0, "loss": 0.0}, "sch": {"draw": 0.0, "loss": 0.0}}
+GPU store 56437 samples, 0.00 GB allocated, build 0s; util 0, 51, 54.47, 3831
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"step": 10, "train_loss": 1.74123, "m3_col_pen": 0.01524, "m3_off_pen": 0.13042, "lr": 0.000525, "steps_per_s": 6.88, "gpu": "0, 51, 54.61, 3831", "val_mode_acc": 0.1815, "val_winner_ade": 1.1015, "val_loss": 1.38898, "val_ade": 6.8014, "val_fde": 12.8247, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.801}}
+{"step": 20, "train_loss": 1.30848, "m3_col_pen": 0.00889, "m3_off_pen": 0.47728, "lr": 0.0001586, "steps_per_s": 7.2, "gpu": "2, 51, 54.82, 3831", "val_mode_acc": 0.1815, "val_winner_ade": 1.039, "val_loss": 1.29172, "val_ade": 6.8446, "val_fde": 12.9556, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.845}}
+{"step": 30, "train_loss": 1.26182, "m3_col_pen": 0.00932, "m3_off_pen": 0.38331, "lr": 2.1e-06, "steps_per_s": 7.56, "gpu": "2, 51, 54.65, 3831", "val_mode_acc": 0.1815, "val_winner_ade": 1.0322, "val_loss": 1.27699, "val_ade": 6.8297, "val_fde": 13.0132, "val_phase_acc": 0.492, "val_ade_by_bucket": {"obs/dag": 6.83}}
+DONE TRAIN data/_smoke_mm3.pt 30 steps
+BASE_vs_ORIG train [8.42626, 5.39135, 4.48968] [8.42626, 5.39135, 4.48968] val [6.41244, 4.5563, 4.27741] [6.41244, 4.5563, 4.27741] IDENTICAL
+MM3 vals [{"step": 10, "train_loss": 1.74123, "m3_col_pen": 0.01524, "m3_off_pen": 0.13042, "val_loss": 1.38898, "val_mode_acc": 0.1815, "val_winner_ade": 1.1015, "val_ade": 6.8014}, {"step": 20, "train_loss": 1.30848, "m3_col_pen": 0.00889, "m3_off_pen": 0.47728, "val_loss": 1.29172, "val_mode_acc": 0.1815, "val_winner_ade": 1.039, "val_ade": 6.8446}, {"step": 30, "train_loss": 1.26182, "m3_col_pen": 0.00932, "m3_off_pen": 0.38331, "val_loss": 1.27699, "val_mode_acc": 0.1815, "val_winner_ade": 1.0322, "val_ade": 6.8297}]
+SMOKE DONE

@@ -1,0 +1,9 @@
+200/1600 82s
+400/1600 192s
+600/1600 287s
+800/1600 385s
+1000/1600 514s
+1200/1600 553s
+1400/1600 572s
+1600/1600 598s
+EVAL13 c14b_s2 final {"clo": {"n": 200, "ok": 159, "fault": 1, "unavoid": 0, "red": 40, "timeout": 0, "off": 0, "turnaround_n": 106, "turnaround_ok": 65, "postturn_viol": 40, "postturn_car_coll": 1, "postturn_car_fault": 1}, "uns_aw": {"n": 100, "ok": 85, "fault": 3, "unavoid": 1, "red": 2, "timeout": 9, "off": 0}, "uns": {"n": 500, "ok": 402, "fault": 23, "unavoid": 19, "red": 0, "timeout": 56, "off": 0}, "rot": {"n": 200, "ok": 176, "fault": 11, "unavoid": 0, "red": 0, "timeout": 12, "off": 1}, "obs": {"n": 200, "ok": 178, "fault": 7, "unavoid": 0, "red": 0, "timeout": 15, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 599s

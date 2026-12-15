@@ -1,0 +1,84 @@
+{
+ "created": "2026-12-09 21:37:53",
+ "episodes": 4,
+ "seed0": 2000000,
+ "samples": 267,
+ "policy": "data/smoke/student_s_warm0.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.5,
+ "fams": [
+  "rot",
+  "uns",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "map": {
+   "n": 2,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 4.3594
+  },
+  "aly": {
+   "n": 1,
+   "completed": 0.0,
+   "collision_car": 1.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 6.6516
+  },
+  "uns": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.4127
+  }
+ },
+ "samples_by_src": {
+  "-1": 182,
+  "1": 72,
+  "4": 13
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "aly": 1,
+  "uns": 1,
+  "tee": 2
+ },
+ "near_violators": {
+  "distr": 1,
+  "dash": 1,
+  "aggr": 1
+ },
+ "ambush": {
+  "cutin": 1,
+  "None": 2,
+  "dash": 1
+ },
+ "seconds": 4.8
+}

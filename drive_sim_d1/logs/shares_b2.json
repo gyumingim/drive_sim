@@ -1,0 +1,36 @@
+{
+ "created": "2026-12-14 04:55:03",
+ "arm": "base",
+ "pred_w": 0.0,
+ "dis": 1,
+ "loss_mult": {
+  "rot": 0.9469,
+  "uns": 1.2189,
+  "obs": 0.949,
+  "clo": 0.6122,
+  "aly": 0.9972,
+  "sch": 0.935
+ },
+ "loss_mult_note": "r2 recipe: fixed family loss multipliers (s12 src_mult), before the x6 cap",
+ "inputs": [
+  "logs/shares_r2_copy.json (r2 bucket_draw)",
+  "decisions.md section 5"
+ ],
+ "bucket_draw": {
+  "map/other": 0.21,
+  "rot/other": 0.07,
+  "uns/ovs": 0.0015,
+  "uns/aw": 0.025,
+  "uns/launch": 0.015,
+  "uns/other": 0.2785,
+  "obs/other": 0.04,
+  "clo/turn": 0.07,
+  "clo/ovs": 0.0034999999999999996,
+  "clo/postturn": 0.015,
+  "clo/other": 0.16149999999999998,
+  "aly/other": 0.04,
+  "sch/other": 0.035,
+  "obs/dag": 0.035
+ },
+ "change_vs_base": {}
+}

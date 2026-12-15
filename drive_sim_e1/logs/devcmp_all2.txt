@@ -1,0 +1,24 @@
+d_aly 300 {'ok': 299, 'fault': 1} -> {'ok': 299, 'fault': 1} worse 0 better 0
+   remaining causes {'rude_violator': 1}
+d_clo 300 {'ok': 300} -> {'ok': 300} worse 0 better 0
+   remaining causes {}
+d_obs 300 {'ok': 288, 'timeout': 12} -> {'ok': 300} worse 0 better 12
+   remaining causes {}
+d_rot 300 {'ok': 280, 'timeout': 20} -> {'ok': 281, 'timeout': 19} worse 0 better 1
+   remaining causes {'npc_gridlock': 4, 'time_budget': 13, 'zone_multi': 2}
+d_sch 300 {'ok': 300} -> {'ok': 300} worse 0 better 0
+   remaining causes {}
+d_sig 300 {'ok': 288, 'timeout': 11, 'fault': 1} -> {'ok': 292, 'timeout': 7, 'fault': 1} worse 0 better 4
+   remaining causes {'npc_gridlock': 3, 'other': 3, 'ped_wait': 1, 'gap_or_contact_other': 1}
+d_uns 300 {'ok': 281, 'timeout': 11, 'fault': 1, 'unavoid': 7} -> {'ok': 290, 'timeout': 9, 'fault': 1} worse 2 better 11
+   NEW FAIL 3102000161 timeout time_budget zone_visibility None None None
+   NEW FAIL 3102000214 timeout time_budget car [26, 'moving'] None None
+   remaining causes {'time_budget': 4, 'npc_gridlock': 2, 'deadlock_mutual_yield': 2, 'other': 1, 'rude_violator': 1}
+d_unsaw 300 {'ok': 296, 'timeout': 4} -> {'ok': 297, 'timeout': 3} worse 0 better 1
+   remaining causes {'npc_gridlock': 2, 'zone_multi': 1}
+d_y5 300 {'ok': 255, 'timeout': 19, 'fault': 18, 'unavoid': 2, 'off': 6} -> {'ok': 276, 'timeout': 14, 'fault': 2, 'off': 8} worse 4 better 25
+   NEW FAIL 3109000142 timeout ped_wait ped None None None
+   NEW FAIL 3109000199 timeout other light None None None
+   NEW FAIL 3109000205 timeout deadlock_mutual_yield car [12, 'ego'] None None
+   NEW FAIL 3109000284 timeout ped_wait ped None None None
+   remaining causes {'other': 12, 'npc_gridlock': 6, 'gap_or_contact_other': 2, 'ped_wait': 3, 'deadlock_mutual_yield': 1}

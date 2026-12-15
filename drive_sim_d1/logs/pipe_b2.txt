@@ -1,0 +1,23 @@
+[10:17:26] === pipe_b2 start
+[10:17:26] gen data/d1b2_A_scen.npz --mode std --episodes 5000 --seed0 7000000000 --fams rot,rot,rot,uns,uns,uny,uny,obs,clo,sch,aly --map_frac 0 --policy data/d1_base_s10.pt,data/d1_base_s11.pt,data/d1_base_s12.pt --dpert 1
+[10:41:54] done data/d1b2_A_scen.npz
+[10:41:54] gen data/d1b2_A_map.npz --mode std --episodes 1000 --seed0 7010000000 --fams uns --map_frac 1.0 --policy data/d1_base_s10.pt,data/d1_base_s11.pt,data/d1_base_s12.pt --dpert 1
+[10:46:44] done data/d1b2_A_map.npz
+[10:47:10] START d1_b2a_s30
+[11:02:18] DONE d1_b2a_s30
+[11:02:28] gen data/d1b2_B_scen.npz --mode std --episodes 4000 --seed0 7100000000 --fams rot,rot,rot,uns,uns,uny,uny,obs,clo,sch,aly --map_frac 0 --policy data/d1_b2a_s30.pt,data/d1_b2a_s30.pt,data/d1_base_s10.pt --dpert 1
+[11:29:55] done data/d1b2_B_scen.npz
+[11:29:55] gen data/d1b2_B_map.npz --mode std --episodes 800 --seed0 7110000000 --fams uns --map_frac 1.0 --policy data/d1_b2a_s30.pt,data/d1_b2a_s30.pt,data/d1_base_s10.pt --dpert 1
+[11:34:23] done data/d1b2_B_map.npz
+[11:34:26] stopgo table written
+[11:35:00] START d1_b2_s31
+[11:54:10] DONE d1_b2_s31
+[11:54:21] START d1_b2_s32
+[12:19:09] DONE d1_b2_s32
+[12:19:20] START d1_b2_s33
+[12:42:20] EVAL DONE d1_b2_s31
+[12:44:17] DONE d1_b2_s33
+[13:06:52] EVAL DONE d1_b2_s32
+[13:27:19] EVAL DONE d1_b2_s33
+[13:27:24] BASE2 passed=False
+[13:27:24] PIPE B2 DONE

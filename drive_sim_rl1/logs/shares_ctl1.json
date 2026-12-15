@@ -1,0 +1,98 @@
+{
+ "created": "2026-12-11 17:03:30",
+ "inputs": [
+  "logs/shares_r2.json",
+  "data/ctl_d1_info.json"
+ ],
+ "family_target": {
+  "map": 21.0,
+  "rot": 7.0,
+  "uns": 32.0,
+  "obs": 7.5,
+  "clo": 25.0,
+  "aly": 4.0,
+  "sch": 3.5
+ },
+ "floor": {
+  "uns/ovs": 0.15,
+  "clo/ovs": 0.35,
+  "clo/postturn": 1.5,
+  "clo/turn": 7.0,
+  "uns/aw": 2.5,
+  "uns/launch": 1.5,
+  "obs/dag": 3.5
+ },
+ "bucket_draw": {
+  "map/other": 0.1785,
+  "rot/other": 0.0595,
+  "uns/ovs": 0.001275,
+  "uns/aw": 0.02125,
+  "uns/launch": 0.01275,
+  "uns/other": 0.236725,
+  "obs/other": 0.034,
+  "clo/turn": 0.0595,
+  "clo/ovs": 0.002975,
+  "clo/postturn": 0.01275,
+  "clo/other": 0.137275,
+  "aly/other": 0.034,
+  "sch/other": 0.02975,
+  "obs/dag": 0.02975,
+  "map/cdag": 0.0186256,
+  "rot/cdag": 0.0129041,
+  "uns/cdag": 0.0844308,
+  "obs/cdag": 0.0096308,
+  "clo/cdag": 0.0094576,
+  "aly/cdag": 0.0085849,
+  "sch/cdag": 0.0063663
+ },
+ "s12_effective_draw": {
+  "map/other": 21.37,
+  "rot/other": 6.722,
+  "uns/ovs": 0.175,
+  "uns/aw": 2.725,
+  "uns/launch": 1.561,
+  "uns/other": 27.474,
+  "obs/other": 7.505,
+  "clo/turn": 7.311,
+  "clo/ovs": 0.374,
+  "clo/postturn": 1.567,
+  "clo/other": 15.962,
+  "aly/other": 3.805,
+  "sch/other": 3.449
+ },
+ "natural_draw": {
+  "map/other": 34.997,
+  "rot/other": 9.903,
+  "uns/ovs": 0.04,
+  "uns/aw": 1.052,
+  "uns/launch": 0.612,
+  "uns/other": 17.047,
+  "obs/other": 10.145,
+  "clo/turn": 4.119,
+  "clo/ovs": 0.074,
+  "clo/postturn": 0.643,
+  "clo/other": 10.316,
+  "aly/other": 5.781,
+  "sch/other": 5.271
+ },
+ "loss_mult": {
+  "rot": 0.9469,
+  "uns": 1.2189,
+  "obs": 0.949,
+  "clo": 0.6122,
+  "aly": 0.9972,
+  "sch": 0.935
+ },
+ "loss_mult_note": "fixed family loss multipliers = s12 src_mult (approx. reproduces s12 family loss shares); applied before the x6 cap",
+ "r2_note": "only change vs r1b: obstacle family 7.5 % split into obs/other 4.0 % + obs/dag 3.5 % (new r1b-driven obstacle DAgger data); all other buckets identical",
+ "ctl_note": "r2 shares x 0.85 + <family>/cdag 15 % (r2-driven DAgger on the RL scenario mix)",
+ "ctl_counts": {
+  "map": 32036,
+  "rot": 22195,
+  "uns": 145221,
+  "obs": 16565,
+  "clo": 16267,
+  "aly": 14766,
+  "sch": 10950
+ }
+}

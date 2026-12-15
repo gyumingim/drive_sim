@@ -1,0 +1,41 @@
+loaded drive_sim_d1/data/d1_map_e.npz []: 462309 -> 462309, 2s
+loaded drive_sim_d1/data/d1_map_d.npz [dag]: 225227 -> 225227, 3s
+loaded drive_sim_d1/data/d1_scen_e.npz []: 1214829 -> 1214681, 9s
+loaded drive_sim_d1/data/d1_scen_d.npz [dag]: 753733 -> 752856, 13s
+loaded drive_sim_d1/data/d1_uns_aw.npz [dag]: 147453 -> 147453, 13s
+loaded drive_sim_d1/data/d1_uns_wide.npz []: 134395 -> 134395, 14s
+loaded drive_sim_d1/data/d1_h15.npz [dag]: 167323 -> 167323, 15s
+loaded drive_sim_d1/data/d1_obs_d.npz [dag]: 178008 -> 178008, 16s
+loaded drive_sim_d1/data/d1b2_A_scen.npz [dag]: 860973 -> 860497, 20s
+loaded drive_sim_d1/data/d1b2_A_map.npz [dag]: 190283 -> 190283, 21s
+loaded drive_sim_d1/data/d1b2_B_scen.npz [dag]: 712888 -> 712569, 25s
+loaded drive_sim_d1/data/d1b2_B_map.npz [dag]: 145580 -> 145580, 26s
+loaded drive_sim_s1/data/s1_map_e.npz []: 207947 -> 207947, 27s
+loaded drive_sim_s1/data/s1_map_d.npz [dag]: 100807 -> 100807, 27s
+loaded drive_sim_s1/data/s1_map_a.npz [dag]: 82208 -> 82208, 28s
+loaded drive_sim_s1/data/s1_map_b.npz [dag]: 64020 -> 64020, 28s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 1405295, "n_val": 73086, "draw": 21.0, "loss": 16.739, "mean_w": 1.279, "passes": 2.45}
+  {"bucket": "rot/other", "n_train": 651472, "n_val": 34532, "draw": 7.0, "loss": 6.628, "mean_w": 1.519, "passes": 1.76}
+  {"bucket": "uns/ovs", "n_train": 5707, "n_val": 280, "draw": 0.15, "loss": 0.114, "mean_w": 1.219, "passes": 4.31}
+  {"bucket": "uns/aw", "n_train": 128133, "n_val": 7040, "draw": 2.5, "loss": 2.588, "mean_w": 1.66, "passes": 3.2}
+  {"bucket": "uns/launch", "n_train": 103166, "n_val": 4858, "draw": 1.5, "loss": 1.602, "mean_w": 1.713, "passes": 2.38}
+  {"bucket": "uns/other", "n_train": 1047004, "n_val": 51781, "draw": 27.85, "loss": 29.656, "mean_w": 1.708, "passes": 4.36}
+  {"bucket": "obs/other", "n_train": 238113, "n_val": 14212, "draw": 4.0, "loss": 7.927, "mean_w": 3.179, "passes": 2.75}
+  {"bucket": "clo/turn", "n_train": 241491, "n_val": 14168, "draw": 7.0, "loss": 16.03, "mean_w": 3.673, "passes": 4.75}
+  {"bucket": "clo/ovs", "n_train": 5178, "n_val": 275, "draw": 0.35, "loss": 0.134, "mean_w": 0.612, "passes": 11.07}
+  {"bucket": "clo/postturn", "n_train": 65162, "n_val": 3679, "draw": 1.5, "loss": 0.705, "mean_w": 0.754, "passes": 3.77}
+  {"bucket": "clo/other", "n_train": 533812, "n_val": 30303, "draw": 16.15, "loss": 6.356, "mean_w": 0.631, "passes": 4.96}
+  {"bucket": "aly/other", "n_train": 247461, "n_val": 11435, "draw": 4.0, "loss": 2.548, "mean_w": 1.022, "passes": 2.65}
+  {"bucket": "sch/other", "n_train": 232710, "n_val": 14422, "draw": 3.5, "loss": 2.041, "mean_w": 0.935, "passes": 2.46}
+  {"bucket": "obs/dag", "n_train": 454318, "n_val": 27070, "draw": 3.5, "loss": 6.932, "mean_w": 3.177, "passes": 1.26}
+  {"bucket": "uns/mine", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/mine", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/cf", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/cf", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/pers", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "rot/pers", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "obs/dis", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+  {"bucket": "uns/dis", "n_train": 0, "n_val": 0, "draw": 0.0, "loss": 0.0, "mean_w": 0.0, "passes": 0.0}
+FAMILY TABLE {"map": {"draw": 21.0, "loss": 16.74}, "rot": {"draw": 7.0, "loss": 6.63}, "uns": {"draw": 32.0, "loss": 33.96}, "obs": {"draw": 7.5, "loss": 14.86}, "clo": {"draw": 25.0, "loss": 23.22}, "aly": {"draw": 4.0, "loss": 2.55}, "sch": {"draw": 3.5, "loss": 2.04}}
+TABLES ONLY -> logs/tables_s1.json

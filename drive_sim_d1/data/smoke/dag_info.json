@@ -1,0 +1,119 @@
+{
+ "created": "2026-12-14 01:04:30",
+ "code": "drive_sim_d1",
+ "argv": [
+  "d1gen.py",
+  "--mode",
+  "std",
+  "--episodes",
+  "4",
+  "--seed0",
+  "6900000200",
+  "--fams",
+  "uns",
+  "--map_frac",
+  "0.5",
+  "--policy",
+  "../drive_sim_r2/data/r2_s3.pt",
+  "--out",
+  "data/smoke/dag.npz",
+  "--procs",
+  "4"
+ ],
+ "mode": "std",
+ "episodes": 4,
+ "samples": 598,
+ "policy": [
+  "../drive_sim_r2/data/r2_s3.pt"
+ ],
+ "pmix": null,
+ "dis": 0,
+ "flags": {},
+ "ctrl_aw": 0.0,
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "fams": [
+  "uns"
+ ],
+ "map_frac": 0.5,
+ "stuck_cut": 200,
+ "driver_metrics_by_src": {
+  "map": {
+   "n": 3,
+   "completed": 0.3333,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.6667,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.6667
+  },
+  "uns": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.0
+  }
+ },
+ "samples_by_src": {
+  "-1": 388,
+  "1": 210
+ },
+ "aw_samples": 0,
+ "fut_valid_frac": [
+  0.9402,
+  0.8895
+ ],
+ "cf": {
+  "tried": 0,
+  "flipped": 0,
+  "by_kind": {
+   "time": [
+    0,
+    0
+   ],
+   "ped": [
+    0,
+    0
+   ],
+   "order": [
+    0,
+    0
+   ]
+  }
+ },
+ "n_dis_mean": {
+  "park": 0.0,
+  "cone": 0.0,
+  "leave": 0.0,
+  "walk": 0.0
+ },
+ "expert_flags": {
+  "EXPERT_FIX11": false,
+  "UNS_WIDE12": false,
+  "ALLWAY13": false,
+  "CTRL_FIX9": true,
+  "E1": [
+   "EXPERT_FIX_E1_EQSTOP",
+   "EXPERT_FIX_E1_MUTUAL",
+   "EXPERT_FIX_E1_PEDPASS",
+   "EXPERT_FIX_E1_PEEK",
+   "EXPERT_FIX_E1_UNJAM",
+   "EXPERT_FIX_E1_VIOL"
+  ]
+ },
+ "jobs_file": null,
+ "seed_list": [
+  6900000200,
+  6900000201,
+  6900000202,
+  6900000203
+ ],
+ "skipped": [],
+ "seconds": 10.4
+}

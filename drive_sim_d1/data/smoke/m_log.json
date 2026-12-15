@@ -1,0 +1,383 @@
+{
+ "created": "2026-12-14 01:04:44",
+ "args": {
+  "shares": "data/smoke/sh.json",
+  "out": "data/smoke/m.pt",
+  "seed": 1,
+  "steps": 40,
+  "lr": 0.0007,
+  "bs": 64,
+  "val_every": 20,
+  "val_n": 200,
+  "ckpt_every": 20,
+  "snap_every": 2000,
+  "aux_weight": 0.2,
+  "speed_noise": 0.3,
+  "max_share": 100.0,
+  "max_w": 6.0,
+  "files": "",
+  "resume": 1,
+  "sleep_ms": 0.0,
+  "r2_files": 1,
+  "tables_only": 0,
+  "manifest": "data/smoke/man.json",
+  "pred_w": 0.05,
+  "ext": 1,
+  "ref": "",
+  "verify": 0
+ },
+ "path": "gpu",
+ "device": "cpu",
+ "torch": "2.10.0+cpu",
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "EXPERT_FIX11": false,
+  "CTRL_FIX9": true,
+  "UNS_WIDE12": false,
+  "ALLWAY13": false
+ },
+ "init": "random (from scratch)",
+ "cfg": {
+  "d": 64,
+  "layers": 3,
+  "route_feat": false,
+  "view": 90.0,
+  "max_cars": 24,
+  "ped_r": 60.0,
+  "perceived": true,
+  "scen": true,
+  "nav": true,
+  "sdone": true,
+  "aux": 8,
+  "ext": true,
+  "pred": 1
+ },
+ "inputs": {
+  "files": [
+   "drive_sim_d1/data/smoke/std.npz",
+   "drive_sim_d1/data/smoke/cf.npz",
+   "drive_sim_d1/data/smoke/dag.npz"
+  ],
+  "manifest": "data/smoke/man.json",
+  "manifest_created": "smoke",
+  "shares": "data/smoke/sh.json",
+  "shares_created": "smoke"
+ },
+ "file_stats": [
+  {
+   "file": "drive_sim_d1/data/smoke/std.npz",
+   "tag": "pers",
+   "n": 1278,
+   "n_keep": 1278,
+   "policy": [],
+   "dropped": {},
+   "created": "2026-12-14 01:04:07",
+   "by_bucket": {
+    "map/other": 322,
+    "uns/pers": 704,
+    "rot/pers": 252
+   },
+   "episodes": 8
+  },
+  {
+   "file": "drive_sim_d1/data/smoke/cf.npz",
+   "tag": "cf",
+   "n": 60,
+   "n_keep": 60,
+   "policy": [],
+   "dropped": {},
+   "created": "2026-12-14 01:04:19",
+   "by_bucket": {
+    "uns/cf": 60
+   },
+   "episodes": 5
+  },
+  {
+   "file": "drive_sim_d1/data/smoke/dag.npz",
+   "tag": "dag",
+   "n": 598,
+   "n_keep": 598,
+   "policy": [
+    "../drive_sim_r2/data/r2_s3.pt"
+   ],
+   "dropped": {},
+   "created": "2026-12-14 01:04:30",
+   "by_bucket": {
+    "map/other": 388,
+    "uns/launch": 27,
+    "uns/other": 183
+   },
+   "episodes": 4
+  }
+ ],
+ "bucket_table": [
+  {
+   "bucket": "map/other",
+   "n_train": 579,
+   "n_val": 131,
+   "draw": 30.0,
+   "loss": 22.904,
+   "mean_w": 1.035,
+   "passes": 1.33
+  },
+  {
+   "bucket": "rot/other",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/ovs",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/aw",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/launch",
+   "n_train": 27,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 1.148,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/other",
+   "n_train": 183,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 1.066,
+   "passes": 0.0
+  },
+  {
+   "bucket": "obs/other",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "clo/turn",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "clo/ovs",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "clo/postturn",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "clo/other",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "aly/other",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "sch/other",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "obs/dag",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/mine",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "rot/mine",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/cf",
+   "n_train": 38,
+   "n_val": 22,
+   "draw": 20.0,
+   "loss": 38.064,
+   "mean_w": 2.579,
+   "passes": 13.47
+  },
+  {
+   "bucket": "rot/cf",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/pers",
+   "n_train": 581,
+   "n_val": 123,
+   "draw": 30.0,
+   "loss": 24.273,
+   "mean_w": 1.096,
+   "passes": 1.32
+  },
+  {
+   "bucket": "rot/pers",
+   "n_train": 252,
+   "n_val": 0,
+   "draw": 20.0,
+   "loss": 14.759,
+   "mean_w": 1.0,
+   "passes": 2.03
+  },
+  {
+   "bucket": "obs/dis",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  },
+  {
+   "bucket": "uns/dis",
+   "n_train": 0,
+   "n_val": 0,
+   "draw": 0.0,
+   "loss": 0.0,
+   "mean_w": 0.0,
+   "passes": 0.0
+  }
+ ],
+ "family_table": {
+  "map": {
+   "draw": 30.0,
+   "loss": 22.9
+  },
+  "rot": {
+   "draw": 20.0,
+   "loss": 14.76
+  },
+  "uns": {
+   "draw": 50.0,
+   "loss": 62.34
+  },
+  "obs": {
+   "draw": 0.0,
+   "loss": 0.0
+  },
+  "clo": {
+   "draw": 0.0,
+   "loss": 0.0
+  },
+  "aly": {
+   "draw": 0.0,
+   "loss": 0.0
+  },
+  "sch": {
+   "draw": 0.0,
+   "loss": 0.0
+  }
+ },
+ "n_train": 1660,
+ "vals": [
+  {
+   "step": 20,
+   "pred_loss": 0.72851,
+   "train_loss": 2.94691,
+   "lr": 0.00035,
+   "steps_per_s": 13.11,
+   "gpu": "0, 33, 16.66, 3619",
+   "val_loss": 1.76392,
+   "val_ade": 3.5018,
+   "val_fde": 6.0021,
+   "val_phase_acc": 0.9563,
+   "val_ade_by_bucket": {
+    "map/other": 3.599,
+    "uns/cf": 2.929,
+    "uns/pers": 3.787
+   }
+  },
+  {
+   "step": 40,
+   "pred_loss": 0.60007,
+   "train_loss": 2.57972,
+   "lr": 1.2e-06,
+   "steps_per_s": 12.98,
+   "gpu": "0, 33, 17.07, 3619",
+   "val_loss": 1.67519,
+   "val_ade": 3.3566,
+   "val_fde": 6.0805,
+   "val_phase_acc": 0.775,
+   "val_ade_by_bucket": {
+    "map/other": 3.346,
+    "uns/cf": 2.915,
+    "uns/pers": 3.662
+   }
+  }
+ ],
+ "resumes": [],
+ "steps_done": 40,
+ "finished": "2026-12-14 01:04:47"
+}

@@ -1,0 +1,25 @@
+gate eval c10f_s1 done 16:12:06
+clo: 106->188 /200 (+82) fault 0->1 turnaround 0/94->82/94 barrier/curb contacts 0->0 post-turn stop-viol 0->10 
+GATE FAIL
+SCEN_PART PASS
+clo: 177->188 /200 (+11) fault 20->1 turnaround 71/94->82/94 barrier/curb contacts 20->0 post-turn stop-viol 3->10 
+GATE FAIL
+SCEN_PART PASS
+gate eval c10c_s1 done 16:17:30
+clo: 106->188 /200 (+82) fault 0->1 turnaround 0/94->82/94 barrier/curb contacts 0->0 post-turn stop-viol 0->11 
+GATE FAIL
+SCEN_PART PASS
+clo: 177->188 /200 (+11) fault 20->1 turnaround 71/94->82/94 barrier/curb contacts 20->0 post-turn stop-viol 3->11 
+GATE FAIL
+SCEN_PART PASS
+[16:17:32] c10f_s1 (data/c10f_s1.pt) seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c10f_s1_final10 {"scen_rot_test": {"n": 200, "success": 0.875, "timeout": 0.04, "coll_any": 0.08, "coll_fault": 0.075}, "scen_uns_test": {"n": 200, "success": 0.74, "timeout": 0.06, "coll_any": 0.19, "coll_fault": 0.075}, "scen_obs_test": {"n": 200, "success": 0.845, "timeout": 0.12, "coll_any"
+[16:33:10] c10c_s1 (data/c10c_s1.pt) seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c10c_s1_final10 {"scen_rot_test": {"n": 200, "success": 0.885, "timeout": 0.045, "coll_any": 0.06, "coll_fault": 0.06}, "scen_uns_test": {"n": 200, "success": 0.77, "timeout": 0.065, "coll_any": 0.14, "coll_fault": 0.035}, "scen_obs_test": {"n": 200, "success": 0.865, "timeout": 0.11, "coll_any
+[16:46:01] FINAL EVAL DONE final10
+[16:46:01] c10f_s1 (data/c10f_s1.pt) seeds 910000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c10f_s1_cont10 {"scen_rot_test": {"n": 200, "success": 0.905, "timeout": 0.02, "coll_any": 0.075, "coll_fault": 0.075}, "scen_uns_test": {"n": 200, "success": 0.78, "timeout": 0.08, "coll_any": 0.13, "coll_fault": 0.06}, "scen_obs_test": {"n": 200, "success": 0.855, "timeout": 0.12, "coll_any":
+[16:55:43] c10c_s1 (data/c10c_s1.pt) seeds 910000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c10c_s1_cont10 {"scen_rot_test": {"n": 200, "success": 0.92, "timeout": 0.02, "coll_any": 0.06, "coll_fault": 0.06}, "scen_uns_test": {"n": 200, "success": 0.805, "timeout": 0.08, "coll_any": 0.11, "coll_fault": 0.04}, "scen_obs_test": {"n": 200, "success": 0.855, "timeout": 0.1, "coll_any": 0.
+[17:02:01] FINAL EVAL DONE cont10
+[17:02:01] GATE PIPE DONE seed 1

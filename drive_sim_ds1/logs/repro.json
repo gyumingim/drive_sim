@@ -1,0 +1,29 @@
+[
+ {
+  "checked": "2026-12-15 11:19:28",
+  "new": "data/eval/expert_clean_ninth.json",
+  "old": "../drive_sim_d1/data/eval_s/expert_evalr2.json",
+  "old_created": "2026-12-13 23:57:24",
+  "n": 611,
+  "identical": 611,
+  "diff": []
+ },
+ {
+  "checked": "2026-12-15 11:19:29",
+  "new": "data/eval/s1_s33_clean_ninth.json",
+  "old": "../drive_sim_s1/data/eval_s/s1_s33_evalr2.json",
+  "old_created": "2026-12-14 23:37:43",
+  "n": 611,
+  "identical": 611,
+  "diff": []
+ },
+ {
+  "checked": "2026-12-15 11:19:29",
+  "new": "data/eval/r2_s3_clean_ninth.json",
+  "old": "../drive_sim_d1/data/eval_s/r2_s3_evalr2.json",
+  "old_created": "2026-12-14 00:17:10",
+  "n": 611,
+  "identical": 611,
+  "diff": []
+ }
+]

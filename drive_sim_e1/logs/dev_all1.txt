@@ -1,0 +1,1 @@
+DEV all1 {"d_obs": {"ok": 288, "timeout": 12}, "d_uns": {"ok": 282, "unavoid": 10, "timeout": 7, "fault": 1}, "d_unsaw": {"ok": 297, "timeout": 3}, "d_rot": {"ok": 280, "timeout": 20}, "d_clo": {"ok": 300}, "d_aly": {"ok": 299, "fault": 1}, "d_sch": {"ok": 300}, "d_sig": {"ok": 292, "timeout": 7, "fault": 1}, "d_y5": {"ok": 276, "timeout": 14, "fault": 2, "off": 8}} 436s

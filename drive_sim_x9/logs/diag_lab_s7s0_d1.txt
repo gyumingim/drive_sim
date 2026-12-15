@@ -1,0 +1,2 @@
+diag/lab_s7s0_d1.json {"file": "../drive_sim_x8/data/s7s0_d1.npz", "created": "2026-12-10 12:41:28", "man_samples": 5647, "analysed": 5647, "episodes": 80, "slack_now_lt0": 0, "slack_now_lt03": 511, "label_pen_all": 0.0, "label_pen_given_near": 0.0, "label_reduces_given_near": 0.0, "label_empty_given_near": 0.1585, "label_empty_all": 0.1688, "slack_now_pct": [0.043, 0.187, 0.33, 0.654, 1.26], "ep_with_contact_state": 0}
+done 32s

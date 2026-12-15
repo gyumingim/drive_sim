@@ -1,0 +1,172 @@
+[
+{
+"seed": 900054,
+"who": "student",
+"tags": [
+"일시정지(부도로)",
+"직진"
+],
+"stop_viol": 1,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.3,
+"win_sec_below_025": 0.0,
+"win_sec": 5.6,
+"approach_min_v": 0.3,
+"approach_min_v_at": 0.3,
+"sec_below_025_before_window": 0.0
+},
+{
+"seed": 900054,
+"who": "expert",
+"tags": [
+"일시정지(부도로)",
+"직진"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 1.2,
+"win_sec": 5.3,
+"approach_min_v": 0.0,
+"approach_min_v_at": -0.8,
+"sec_below_025_before_window": 0.0
+},
+{
+"seed": 900062,
+"who": "student",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 1,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.25,
+"win_sec_below_025": 0.0,
+"win_sec": 7.8,
+"approach_min_v": 0.0,
+"approach_min_v_at": -15.6,
+"sec_below_025_before_window": 5.6
+},
+{
+"seed": 900062,
+"who": "expert",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 1.2,
+"win_sec": 5.2,
+"approach_min_v": 0.0,
+"approach_min_v_at": -15.4,
+"sec_below_025_before_window": 5.5
+},
+{
+"seed": 900072,
+"who": "student",
+"tags": [
+"일시정지(부도로)",
+"우회전"
+],
+"stop_viol": 1,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.34,
+"win_sec_below_025": 0.0,
+"win_sec": 7.6,
+"approach_min_v": 0.0,
+"approach_min_v_at": -8.1,
+"sec_below_025_before_window": 2.6
+},
+{
+"seed": 900072,
+"who": "expert",
+"tags": [
+"일시정지(부도로)",
+"우회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 1.2,
+"win_sec": 5.3,
+"approach_min_v": 0.0,
+"approach_min_v_at": -7.9,
+"sec_below_025_before_window": 2.2
+},
+{
+"seed": 900058,
+"who": "student",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.2,
+"win_sec_below_025": 4.5,
+"win_sec": 10.0,
+"approach_min_v": 0.0,
+"approach_min_v_at": -8.1,
+"sec_below_025_before_window": 2.3
+},
+{
+"seed": 900058,
+"who": "expert",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 1.2,
+"win_sec": 5.3,
+"approach_min_v": 0.0,
+"approach_min_v_at": -7.9,
+"sec_below_025_before_window": 2.0
+},
+{
+"seed": 900084,
+"who": "student",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 2.4,
+"win_sec": 8.2,
+"approach_min_v": 0.0,
+"approach_min_v_at": 0.4,
+"sec_below_025_before_window": 0.0
+},
+{
+"seed": 900084,
+"who": "expert",
+"tags": [
+"일시정지(부도로)",
+"좌회전"
+],
+"stop_viol": 0,
+"completed": 1,
+"coll": 0,
+"win_min_v": 0.0,
+"win_sec_below_025": 1.2,
+"win_sec": 5.3,
+"approach_min_v": 0.0,
+"approach_min_v_at": -0.8,
+"sec_below_025_before_window": 0.0
+}
+]

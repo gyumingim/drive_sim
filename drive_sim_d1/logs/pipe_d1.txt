@@ -1,0 +1,5 @@
+[04:35:17] gen mc rc=0
+[04:47:10] gen pers rc=0
+[04:47:10] distractor data adopted=1
+[04:55:03] gen dis rc=0
+[04:55:04] CPU GEN DONE

@@ -1,0 +1,68 @@
+{
+ "created": "2026-12-14 09:33:01",
+ "what": "parity",
+ "seconds": 240,
+ "flags": {
+  "EXPERT_FIX_E1_BUDGET": "1",
+  "EXPERT_FIX_E1_EQSTOP": "1",
+  "EXPERT_FIX_E1_GYIELD": "1",
+  "EXPERT_FIX_E1_MUTUAL": "1",
+  "EXPERT_FIX_E1_PEDPASS": "1",
+  "EXPERT_FIX_E1_PEEK": "1",
+  "EXPERT_FIX_E1_UNJAM": "1",
+  "EXPERT_FIX_E1_VIOL": "1"
+ },
+ "result": {
+  "n_states": 1677,
+  "slot_pos_err_max": 3.8101161123904603e-06,
+  "tok_ext_diff_max": 0.0,
+  "dworld_ego_diff_max": 0.0,
+  "dworld_ext_diff_max": 0.0,
+  "ext_stats": {
+   "rot_eval_rollouts": {
+    "n_states": 964,
+    "cars": 14507,
+    "blink_frac": [
+     0.518,
+     0.214,
+     0.268
+    ],
+    "arrived_frac": 0.0,
+    "ego_arrived_frac": 0.0
+   },
+   "uns_eval_rollouts": {
+    "n_states": 713,
+    "cars": 3551,
+    "blink_frac": [
+     0.227,
+     0.418,
+     0.355
+    ],
+    "arrived_frac": 0.1991,
+    "ego_arrived_frac": 0.1697
+   },
+   "rot_train_scen_e": {
+    "n_states": 19620,
+    "cars": 285042,
+    "blink_frac": [
+     0.531,
+     0.223,
+     0.246
+    ],
+    "arrived_frac": 0.0,
+    "ego_arrived_frac": 0.0
+   },
+   "uns_train_scen_e": {
+    "n_states": 37730,
+    "cars": 185639,
+    "blink_frac": [
+     0.313,
+     0.427,
+     0.26
+    ],
+    "arrived_frac": 0.2114,
+    "ego_arrived_frac": 0.1665
+   }
+  }
+ }
+}

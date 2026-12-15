@@ -1,0 +1,8 @@
+100/611 42s
+200/611 75s
+300/611 106s
+400/611 117s
+500/611 137s
+600/611 163s
+611/611 172s
+DONE s1_s33 clean ninth {"summary_score": 0.9728, "total_fault": 6, "total_n": 611, "total_timeout": 14} 172s

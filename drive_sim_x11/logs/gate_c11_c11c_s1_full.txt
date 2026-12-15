@@ -1,0 +1,16 @@
+rot: 47->47 /50 (+0) fault 2->2 
+uns: 77->78 /100 (+1) fault 3->7 stop-viol 1->0 
+obs: 45->45 /50 (+0) fault 2->2 
+clo: 188->193 /200 (+5) fault 1->2 turnaround 82/94->87/94 barrier/curb contacts 0->0 post-turn stop-viol 11->5 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.950 fault 0->0 /100 
+tee: success 0.880->0.860 fault 0->0 /50 
+skew: success 0.960->1.000 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->0.980 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.887->0.883 fault 5->5 /300 
+persbig: success 0.910->0.900 fault 12->18 /1000 
+GATE PASS
+SCEN_PART PASS

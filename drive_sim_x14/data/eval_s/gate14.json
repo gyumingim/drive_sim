@@ -1,0 +1,562 @@
+{
+ "created": "2026-12-11 04:20:43",
+ "ref": "s10",
+ "inputs": {
+  "s10": {
+   "file": "data/eval_s/s10_gate.json",
+   "created": "2026-12-11 02:14:28"
+  },
+  "c14f_s0": {
+   "file": "data/eval_s/c14f_s0_gate.json",
+   "created": "2026-12-11 02:40:33",
+   "ckpt": "data/c14f_s0.pt"
+  },
+  "c14f_s1": {
+   "file": "data/eval_s/c14f_s1_gate.json",
+   "created": "2026-12-11 03:25:51",
+   "ckpt": "data/c14f_s1.pt"
+  },
+  "c14f_s2": {
+   "file": "data/eval_s/c14f_s2_gate.json",
+   "created": "2026-12-11 04:14:24",
+   "ckpt": "data/c14f_s2.pt"
+  },
+  "c14g_s0": {
+   "file": "data/eval_s/c14g_s0_gate.json",
+   "created": "2026-12-11 03:03:01",
+   "ckpt": "data/c14g_s0.pt"
+  },
+  "c14g_s1": {
+   "file": "data/eval_s/c14g_s1_gate.json",
+   "created": "2026-12-11 03:50:28",
+   "ckpt": "data/c14g_s1.pt"
+  }
+ },
+ "ckpt": {
+  "c14f_s0": {
+   "arm": "F",
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 7,
+     "ref_ok": 89,
+     "ref_fault": 7
+    },
+    "uns": {
+     "ok": 251,
+     "n": 300,
+     "fault": 12,
+     "ref_ok": 247,
+     "ref_fault": 13
+    },
+    "uns_aw": {
+     "ok": 95,
+     "n": 100,
+     "fault": 1,
+     "ref_ok": 91,
+     "ref_fault": 5
+    },
+    "obs": {
+     "ok": 89,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 86,
+     "ref_fault": 8
+    },
+    "clo": {
+     "ok": 199,
+     "n": 200,
+     "fault": 0,
+     "ref_ok": 199,
+     "ref_fault": 1
+    },
+    "aly": {
+     "ok": 99,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 99,
+     "ref_fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 100,
+     "ref_fault": 0
+    }
+   },
+   "postturn_viol": [
+    0,
+    1
+   ],
+   "turnaround_ok": [
+    99,
+    99
+   ],
+   "postturn_car_fault": [
+    1,
+    0
+   ],
+   "A1": true,
+   "A2": true,
+   "A3": true,
+   "A3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "A4": true,
+   "A4_own_not_worse": {
+    "allway": true,
+    "uns_all": true
+   },
+   "fault_total": [
+    34,
+    25
+   ],
+   "fault_vs_s10": {
+    "only_cand": 9,
+    "only_s10": 18,
+    "p": 0.1221
+   },
+   "gate_sum": 923,
+   "PASS": true
+  },
+  "c14f_s1": {
+   "arm": "F",
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 89,
+     "ref_fault": 7
+    },
+    "uns": {
+     "ok": 245,
+     "n": 300,
+     "fault": 13,
+     "ref_ok": 247,
+     "ref_fault": 13
+    },
+    "uns_aw": {
+     "ok": 97,
+     "n": 100,
+     "fault": 1,
+     "ref_ok": 91,
+     "ref_fault": 5
+    },
+    "obs": {
+     "ok": 89,
+     "n": 100,
+     "fault": 6,
+     "ref_ok": 86,
+     "ref_fault": 8
+    },
+    "clo": {
+     "ok": 195,
+     "n": 200,
+     "fault": 0,
+     "ref_ok": 199,
+     "ref_fault": 1
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 99,
+     "ref_fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 100,
+     "ref_fault": 0
+    }
+   },
+   "postturn_viol": [
+    0,
+    5
+   ],
+   "turnaround_ok": [
+    99,
+    95
+   ],
+   "postturn_car_fault": [
+    1,
+    0
+   ],
+   "A1": false,
+   "A2": false,
+   "A3": true,
+   "A3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "A4": true,
+   "A4_own_not_worse": {
+    "allway": true,
+    "uns_all": true
+   },
+   "fault_total": [
+    34,
+    25
+   ],
+   "fault_vs_s10": {
+    "only_cand": 12,
+    "only_s10": 21,
+    "p": 0.1628
+   },
+   "gate_sum": 916,
+   "PASS": false
+  },
+  "c14f_s2": {
+   "arm": "F",
+   "fam": {
+    "rot": {
+     "ok": 92,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 89,
+     "ref_fault": 7
+    },
+    "uns": {
+     "ok": 247,
+     "n": 300,
+     "fault": 13,
+     "ref_ok": 247,
+     "ref_fault": 13
+    },
+    "uns_aw": {
+     "ok": 93,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 91,
+     "ref_fault": 5
+    },
+    "obs": {
+     "ok": 83,
+     "n": 100,
+     "fault": 9,
+     "ref_ok": 86,
+     "ref_fault": 8
+    },
+    "clo": {
+     "ok": 182,
+     "n": 200,
+     "fault": 2,
+     "ref_ok": 199,
+     "ref_fault": 1
+    },
+    "aly": {
+     "ok": 98,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 99,
+     "ref_fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 100,
+     "ref_fault": 0
+    }
+   },
+   "postturn_viol": [
+    0,
+    16
+   ],
+   "turnaround_ok": [
+    99,
+    82
+   ],
+   "postturn_car_fault": [
+    1,
+    2
+   ],
+   "A1": false,
+   "A2": false,
+   "A3": false,
+   "A3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": false,
+    "aly": true,
+    "sch": true
+   },
+   "A4": true,
+   "A4_own_not_worse": {
+    "allway": true,
+    "uns_all": true
+   },
+   "fault_total": [
+    34,
+    34
+   ],
+   "fault_vs_s10": {
+    "only_cand": 15,
+    "only_s10": 15,
+    "p": 1.0
+   },
+   "gate_sum": 895,
+   "PASS": false
+  },
+  "c14g_s0": {
+   "arm": "G",
+   "fam": {
+    "rot": {
+     "ok": 88,
+     "n": 100,
+     "fault": 8,
+     "ref_ok": 89,
+     "ref_fault": 7
+    },
+    "uns": {
+     "ok": 251,
+     "n": 300,
+     "fault": 13,
+     "ref_ok": 247,
+     "ref_fault": 13
+    },
+    "uns_aw": {
+     "ok": 93,
+     "n": 100,
+     "fault": 3,
+     "ref_ok": 91,
+     "ref_fault": 5
+    },
+    "obs": {
+     "ok": 91,
+     "n": 100,
+     "fault": 4,
+     "ref_ok": 86,
+     "ref_fault": 8
+    },
+    "clo": {
+     "ok": 173,
+     "n": 200,
+     "fault": 1,
+     "ref_ok": 199,
+     "ref_fault": 1
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 99,
+     "ref_fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 100,
+     "ref_fault": 0
+    }
+   },
+   "postturn_viol": [
+    0,
+    26
+   ],
+   "turnaround_ok": [
+    99,
+    73
+   ],
+   "postturn_car_fault": [
+    1,
+    1
+   ],
+   "A1": false,
+   "A2": false,
+   "A3": false,
+   "A3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": false,
+    "aly": true,
+    "sch": true
+   },
+   "A4": false,
+   "A4_own_not_worse": {
+    "allway": true,
+    "uns_all": true
+   },
+   "fault_total": [
+    34,
+    29
+   ],
+   "fault_vs_s10": {
+    "only_cand": 15,
+    "only_s10": 20,
+    "p": 0.4996
+   },
+   "gate_sum": 896,
+   "PASS": false
+  },
+  "c14g_s1": {
+   "arm": "G",
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 6,
+     "ref_ok": 89,
+     "ref_fault": 7
+    },
+    "uns": {
+     "ok": 248,
+     "n": 300,
+     "fault": 12,
+     "ref_ok": 247,
+     "ref_fault": 13
+    },
+    "uns_aw": {
+     "ok": 91,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 91,
+     "ref_fault": 5
+    },
+    "obs": {
+     "ok": 87,
+     "n": 100,
+     "fault": 5,
+     "ref_ok": 86,
+     "ref_fault": 8
+    },
+    "clo": {
+     "ok": 186,
+     "n": 200,
+     "fault": 1,
+     "ref_ok": 199,
+     "ref_fault": 1
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 99,
+     "ref_fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0,
+     "ref_ok": 100,
+     "ref_fault": 0
+    }
+   },
+   "postturn_viol": [
+    0,
+    13
+   ],
+   "turnaround_ok": [
+    99,
+    86
+   ],
+   "postturn_car_fault": [
+    1,
+    1
+   ],
+   "A1": false,
+   "A2": false,
+   "A3": false,
+   "A3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": false,
+    "aly": true,
+    "sch": true
+   },
+   "A4": false,
+   "A4_own_not_worse": {
+    "allway": true,
+    "uns_all": true
+   },
+   "fault_total": [
+    34,
+    29
+   ],
+   "fault_vs_s10": {
+    "only_cand": 15,
+    "only_s10": 20,
+    "p": 0.4996
+   },
+   "gate_sum": 902,
+   "PASS": false
+  }
+ },
+ "arm": {
+  "F": {
+   "models": [
+    "c14f_s0",
+    "c14f_s1",
+    "c14f_s2"
+   ],
+   "A4": {
+    "allway": {
+     "pooled_fault": 7,
+     "pooled_ref_fault": 15,
+     "only_cand": 4,
+     "only_s10": 12,
+     "p": 0.0768,
+     "lower_sig": true
+    },
+    "uns_all": {
+     "pooled_fault": 45,
+     "pooled_ref_fault": 54,
+     "only_cand": 25,
+     "only_s10": 34,
+     "p": 0.2976,
+     "lower_sig": false
+    }
+   }
+  },
+  "G": {
+   "models": [
+    "c14g_s0",
+    "c14g_s1"
+   ],
+   "A4": {
+    "allway": {
+     "pooled_fault": 8,
+     "pooled_ref_fault": 10,
+     "only_cand": 3,
+     "only_s10": 5,
+     "p": 0.7266,
+     "lower_sig": false
+    },
+    "uns_all": {
+     "pooled_fault": 33,
+     "pooled_ref_fault": 36,
+     "only_cand": 19,
+     "only_s10": 22,
+     "p": 0.7552,
+     "lower_sig": false
+    }
+   }
+  }
+ },
+ "passing": [
+  "c14f_s0"
+ ],
+ "adopt": "c14f_s0"
+}

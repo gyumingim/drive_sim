@@ -1,0 +1,5 @@
+[18:10:36] c11c_s1 train (from s9) recent 2 
+{"epoch": 1, "train_l1": 0.25530850590765475, "val_ade": 0.4488489329814911, "val_fde": 0.8295309543609619, "val_ade_by_src": {"map": 0.246, "rot": 0.905, "uns": 0.426, "obs": 0.588, "clo": 0.4, "aly": 1.005, "sch": 0.257}, "val_ade_man": 1.018, "val_phase_acc": 0.963, "val_phase_acc_by": {"cruise": 0.984, "stop_hold": 0.491, "stop_done_go": 0.97, "lane_borrow": 0.937, "turn_approach": 1.0, "turn_
+time budget reached
+done 45.97 min
+[18:57:46] DONE c11c_s1

@@ -1,0 +1,24 @@
+{
+ "created": "2026-12-09 16:08:18",
+ "args": {
+  "episodes": 3000,
+  "seed0": 0,
+  "dart": 1,
+  "every": 2,
+  "out": "data/train.npz",
+  "procs": 8
+ },
+ "samples": 460666,
+ "expert_metrics_with_dart_noise": {
+  "collision_car": 0.02,
+  "collision_ped": 0.001,
+  "red": 0.010666666666666666,
+  "off_route": 0.0003333333333333333,
+  "completed": 0.938,
+  "progress": 0.9691072369352798,
+  "steps": 306.618,
+  "avg_speed": 3.3255443366377038,
+  "timeout": 0.04066666666666666
+ },
+ "seconds": 251.9
+}

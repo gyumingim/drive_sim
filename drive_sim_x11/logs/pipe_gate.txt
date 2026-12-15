@@ -1,0 +1,177 @@
+[18:10:14] gate eval c11c_s0
+gate eval c11c_s0 done 18:14:44
+rot: 47->46 /50 (-1) fault 2->3 
+uns: 77->80 /100 (+3) fault 3->6 stop-viol 1->0 
+obs: 45->43 /50 (-2) fault 2->2 
+clo: 188->185 /200 (-3) fault 1->0 turnaround 82/94->79/94 barrier/curb contacts 0->0 post-turn stop-viol 11->15 FAIL
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART FAIL
+[18:14:45] gate eval c11f_s0
+gate eval c11f_s0 done 18:19:13
+rot: 47->45 /50 (-2) fault 2->3 
+uns: 77->79 /100 (+2) fault 3->10 stop-viol 1->0 
+obs: 45->42 /50 (-3) fault 2->3 
+clo: 188->198 /200 (+10) fault 1->0 turnaround 82/94->92/94 barrier/curb contacts 0->0 post-turn stop-viol 11->2 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS
+[18:19:14] night suites c11f_s0
+rot: 47->45 /50 (-2) fault 2->3 
+uns: 77->79 /100 (+2) fault 3->10 stop-viol 1->0 
+obs: 45->42 /50 (-3) fault 2->3 
+clo: 188->198 /200 (+10) fault 1->0 turnaround 82/94->92/94 barrier/curb contacts 0->0 post-turn stop-viol 11->2 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.960 fault 0->0 /100 
+tee: success 0.880->0.880 fault 0->0 /50 
+skew: success 0.960->0.960 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->1.000 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.887->0.867 fault 5->7 /300 
+persbig: success 0.910->0.895 fault 12->14 /1000 
+GATE PASS
+SCEN_PART PASS
+[18:32:51] gate eval c11s_s0
+gate eval c11s_s0 done 18:37:14
+rot: 47->45 /50 (-2) fault 2->4 
+uns: 77->81 /100 (+4) fault 3->5 stop-viol 1->0 
+obs: 45->44 /50 (-1) fault 2->1 
+clo: 188->196 /200 (+8) fault 1->4 turnaround 82/94->90/94 barrier/curb contacts 0->0 post-turn stop-viol 11->0 FAIL
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART FAIL
+[18:57:52] gate eval c11c_s1
+gate eval c11c_s1 done 19:02:53
+rot: 47->47 /50 (+0) fault 2->2 
+uns: 77->78 /100 (+1) fault 3->7 stop-viol 1->0 
+obs: 45->45 /50 (+0) fault 2->2 
+clo: 188->193 /200 (+5) fault 1->2 turnaround 82/94->87/94 barrier/curb contacts 0->0 post-turn stop-viol 11->5 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS
+[19:02:54] night suites c11c_s1
+rot: 47->47 /50 (+0) fault 2->2 
+uns: 77->78 /100 (+1) fault 3->7 stop-viol 1->0 
+obs: 45->45 /50 (+0) fault 2->2 
+clo: 188->193 /200 (+5) fault 1->2 turnaround 82/94->87/94 barrier/curb contacts 0->0 post-turn stop-viol 11->5 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.950 fault 0->0 /100 
+tee: success 0.880->0.860 fault 0->0 /50 
+skew: success 0.960->1.000 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->0.980 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.887->0.883 fault 5->5 /300 
+persbig: success 0.910->0.900 fault 12->18 /1000 
+GATE PASS
+SCEN_PART PASS
+[19:18:16] gate eval c11f_s1
+gate eval c11f_s1 done 19:22:31
+rot: 47->47 /50 (+0) fault 2->1 
+uns: 77->84 /100 (+7) fault 3->5 stop-viol 1->0 
+obs: 45->45 /50 (+0) fault 2->3 
+clo: 188->199 /200 (+11) fault 1->1 turnaround 82/94->93/94 barrier/curb contacts 0->0 post-turn stop-viol 11->0 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS
+[19:22:31] night suites c11f_s1
+rot: 47->47 /50 (+0) fault 2->1 
+uns: 77->84 /100 (+7) fault 3->5 stop-viol 1->0 
+obs: 45->45 /50 (+0) fault 2->3 
+clo: 188->199 /200 (+11) fault 1->1 turnaround 82/94->93/94 barrier/curb contacts 0->0 post-turn stop-viol 11->0 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.960 fault 0->0 /100 
+tee: success 0.880->0.880 fault 0->0 /50 
+skew: success 0.960->0.960 fault 0->1 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->0.980 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.887->0.873 fault 5->10 /300 
+persbig: success 0.910->0.899 fault 12->19 /1000 
+GATE PASS
+SCEN_PART PASS
+[19:35:51] gate eval c11s_s1
+gate eval c11s_s1 done 19:38:37
+rot: 47->47 /50 (+0) fault 2->2 
+uns: 77->78 /100 (+1) fault 3->4 stop-viol 1->0 
+obs: 45->43 /50 (-2) fault 2->3 
+clo: 188->196 /200 (+8) fault 1->1 turnaround 82/94->90/94 barrier/curb contacts 0->0 post-turn stop-viol 11->3 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS
+[19:38:37] night suites c11s_s1
+rot: 47->47 /50 (+0) fault 2->2 
+uns: 77->78 /100 (+1) fault 3->4 stop-viol 1->0 
+obs: 45->43 /50 (-2) fault 2->3 
+clo: 188->196 /200 (+8) fault 1->1 turnaround 82/94->90/94 barrier/curb contacts 0->0 post-turn stop-viol 11->3 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.960 fault 0->0 /100 
+tee: success 0.880->0.900 fault 0->0 /50 
+skew: success 0.960->0.960 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->1.000 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.887->0.870 fault 5->6 /300 
+persbig: success 0.910->0.899 fault 12->16 /1000 
+GATE PASS
+SCEN_PART PASS
+[19:47:00] GATE PIPE DONE

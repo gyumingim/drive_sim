@@ -1,0 +1,2 @@
+EXPERT SANITY on 100 eval seeds: {"completed": 0.96, "progress": 0.9792, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.5264}
+exported [100001, 100009, 100007, 100002, 100003, 100004, 100000, 100006, 100018, 100011, 100037, 100015] in 56.3 s

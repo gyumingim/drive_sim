@@ -1,0 +1,4 @@
+uns {'feat': ['ok', 'ok', 'ok', 'fault', 'timeout', 'ok', 'ok', 'ok'], 'ctl': ['ok', 'ok', 'ok', 'fault', 'fault', 'fault', 'ok', 'ok'], 's10': ['fault', 'fault', 'fault', 'ok', 'timeout', 'ok', 'ok', 'ok'], 'expert': ['unavoid', 'ok', 'ok', 'ok', 'timeout', 'ok', 'ok', 'ok']}
+uns_aw {'feat': ['ok', 'fault', 'ok', 'fault', 'ok', 'ok', 'ok', 'ok'], 'ctl': ['fault', 'ok', 'fault', 'ok', 'ok', 'ok', 'ok', 'ok'], 's10': ['ok', 'fault', 'ok', 'fault', 'fault', 'fault', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rerun mismatches vs final json: {'uns:feat': [], 'uns:ctl': [], 'uns:s10': [], 'uns_aw:feat': [], 'uns_aw:ctl': [], 'uns_aw:s10': []}
+exported 16

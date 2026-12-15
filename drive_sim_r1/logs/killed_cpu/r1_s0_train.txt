@@ -1,0 +1,66 @@
+loaded drive_sim/data/r4_d0.npz: 569672 -> 569672 (w>0), label wps, 1s
+loaded drive_sim/data/r4_d1.npz: 255531 -> 255531 (w>0), label wps, 1s
+loaded drive_sim/data/r4_d2.npz: 276968 -> 276968 (w>0), label wps, 1s
+loaded drive_sim_x/data/s1_d0.npz: 504757 -> 433970 (w>0), label wps, 3s
+loaded drive_sim_x/data/s1_d1.npz: 236854 -> 202113 (w>0), label wps, 4s
+loaded drive_sim_x/data/s1_d2.npz: 244824 -> 211890 (w>0), label wps, 4s
+loaded drive_sim_x/data/s2_d0.npz: 417831 -> 291668 (w>0), label wps, 6s
+loaded drive_sim_x/data/s2_d1.npz: 195396 -> 144574 (w>0), label wps, 7s
+loaded drive_sim_x/data/s2_d2.npz: 195242 -> 128202 (w>0), label wps, 8s
+loaded drive_sim_x/data/s3_d0.npz: 420522 -> 394631 (w>0), label wps, 9s
+loaded drive_sim_x/data/s3_d1.npz: 209020 -> 185731 (w>0), label wps, 9s
+loaded drive_sim_x/data/s3_d2.npz: 232423 -> 173256 (w>0), label wps, 10s
+loaded drive_sim_x5/data/s4_d0.npz: 420149 -> 404770 (w>0), label wps, 11s
+loaded drive_sim_x5/data/s4_d1.npz: 178910 -> 174649 (w>0), label wps, 11s
+loaded drive_sim_x5/data/s4_d2.npz: 186879 -> 181326 (w>0), label wps, 12s
+loaded drive_sim_x6/data/s5_d1.npz: 199816 -> 188581 (w>0), label wps, 12s
+loaded drive_sim_x6/data/s5_d2.npz: 259985 -> 179933 (w>0), label wps, 13s
+loaded drive_sim_x7/data/s6_d0.npz: 115298 -> 106138 (w>0), label wps, 13s
+loaded drive_sim_x7/data/s6_d1.npz: 214425 -> 193535 (w>0), label wps, 14s
+loaded drive_sim_x7/data/s6_d2.npz: 209939 -> 191460 (w>0), label wps, 15s
+loaded drive_sim_x7/data/s6_d3.npz: 194946 -> 188670 (w>0), label wps, 15s
+loaded drive_sim_x8/data/s7_d0.npz: 169461 -> 164856 (w>0), label wps, 16s
+loaded drive_sim_x8/data/s7s0_d1.npz: 154193 -> 148388 (w>0), label wps, 16s
+loaded drive_sim_x8/data/s7s0_d2.npz: 155186 -> 150304 (w>0), label wps, 17s
+loaded drive_sim_x8/data/s7s1_d1.npz: 140031 -> 137481 (w>0), label wps, 17s
+loaded drive_sim_x8/data/s7s1_d2.npz: 159391 -> 153283 (w>0), label wps, 17s
+loaded drive_sim_x9/data/s8s0_d1.npz: 157938 -> 152903 (w>0), label wps, 18s
+loaded drive_sim_x9/data/s8s1_d1.npz: 158114 -> 153039 (w>0), label wps, 18s
+loaded drive_sim_x10/data/c10_d0.npz: 156269 -> 150072 (w>0), label wps, 19s
+loaded drive_sim_x10/data/c10_d1.npz: 159150 -> 153298 (w>0), label wps, 19s
+loaded drive_sim_x10/data/c10_e0.npz: 72721 -> 69916 (w>0), label wps, 20s
+loaded drive_sim_x11/data/c11_d0.npz: 161109 -> 161101 (w>0), label wps_fix11, 20s
+loaded drive_sim_x11/data/c11_x1.npz: 160041 -> 156822 (w>0), label wps, 21s
+loaded drive_sim_x11/data/c11_x2.npz: 171139 -> 167971 (w>0), label wps, 21s
+loaded drive_sim_x12/data/c12_d0.npz: 161640 -> 161640 (w>0), label wps_fix11, 22s
+loaded drive_sim_x12/data/c12_u0.npz: 149266 -> 149266 (w>0), label wps_fix11, 22s
+loaded drive_sim_x12/data/c12_u1.npz: 75332 -> 75332 (w>0), label wps_fix11, 22s
+loaded drive_sim_x13/data/c13_a0.npz: 114920 -> 114920 (w>0), label wps_fix11, 23s
+loaded drive_sim_x13/data/p0_fresh.npz: 73256 -> 73256 (w>0), label wps_fix11, 23s
+loaded drive_sim_x15/data/h15_a.npz: 83749 -> 83749 (w>0), label wps_fix11, 23s
+loaded drive_sim_x15/data/h15_b.npz: 83000 -> 83000 (w>0), label wps_fix11, 23s
+loaded 7737865 samples (w>0), val 380869, prep 30s
+loss_mult {"rot": 0.9469, "uns": 1.2189, "obs": 0.949, "clo": 0.6122, "aly": 0.9972, "sch": 0.935} max weight 6.0
+BUCKET TABLE (draw %, loss %, mean weight, passes over the bucket in this run)
+  {"bucket": "map/other", "n_train": 2574697, "n_val": 126707, "draw": 21.0, "loss": 15.568, "mean_w": 1.049, "passes": 0.33}
+  {"bucket": "rot/other", "n_train": 728535, "n_val": 43038, "draw": 7.0, "loss": 5.643, "mean_w": 1.14, "passes": 0.39}
+  {"bucket": "uns/ovs", "n_train": 2955, "n_val": 35, "draw": 0.15, "loss": 0.129, "mean_w": 1.219, "passes": 2.08}
+  {"bucket": "uns/aw", "n_train": 77387, "n_val": 3496, "draw": 2.5, "loss": 3.227, "mean_w": 1.826, "passes": 1.32}
+  {"bucket": "uns/launch", "n_train": 45014, "n_val": 2360, "draw": 1.5, "loss": 1.949, "mean_w": 1.838, "passes": 1.36}
+  {"bucket": "uns/other", "n_train": 1254158, "n_val": 64439, "draw": 27.85, "loss": 26.485, "mean_w": 1.345, "passes": 0.91}
+  {"bucket": "obs/other", "n_train": 746404, "n_val": 41595, "draw": 7.5, "loss": 15.741, "mean_w": 2.969, "passes": 0.41}
+  {"bucket": "clo/turn", "n_train": 303050, "n_val": 16268, "draw": 7.0, "loss": 18.178, "mean_w": 3.673, "passes": 0.95}
+  {"bucket": "clo/ovs", "n_train": 5439, "n_val": 275, "draw": 0.35, "loss": 0.151, "mean_w": 0.612, "passes": 2.64}
+  {"bucket": "clo/postturn", "n_train": 47307, "n_val": 2526, "draw": 1.5, "loss": 0.649, "mean_w": 0.612, "passes": 1.3}
+  {"bucket": "clo/other", "n_train": 758963, "n_val": 40779, "draw": 16.15, "loss": 7.079, "mean_w": 0.62, "passes": 0.87}
+  {"bucket": "aly/other", "n_train": 425285, "n_val": 19450, "draw": 4.0, "loss": 2.886, "mean_w": 1.021, "passes": 0.39}
+  {"bucket": "sch/other", "n_train": 387802, "n_val": 19901, "draw": 3.5, "loss": 2.314, "mean_w": 0.935, "passes": 0.37}
+FAMILY TABLE {"map": {"draw": 21.0, "loss": 15.57}, "rot": {"draw": 7.0, "loss": 5.64}, "uns": {"draw": 32.0, "loss": 31.79}, "obs": {"draw": 7.5, "loss": 15.74}, "clo": {"draw": 25.0, "loss": 26.06}, "aly": {"draw": 4.0, "loss": 2.89}, "sch": {"draw": 3.5, "loss": 2.31}} turn-around(man) loss share 9.1%
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+REF {"ckpt": "data/student_s12.pt", "val_loss": 0.24584, "val_ade": 0.377, "val_fde": 0.6984, "val_phase_acc": 0.9843, "val_ade_by_bucket": {"map/other": 0.244, "rot/other": 0.824, "uns/ovs": 0.846, "uns/aw": 1.122, "uns/launch": 0.695, "uns/other": 0.382, "obs/other": 0.384, "clo/turn": 0.119, "clo/ovs": 0.042, "clo/postturn": 0.105, "clo/other": 0.229, "aly/other": 0.942, "sch/other": 0.236}}
+{"step": 100, "train_loss": 4.62119, "lr": 0.0001269, "minutes": 6.1, "val_loss": 3.57244, "val_ade": 6.5291, "val_fde": 12.1083, "val_phase_acc": 0.8361, "val_ade_by_bucket": {"map/other": 5.297, "rot/other": 5.714, "uns/ovs": 4.385, "uns/aw": 3.615, "uns/launch": 2.905, "uns/other": 4.664, "obs/other": 9.405, "clo/turn": 4.069, "clo/ovs": 4.375, "clo/postturn": 2.965, "clo/other": 11.71, "aly/other": 6.86, "sch/other": 10.343}}
+{"step": 500, "train_loss": 1.28203, "lr": 0.0006997, "minutes": 11.47, "val_loss": 0.73453, "val_ade": 1.189, "val_fde": 2.3725, "val_phase_acc": 0.9396, "val_ade_by_bucket": {"map/other": 1.204, "rot/other": 2.137, "uns/ovs": 1.215, "uns/aw": 2.322, "uns/launch": 1.052, "uns/other": 1.028, "obs/other": 1.21, "clo/turn": 0.505, "clo/ovs": 0.516, "clo/postturn": 0.501, "clo/other": 1.249, "aly/other": 1.44, "sch/other": 0.857}}
+{"step": 1000, "train_loss": 0.61111, "lr": 0.0006893, "minutes": 18.38, "val_loss": 0.53538, "val_ade": 0.9455, "val_fde": 1.8016, "val_phase_acc": 0.9492, "val_ade_by_bucket": {"map/other": 0.927, "rot/other": 1.779, "uns/ovs": 1.539, "uns/aw": 3.461, "uns/launch": 1.346, "uns/other": 0.807, "obs/other": 0.952, "clo/turn": 0.357, "clo/ovs": 0.76, "clo/postturn": 0.655, "clo/other": 0.711, "aly/other": 1.225, "sch/other": 0.565}}
+{"step": 1500, "train_loss": 0.49379, "lr": 0.0006644, "minutes": 25.85, "val_loss": 0.4423, "val_ade": 0.7196, "val_fde": 1.3808, "val_phase_acc": 0.9609, "val_ade_by_bucket": {"map/other": 0.708, "rot/other": 1.433, "uns/ovs": 0.913, "uns/aw": 1.783, "uns/launch": 0.825, "uns/other": 0.594, "obs/other": 0.894, "clo/turn": 0.292, "clo/ovs": 0.227, "clo/postturn": 0.385, "clo/other": 0.554, "aly/other": 1.171, "sch/other": 0.472}}
+{"step": 2000, "train_loss": 0.44069, "lr": 0.0006261, "minutes": 33.34, "val_loss": 0.40634, "val_ade": 0.6516, "val_fde": 1.2174, "val_phase_acc": 0.9579, "val_ade_by_bucket": {"map/other": 0.648, "rot/other": 1.163, "uns/ovs": 1.155, "uns/aw": 1.52, "uns/launch": 0.784, "uns/other": 0.54, "obs/other": 0.779, "clo/turn": 0.248, "clo/ovs": 0.357, "clo/postturn": 0.322, "clo/other": 0.525, "aly/other": 1.176, "sch/other": 0.529}}

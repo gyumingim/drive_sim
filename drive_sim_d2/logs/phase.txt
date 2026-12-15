@@ -1,0 +1,1 @@
+wait_d1|GO d2 뒤|e1·d1 기다림 + 메인 세션 GO d2 필요 (HOLD: d1 BASE 의심)

@@ -1,0 +1,39 @@
+{
+ "created": "2026-12-10 23:34:39",
+ "inputs": [
+  "data/p0_fresh.npz",
+  "../drive_sim_x11/data/c11_d0.npz"
+ ],
+ "res": {
+  "data/p0_fresh.npz": {
+   "n": 2518,
+   "n_I": 1746,
+   "hold_given_I": 71.3,
+   "hold_given_notI": 64.5,
+   "hold_given_notI_nomover": 22.2,
+   "n_notI_nomover": 36,
+   "atline_n_I2": 1712,
+   "hold_given_I2": 71.3,
+   "hold_given_notI2": 64.8,
+   "hold_given_notI2_nomover": 21.1,
+   "n_notI2_nomover": 38,
+   "hold_given_I2_nomover": 76.4,
+   "n_I2_nomover": 165
+  },
+  "../drive_sim_x11/data/c11_d0.npz": {
+   "n": 1017,
+   "n_I": 606,
+   "hold_given_I": 75.7,
+   "hold_given_notI": 68.6,
+   "hold_given_notI_nomover": 25.0,
+   "n_notI_nomover": 36,
+   "atline_n_I2": 569,
+   "hold_given_I2": 76.4,
+   "hold_given_notI2": 68.3,
+   "hold_given_notI2_nomover": 25.0,
+   "n_notI2_nomover": 36,
+   "hold_given_I2_nomover": 70.6,
+   "n_I2_nomover": 34
+  }
+ }
+}

@@ -1,0 +1,3153 @@
+{
+ "created": "2026-12-10 17:24:33",
+ "fam": "uns",
+ "name": "ex",
+ "ckpt": "",
+ "held": 1,
+ "seed0": 71000000,
+ "n": 150,
+ "take": 0,
+ "seconds": 111,
+ "summary": {
+  "n": 150,
+  "n_turn": 0,
+  "outs": {
+   "ok": 116,
+   "unavoid": 15,
+   "timeout": 18,
+   "fault": 1
+  },
+  "stop_viol_eps": 0,
+  "post": null,
+  "pre": {
+   "n": 56,
+   "viol": 0,
+   "stopped": 51,
+   "min_v_win_med_viol": null,
+   "min_v_win_med_ok": 0.0,
+   "min_v_win_viol": [],
+   "sign_perc_never": 0,
+   "first_seen_d_med": 29.66,
+   "v_at_viol": {},
+   "v_at_ok": {
+    "10": 1.294,
+    "6": 2.044,
+    "4": 2.0,
+    "3": 1.645,
+    "2": 1.12,
+    "1": 0.485,
+    "0": 1.236
+   },
+   "take": {
+    "n": 0,
+    "ok": 0,
+    "viol": 0,
+    "outs": {}
+   },
+   "prof_viol": {},
+   "prof_ok": {
+    "-1..0": {
+     "n": 419,
+     "v": 1.21,
+     "sdone": 1.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 3.184,
+     "ve": 1.237,
+     "vme": 0.292,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "0..1": {
+     "n": 2316,
+     "v": 0.221,
+     "sdone": 0.687,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 1.06,
+     "ve": 0.343,
+     "vme": 0.124,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "1..2": {
+     "n": 749,
+     "v": 0.664,
+     "sdone": 0.13,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 0.918,
+     "ve": 0.547,
+     "vme": 0.055,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "2..3": {
+     "n": 362,
+     "v": 1.392,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 2.005,
+     "ve": 1.201,
+     "vme": 0.118,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "3..4": {
+     "n": 394,
+     "v": 1.239,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 2.073,
+     "ve": 1.142,
+     "vme": 0.129,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "4..5": {
+     "n": 1182,
+     "v": 0.438,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 0.823,
+     "ve": 0.424,
+     "vme": 0.053,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "5..6": {
+     "n": 274,
+     "v": 1.897,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 4.31,
+     "ve": 1.965,
+     "vme": 0.316,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "6..8": {
+     "n": 4914,
+     "v": 0.221,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 1.033,
+     "ve": 0.256,
+     "vme": 0.114,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "8..10": {
+     "n": 1245,
+     "v": 0.868,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 2.003,
+     "ve": 0.785,
+     "vme": 0.283,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "10..15": {
+     "n": 3322,
+     "v": 0.832,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 2.875,
+     "ve": 0.812,
+     "vme": 0.505,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "15..20": {
+     "n": 2069,
+     "v": 1.328,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 3.179,
+     "ve": 1.221,
+     "vme": 0.481,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    },
+    "20..30": {
+     "n": 2619,
+     "v": 2.082,
+     "sdone": 0.0,
+     "perc": 1.0,
+     "intok": 1.0,
+     "pe": 4.858,
+     "ve": 1.967,
+     "vme": 0.544,
+     "ps": null,
+     "vs": null,
+     "vms": null
+    }
+   }
+  },
+  "colls": [
+   {
+    "seed": 71000009,
+    "turn": false,
+    "t": 358,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000014,
+    "turn": false,
+    "t": 900,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000016,
+    "turn": false,
+    "t": 341,
+    "type": "collision_car",
+    "why": "hit while stopped",
+    "other": "normal"
+   },
+   {
+    "seed": 71000025,
+    "turn": false,
+    "t": 357,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000027,
+    "turn": false,
+    "t": 527,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000038,
+    "turn": false,
+    "t": 281,
+    "type": "collision_car",
+    "why": "ego fault",
+    "other": "normal"
+   },
+   {
+    "seed": 71000042,
+    "turn": false,
+    "t": 231,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000048,
+    "turn": false,
+    "t": 248,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000066,
+    "turn": false,
+    "t": 311,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000077,
+    "turn": false,
+    "t": 475,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000085,
+    "turn": false,
+    "t": 852,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000124,
+    "turn": false,
+    "t": 301,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000130,
+    "turn": false,
+    "t": 991,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000134,
+    "turn": false,
+    "t": 209,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000135,
+    "turn": false,
+    "t": 315,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   },
+   {
+    "seed": 71000143,
+    "turn": false,
+    "t": 175,
+    "type": "collision_ped",
+    "why": "hit while stopped",
+    "other": null
+   }
+  ]
+ },
+ "per_seed": [
+  {
+   "seed": 71000000,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 129,
+   "zones": []
+  },
+  {
+   "seed": 71000001,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 138,
+   "zones": []
+  },
+  {
+   "seed": 71000002,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 145,
+   "zones": []
+  },
+  {
+   "seed": 71000003,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 563,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 24,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.65,
+     "v_at": {
+      "10": 1.26,
+      "6": 2.012,
+      "4": 1.999,
+      "3": 1.644,
+      "2": 1.102,
+      "1": 0.469,
+      "0": 0.839
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000004,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 147,
+   "zones": []
+  },
+  {
+   "seed": 71000005,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 123,
+   "zones": []
+  },
+  {
+   "seed": 71000006,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 464,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.62,
+     "v_at": {
+      "10": 1.705,
+      "6": 2.049,
+      "4": 1.995,
+      "3": 1.632,
+      "2": 1.101,
+      "1": 0.48,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000007,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 339,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 18,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.54,
+     "v_at": {
+      "10": 1.276,
+      "6": 2.081,
+      "4": 2.033,
+      "3": 1.605,
+      "2": 1.148,
+      "1": 0.47,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000008,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 244,
+   "zones": []
+  },
+  {
+   "seed": 71000009,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 358,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 358,
+   "zones": []
+  },
+  {
+   "seed": 71000010,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 215,
+   "zones": []
+  },
+  {
+   "seed": 71000011,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 247,
+   "zones": []
+  },
+  {
+   "seed": 71000012,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 144,
+   "zones": []
+  },
+  {
+   "seed": 71000013,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 113,
+   "zones": []
+  },
+  {
+   "seed": 71000014,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 900,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 900,
+   "zones": []
+  },
+  {
+   "seed": 71000015,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 5,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.62,
+     "v_at": {
+      "10": 2.773,
+      "6": 2.401,
+      "4": 1.818,
+      "3": 1.559,
+      "2": 1.097,
+      "1": 0.49,
+      "0": 1.234
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000016,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 341,
+     "type": "collision_car",
+     "why": "hit while stopped",
+     "other": "normal"
+    }
+   ],
+   "fault": false,
+   "steps": 341,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.65,
+     "v_at": {
+      "10": 1.25,
+      "6": 2.046,
+      "4": 1.995,
+      "3": 1.637,
+      "2": 1.108,
+      "1": 0.485,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000017,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 240,
+   "zones": []
+  },
+  {
+   "seed": 71000018,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 182,
+   "zones": []
+  },
+  {
+   "seed": 71000019,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 136,
+   "zones": []
+  },
+  {
+   "seed": 71000020,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 634,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 24,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.88,
+     "v_at": {
+      "10": 1.288,
+      "6": 2.042,
+      "4": 2.0,
+      "3": 1.642,
+      "2": 1.111,
+      "1": 0.486,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000021,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 90,
+   "zones": []
+  },
+  {
+   "seed": 71000022,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 185,
+   "zones": []
+  },
+  {
+   "seed": 71000023,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 120,
+   "zones": []
+  },
+  {
+   "seed": 71000024,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 151,
+   "zones": []
+  },
+  {
+   "seed": 71000025,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 357,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 357,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.11,
+     "v_at": {
+      "10": 1.292,
+      "6": 2.048,
+      "4": 2.038,
+      "3": 1.619,
+      "2": 1.091,
+      "1": 0.477,
+      "0": 1.117
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000026,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 18,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.68,
+     "v_at": {
+      "10": 1.084,
+      "6": 1.598,
+      "4": 1.933,
+      "3": 1.63,
+      "2": 1.123,
+      "1": 0.462,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000027,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 527,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 527,
+   "zones": []
+  },
+  {
+   "seed": 71000028,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000029,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 14,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.58,
+     "v_at": {
+      "10": 1.29
+     },
+     "min_v_win": 9.0,
+     "stopped": false,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000030,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.9,
+     "v_at": {},
+     "min_v_win": 9.0,
+     "stopped": false,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000031,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000032,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 310,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.9,
+     "v_at": {
+      "10": 1.291,
+      "6": 2.069,
+      "4": 2.016,
+      "3": 1.668,
+      "2": 1.137,
+      "1": 0.465,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000033,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 96,
+   "zones": []
+  },
+  {
+   "seed": 71000034,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 125,
+   "zones": []
+  },
+  {
+   "seed": 71000035,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 99,
+   "zones": []
+  },
+  {
+   "seed": 71000036,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 175,
+   "zones": []
+  },
+  {
+   "seed": 71000037,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 611,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 12,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.56,
+     "v_at": {
+      "10": 1.291,
+      "6": 1.856,
+      "4": 1.793,
+      "3": 1.338,
+      "2": 0.666,
+      "1": 0.524,
+      "0": 0.988
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000038,
+   "turn": false,
+   "out": "fault",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 281,
+     "type": "collision_car",
+     "why": "ego fault",
+     "other": "normal"
+    }
+   ],
+   "fault": true,
+   "steps": 281,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 16,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.72,
+     "v_at": {
+      "10": 1.929,
+      "6": 0.728,
+      "4": 1.567,
+      "3": 1.504,
+      "2": 1.114,
+      "1": 0.476,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000039,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 222,
+   "zones": []
+  },
+  {
+   "seed": 71000040,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 270,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 11,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.93,
+     "v_at": {
+      "10": 2.509,
+      "6": 2.722,
+      "4": 2.203,
+      "3": 1.735,
+      "2": 1.142,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000041,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 466,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.1,
+     "v_at": {
+      "10": 1.713,
+      "6": 1.459,
+      "4": 0.435,
+      "3": 1.173,
+      "2": 1.013,
+      "1": 0.489,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000042,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 231,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 231,
+   "zones": []
+  },
+  {
+   "seed": 71000043,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 8,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.56,
+     "v_at": {
+      "10": 1.42
+     },
+     "min_v_win": 9.0,
+     "stopped": false,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000044,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 498,
+   "zones": []
+  },
+  {
+   "seed": 71000045,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 592,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 10,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.43,
+     "v_at": {
+      "10": 1.398,
+      "6": 1.187,
+      "4": 0.837,
+      "3": 1.341,
+      "2": 1.042,
+      "1": 0.489,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000046,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 541,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.14,
+     "v_at": {
+      "10": 1.227,
+      "6": 0.834,
+      "4": 1.818,
+      "3": 1.567,
+      "2": 1.103,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000047,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 353,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 10,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.89,
+     "v_at": {
+      "10": 2.111,
+      "6": 1.742,
+      "4": 1.944,
+      "3": 1.617,
+      "2": 1.103,
+      "1": 0.485,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000048,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 248,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 248,
+   "zones": []
+  },
+  {
+   "seed": 71000049,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000050,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 719,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 15,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.58,
+     "v_at": {
+      "10": 1.29,
+      "6": 2.116,
+      "4": 2.018,
+      "3": 1.659,
+      "2": 1.125,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000051,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 148,
+   "zones": []
+  },
+  {
+   "seed": 71000052,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 353,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 23,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.95,
+     "v_at": {
+      "10": 1.252,
+      "6": 2.09,
+      "4": 2.014,
+      "3": 1.659,
+      "2": 1.124,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000053,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 125,
+   "zones": []
+  },
+  {
+   "seed": 71000054,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 143,
+   "zones": []
+  },
+  {
+   "seed": 71000055,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 362,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 21,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.43,
+     "v_at": {
+      "10": 1.294,
+      "6": 2.076,
+      "4": 2.023,
+      "3": 1.671,
+      "2": 1.136,
+      "1": 0.464,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000056,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 698,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 2,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.81,
+     "v_at": {
+      "10": 1.292,
+      "6": 2.008,
+      "4": 2.001,
+      "3": 1.647,
+      "2": 1.115,
+      "1": 0.488,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000057,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 206,
+   "zones": []
+  },
+  {
+   "seed": 71000058,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 321,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 3,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.69,
+     "v_at": {
+      "10": 1.718,
+      "6": 2.038,
+      "4": 1.997,
+      "3": 1.639,
+      "2": 1.109,
+      "1": 0.485,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000059,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 124,
+   "zones": []
+  },
+  {
+   "seed": 71000060,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 197,
+   "zones": []
+  },
+  {
+   "seed": 71000061,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 130,
+   "zones": []
+  },
+  {
+   "seed": 71000062,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 135,
+   "zones": []
+  },
+  {
+   "seed": 71000063,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 327,
+   "zones": []
+  },
+  {
+   "seed": 71000064,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 334,
+   "zones": []
+  },
+  {
+   "seed": 71000065,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 326,
+   "zones": []
+  },
+  {
+   "seed": 71000066,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 311,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 311,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 8,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.77,
+     "v_at": {
+      "10": 1.479,
+      "6": 1.846,
+      "4": 1.984,
+      "3": 1.584,
+      "2": 1.073,
+      "1": 0.46,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000067,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000068,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 135,
+   "zones": []
+  },
+  {
+   "seed": 71000069,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 117,
+   "zones": []
+  },
+  {
+   "seed": 71000070,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 147,
+   "zones": []
+  },
+  {
+   "seed": 71000071,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 124,
+   "zones": []
+  },
+  {
+   "seed": 71000072,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 4,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.92,
+     "v_at": {
+      "10": 2.211,
+      "6": 1.598,
+      "4": 1.733,
+      "3": 1.402,
+      "2": 1.067,
+      "1": 0.425
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000073,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 101,
+   "zones": []
+  },
+  {
+   "seed": 71000074,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 167,
+   "zones": []
+  },
+  {
+   "seed": 71000075,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 179,
+   "zones": []
+  },
+  {
+   "seed": 71000076,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000077,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 475,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 475,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 16,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.93,
+     "v_at": {
+      "10": 1.152,
+      "6": 2.077,
+      "4": 2.028,
+      "3": 1.676,
+      "2": 1.14,
+      "1": 0.465,
+      "0": 0.839
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000078,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 384,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 8,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.41,
+     "v_at": {
+      "10": 1.097,
+      "6": 2.091,
+      "4": 2.011,
+      "3": 1.657,
+      "2": 1.124,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000079,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 210,
+   "zones": []
+  },
+  {
+   "seed": 71000080,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 232,
+   "zones": []
+  },
+  {
+   "seed": 71000081,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 361,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 3,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.67,
+     "v_at": {
+      "10": 1.487,
+      "6": 2.096,
+      "4": 2.028,
+      "3": 1.675,
+      "2": 1.139,
+      "1": 0.465,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000082,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 215,
+   "zones": []
+  },
+  {
+   "seed": 71000083,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 388,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 25,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.37,
+     "v_at": {
+      "10": 1.781,
+      "6": 1.953,
+      "4": 1.984,
+      "3": 1.64,
+      "2": 1.115,
+      "1": 0.489,
+      "0": 0.839
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000084,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000085,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 852,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 852,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.75,
+     "v_at": {
+      "10": 1.253,
+      "6": 2.092,
+      "4": 2.025,
+      "3": 1.672,
+      "2": 1.137,
+      "1": 0.464,
+      "0": 1.017
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000086,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 600,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 8,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.49,
+     "v_at": {
+      "10": 1.093,
+      "6": 2.09,
+      "4": 2.027,
+      "3": 1.674,
+      "2": 1.139,
+      "1": 0.465,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000087,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 155,
+   "zones": []
+  },
+  {
+   "seed": 71000088,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 119,
+   "zones": []
+  },
+  {
+   "seed": 71000089,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 128,
+   "zones": []
+  },
+  {
+   "seed": 71000090,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 111,
+   "zones": []
+  },
+  {
+   "seed": 71000091,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 22,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.78,
+     "v_at": {
+      "10": 1.248,
+      "6": 2.019,
+      "4": 1.987,
+      "3": 1.632,
+      "2": 1.104,
+      "1": 0.483,
+      "0": 0.999
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000092,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 116,
+   "zones": []
+  },
+  {
+   "seed": 71000093,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 305,
+   "zones": []
+  },
+  {
+   "seed": 71000094,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 336,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 3,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.89,
+     "v_at": {
+      "10": 1.705,
+      "6": 2.075,
+      "4": 2.004,
+      "3": 1.652,
+      "2": 1.122,
+      "1": 0.492,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000095,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 515,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 3,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.89,
+     "v_at": {
+      "10": 1.278,
+      "6": 1.943,
+      "4": 1.986,
+      "3": 1.647,
+      "2": 1.122,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000096,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000097,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 331,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 15,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.74,
+     "v_at": {
+      "10": 3.483,
+      "6": 2.678,
+      "4": 2.123,
+      "3": 1.652,
+      "2": 1.155,
+      "1": 0.458,
+      "0": 0.943
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000098,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 126,
+   "zones": []
+  },
+  {
+   "seed": 71000099,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 455,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 19,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.88,
+     "v_at": {
+      "10": 0.431,
+      "6": 2.457,
+      "4": 2.106,
+      "3": 1.692,
+      "2": 1.123,
+      "1": 0.449,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000100,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 609,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 26,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.87,
+     "v_at": {
+      "10": 1.298,
+      "6": 2.041,
+      "4": 1.999,
+      "3": 1.639,
+      "2": 1.099,
+      "1": 0.468,
+      "0": 0.891
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000101,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 166,
+   "zones": []
+  },
+  {
+   "seed": 71000102,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 173,
+   "zones": []
+  },
+  {
+   "seed": 71000103,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 354,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 20,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.93,
+     "v_at": {
+      "10": 1.496,
+      "6": 1.37,
+      "4": 1.89,
+      "3": 1.593,
+      "2": 1.109,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000104,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000105,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 375,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.81,
+     "v_at": {
+      "10": 1.093,
+      "6": 2.038,
+      "4": 1.994,
+      "3": 1.637,
+      "2": 1.108,
+      "1": 0.485,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000106,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 129,
+   "zones": []
+  },
+  {
+   "seed": 71000107,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 164,
+   "zones": []
+  },
+  {
+   "seed": 71000108,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 125,
+   "zones": []
+  },
+  {
+   "seed": 71000109,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 144,
+   "zones": []
+  },
+  {
+   "seed": 71000110,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 91,
+   "zones": []
+  },
+  {
+   "seed": 71000111,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 127,
+   "zones": []
+  },
+  {
+   "seed": 71000112,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 399,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 21,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.8,
+     "v_at": {
+      "10": 1.09,
+      "6": 2.106,
+      "4": 2.02,
+      "3": 1.663,
+      "2": 1.129,
+      "1": 0.495,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000113,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 477,
+   "zones": [
+    {
+     "key": "11:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 4,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.32,
+     "v_at": {
+      "10": 3.073,
+      "6": 2.934,
+      "4": 2.245,
+      "3": 1.73,
+      "2": 1.12,
+      "1": 0.479,
+      "0": 1.175
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000114,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 393,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 20,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.87,
+     "v_at": {
+      "10": 1.268,
+      "6": 2.01,
+      "4": 1.998,
+      "3": 1.645,
+      "2": 1.116,
+      "1": 0.489,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000115,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 118,
+   "zones": []
+  },
+  {
+   "seed": 71000116,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 320,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 15,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.38,
+     "v_at": {
+      "10": 1.146,
+      "6": 2.07,
+      "4": 2.004,
+      "3": 1.654,
+      "2": 1.125,
+      "1": 0.494,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000117,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 287,
+   "zones": []
+  },
+  {
+   "seed": 71000118,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 134,
+   "zones": []
+  },
+  {
+   "seed": 71000119,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 319,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 6,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.71,
+     "v_at": {
+      "10": 1.726,
+      "6": 2.154,
+      "4": 2.039,
+      "3": 1.676,
+      "2": 1.138,
+      "1": 0.449,
+      "0": 0.943
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000120,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 115,
+   "zones": []
+  },
+  {
+   "seed": 71000121,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 394,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 0,
+     "sign_dist": 2.45,
+     "first_seen_d": 28.77,
+     "v_at": {
+      "10": 1.273,
+      "6": 1.89,
+      "4": 1.979,
+      "3": 1.646,
+      "2": 1.124,
+      "1": 0.495,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000122,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 291,
+   "zones": []
+  },
+  {
+   "seed": 71000123,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 637,
+   "zones": [
+    {
+     "key": "9:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 12,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.78,
+     "v_at": {
+      "10": 1.476,
+      "6": 2.01,
+      "4": 1.994,
+      "3": 1.641,
+      "2": 1.112,
+      "1": 0.487,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000124,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 301,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 301,
+   "zones": []
+  },
+  {
+   "seed": 71000125,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 134,
+   "zones": []
+  },
+  {
+   "seed": 71000126,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 143,
+   "zones": []
+  },
+  {
+   "seed": 71000127,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 229,
+   "zones": []
+  },
+  {
+   "seed": 71000128,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 165,
+   "zones": []
+  },
+  {
+   "seed": 71000129,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 549,
+   "zones": [
+    {
+     "key": "5:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 17,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.9,
+     "v_at": {
+      "10": 1.289,
+      "6": 2.031,
+      "4": 2.014,
+      "3": 1.671,
+      "2": 1.121,
+      "1": 0.457,
+      "0": 1.217
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000130,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 991,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 991,
+   "zones": []
+  },
+  {
+   "seed": 71000131,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 9,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.8,
+     "v_at": {
+      "10": 1.093
+     },
+     "min_v_win": 9.0,
+     "stopped": false,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000132,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 161,
+   "zones": []
+  },
+  {
+   "seed": 71000133,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 195,
+   "zones": []
+  },
+  {
+   "seed": 71000134,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 209,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 209,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 5,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.43,
+     "v_at": {
+      "10": 3.961,
+      "6": 3.084,
+      "4": 2.25,
+      "3": 1.698,
+      "2": 1.157,
+      "1": 0.493,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000135,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 315,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 315,
+   "zones": []
+  },
+  {
+   "seed": 71000136,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 125,
+   "zones": []
+  },
+  {
+   "seed": 71000137,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 143,
+   "zones": []
+  },
+  {
+   "seed": 71000138,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 257,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 4,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.54,
+     "v_at": {
+      "10": 3.658,
+      "6": 3.059,
+      "4": 2.184,
+      "3": 1.758,
+      "2": 1.134,
+      "1": 0.484,
+      "0": 1.236
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000139,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 185,
+   "zones": []
+  },
+  {
+   "seed": 71000140,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 531,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 2,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.45,
+     "v_at": {
+      "10": 1.298,
+      "6": 1.704,
+      "4": 1.954,
+      "3": 1.582,
+      "2": 1.072,
+      "1": 0.46,
+      "0": 0.943
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000141,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 261,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 3,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.54,
+     "v_at": {
+      "10": 3.613,
+      "6": 3.021,
+      "4": 2.26,
+      "3": 1.727,
+      "2": 1.111,
+      "1": 0.473,
+      "0": 1.234
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000142,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 154,
+   "zones": []
+  },
+  {
+   "seed": 71000143,
+   "turn": false,
+   "out": "unavoid",
+   "stop_viol": 0,
+   "colls": [
+    {
+     "t": 175,
+     "type": "collision_ped",
+     "why": "hit while stopped",
+     "other": null
+    }
+   ],
+   "fault": false,
+   "steps": 175,
+   "zones": []
+  },
+  {
+   "seed": 71000144,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 594,
+   "zones": [
+    {
+     "key": "10:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 23,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.86,
+     "v_at": {
+      "10": 1.305,
+      "6": 2.108,
+      "4": 2.031,
+      "3": 1.674,
+      "2": 1.136,
+      "1": 0.463,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000145,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": []
+  },
+  {
+   "seed": 71000146,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 474,
+   "zones": [
+    {
+     "key": "4:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 12,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.95,
+     "v_at": {
+      "10": 1.399,
+      "6": 1.804,
+      "4": 1.953,
+      "3": 1.634,
+      "2": 1.12,
+      "1": 0.494,
+      "0": 1.237
+     },
+     "min_v_win": 0.0,
+     "stopped": true,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000147,
+   "turn": false,
+   "out": "timeout",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 1000,
+   "zones": [
+    {
+     "key": "3:59.0",
+     "post": false,
+     "fcfs": false,
+     "t0": 1,
+     "sign_dist": 2.45,
+     "first_seen_d": 29.32,
+     "v_at": {
+      "10": 1.523,
+      "6": 1.07
+     },
+     "min_v_win": 9.0,
+     "stopped": false,
+     "viol": false,
+     "took": null
+    }
+   ]
+  },
+  {
+   "seed": 71000148,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 134,
+   "zones": []
+  },
+  {
+   "seed": 71000149,
+   "turn": false,
+   "out": "ok",
+   "stop_viol": 0,
+   "colls": [],
+   "fault": false,
+   "steps": 200,
+   "zones": []
+  }
+ ],
+ "rows_viol": []
+}

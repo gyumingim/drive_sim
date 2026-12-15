@@ -1,0 +1,89 @@
+{
+ "created": "2026-12-09 22:09:46",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,data/s1_d0.npz",
+  "out": "data/student_s1_iter0.pt",
+  "init": "data/student_r4.pt",
+  "epochs": 8,
+  "minutes": 40.0,
+  "bs": 512,
+  "lr": 0.0007,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 3.0,
+  "threads": 8,
+  "max_steps": 6000
+ },
+ "init": {
+  "copied": 66,
+  "partial": [
+   "emb.ego.0.weight (cols 0-3,5-8 from r4; cmd=turn-around col 4 and own=none col 9 new)"
+  ],
+  "reinit": [
+   "emb.obj.0.weight",
+   "emb.obj.0.bias",
+   "emb.obj.2.weight",
+   "emb.obj.2.bias",
+   "type_emb.obj"
+  ]
+ },
+ "n_train": 1529084,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.2775354115099054,
+   "val_ade": 0.32390230894088745,
+   "val_fde": 0.5906106233596802,
+   "val_ade_by_src": {
+    "map": 0.276,
+    "rot": 0.467,
+    "uns": 0.342,
+    "obs": 0.564,
+    "clo": 0.513,
+    "aly": 0.924,
+    "sch": 0.424
+   },
+   "val_ade_man": 1.0,
+   "minutes": 17.17,
+   "steps": 2986
+  },
+  {
+   "epoch": 2,
+   "train_l1": 0.20527712509225698,
+   "val_ade": 0.263014554977417,
+   "val_fde": 0.4711412489414215,
+   "val_ade_by_src": {
+    "map": 0.224,
+    "rot": 0.378,
+    "uns": 0.303,
+    "obs": 0.427,
+    "clo": 0.385,
+    "aly": 0.859,
+    "sch": 0.3
+   },
+   "val_ade_man": 0.847,
+   "minutes": 34.52,
+   "steps": 2986
+  },
+  {
+   "epoch": 3,
+   "train_l1": 0.18718951514789037,
+   "val_ade": 0.26301309466362,
+   "val_fde": 0.47113993763923645,
+   "val_ade_by_src": {
+    "map": 0.224,
+    "rot": 0.378,
+    "uns": 0.303,
+    "obs": 0.427,
+    "clo": 0.385,
+    "aly": 0.859,
+    "sch": 0.3
+   },
+   "val_ade_man": 0.847,
+   "minutes": 34.77,
+   "steps": 28
+  }
+ ],
+ "train_minutes": 34.77
+}

@@ -1,0 +1,6 @@
+200/1000 185s
+400/1000 439s
+600/1000 672s
+800/1000 1001s
+1000/1000 1097s
+EVAL13 c14f_s2 gate {"clo": {"n": 200, "ok": 182, "fault": 2, "unavoid": 0, "red": 16, "timeout": 0, "off": 0, "turnaround_n": 100, "turnaround_ok": 82, "postturn_viol": 16, "postturn_car_coll": 2, "postturn_car_fault": 2}, "uns_aw": {"n": 100, "ok": 93, "fault": 5, "unavoid": 0, "red": 2, "timeout": 0, "off": 0}, "uns": {"n": 300, "ok": 247, "fault": 13, "unavoid": 19, "red": 0, "timeout": 21, "off": 0}, "rot": {"n": 100, "ok": 92, "fault": 5, "unavoid": 0, "red": 0, "timeout": 3, "off": 0}, "obs": {"n": 100, "ok": 83, "fault": 9, "unavoid": 0, "red": 0, "timeout": 8, "off": 0}, "aly": {"n": 100, "ok": 98, "fault": 0, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1097s

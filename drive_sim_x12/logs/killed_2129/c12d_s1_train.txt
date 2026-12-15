@@ -1,0 +1,67 @@
+   label key wps for ../drive_sim/data/r4_d0.npz
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d1.npz
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d2.npz
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim_x/data/s1_d0.npz
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+   label key wps for ../drive_sim_x/data/s1_d1.npz
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+   label key wps for ../drive_sim_x/data/s1_d2.npz
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+   label key wps for ../drive_sim_x/data/s2_d0.npz
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+   label key wps for ../drive_sim_x/data/s2_d1.npz
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+   label key wps for ../drive_sim_x/data/s2_d2.npz
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+   label key wps for ../drive_sim_x/data/s3_d0.npz
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+   label key wps for ../drive_sim_x/data/s3_d1.npz
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+   label key wps for ../drive_sim_x/data/s3_d2.npz
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+   label key wps for ../drive_sim_x5/data/s4_d0.npz
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+   label key wps for ../drive_sim_x5/data/s4_d1.npz
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+   label key wps for ../drive_sim_x5/data/s4_d2.npz
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+   label key wps for ../drive_sim_x6/data/s5_d1.npz
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+   label key wps for ../drive_sim_x7/data/s6_d0.npz
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+   label key wps for ../drive_sim_x7/data/s6_d1.npz
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+   label key wps for ../drive_sim_x7/data/s6_d2.npz
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+   label key wps for ../drive_sim_x8/data/s7s1_d1.npz
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+   label key wps for ../drive_sim_x8/data/s7s1_d2.npz
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+   label key wps for ../drive_sim_x8/data/s7_d0.npz
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+   label key wps for ../drive_sim_x10/data/c10_e0.npz
+loaded ../drive_sim_x10/data/c10_e0.npz: 72721 samples, gen_s, with objects 72721
+   label key wps for ../drive_sim_x9/data/s8s0_d1.npz
+loaded ../drive_sim_x9/data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+   label key wps for ../drive_sim_x10/data/c10_d0.npz
+loaded ../drive_sim_x10/data/c10_d0.npz: 156269 samples, gen_s, with objects 128451
+   label key wps for ../drive_sim_x10/data/c10_d1.npz
+loaded ../drive_sim_x10/data/c10_d1.npz: 159150 samples, gen_s, with objects 129819
+   label key wps_fix11 for ../drive_sim_x11/data/c11_d0.npz
+loaded ../drive_sim_x11/data/c11_d0.npz: 161109 samples, gen_s, with objects 132603
+   label key wps_fix11 for data/c12_d0.npz
+loaded data/c12_d0.npz: 161640 samples, gen_s, with objects 131065
+   label key wps_fix11 for data/c12_u0.npz
+loaded data/c12_u0.npz: 149266 samples, gen_s, with objects 149266
+   label key wps_fix11 for data/c12_u1.npz
+loaded data/c12_u1.npz: 75332 samples, gen_s, with objects 75332
+Traceback (most recent call last):
+  File "C:\Users\a3162\AppData\Local\Temp\claude\b2ff6dea35ed22b8\b0a73375-a577-4a98-9610-8572114f0310\scratchpad\drive_sim_x12\train_s.py", line 146, in <module>
+    d = load(a.data)
+  File "C:\Users\a3162\AppData\Local\Temp\claude\b2ff6dea35ed22b8\b0a73375-a577-4a98-9610-8572114f0310\scratchpad\drive_sim_x12\train_s.py", line 53, in load
+    d = {k: np.concatenate(v) for k, v in d.items()}
+            ~~~~~~~~~~~~~~^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 4.60 GiB for an array with shape (4407333, 40, 7) and data type float32

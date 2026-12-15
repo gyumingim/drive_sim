@@ -1,0 +1,5 @@
+tests rc=0
+smoke rc=0
+sanity probe rc=1
+sanity m2 rc=1
+CHECKS_DONE

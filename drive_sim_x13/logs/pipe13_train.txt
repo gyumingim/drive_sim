@@ -1,0 +1,4 @@
+[23:50:46] round seed 0 done: [23:49:24] DONE c13c_s0 | [23:50:46] DONE c13f_s0
+[00:19:57] round seed 1 done: [00:19:18] DONE c13c_s1 | [00:19:57] DONE c13f_s1
+[00:45:03] round seed 2 done: [00:44:10] DONE c13c_s2 | [00:45:03] DONE c13f_s2
+[00:45:03] TRAIN PIPE DONE

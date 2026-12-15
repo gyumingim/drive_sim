@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교차로 주행 시뮬레이터</title>
+<style>
+  :root { --panel:rgba(255,255,255,.72); --fg:#1f2329; --mut:#7a8088; --line:rgba(0,0,0,.08); --acc:#2f7cf6; }
+  html,body { margin:0; height:100%; background:#eceef1; color:var(--fg); font:13px/1.4 system-ui,-apple-system,"Malgun Gothic",sans-serif; overflow:hidden; }
+  #view { position:fixed; inset:0; }
+  .panel { position:fixed; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:8px 10px;
+           backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 2px 12px rgba(0,0,0,.06); }
+  summary { cursor:pointer; font-weight:600; list-style:none; user-select:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:' ▾'; color:var(--mut); font-weight:normal; }
+  details:not([open]) summary::after { content:' ▸'; }
+  #ctl { top:10px; left:10px; width:250px; }
+  #stats { top:10px; right:10px; width:220px; }
+  #bar { left:50%; bottom:10px; transform:translateX(-50%); width:min(680px,calc(100% - 20px)); box-sizing:border-box;
+         display:flex; gap:6px; align-items:center; }
+  label.s { display:block; color:var(--mut); font-size:11px; margin:8px 0 3px; }
+  select, button { font:inherit; color:var(--fg); background:rgba(255,255,255,.6); border:1px solid var(--line); border-radius:7px; padding:3px 8px; cursor:pointer; }
+  select { width:100%; }
+  button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  button:disabled { opacity:.4; cursor:not-allowed; }
+  .row { display:flex; gap:5px; flex-wrap:wrap; }
+  input[type=range] { flex:1; min-width:60px; accent-color:var(--acc); }
+  table { width:100%; border-collapse:collapse; font-size:12px; margin-top:4px; }
+  td, th { padding:2px 3px; border-bottom:1px solid var(--line); text-align:right; font-weight:normal; }
+  td:first-child, th:first-child { text-align:left; color:var(--mut); }
+  .tag { display:inline-block; font-size:11px; padding:0 6px; border-radius:9px; background:rgba(0,0,0,.05); margin:4px 3px 0 0; }
+  #flash { position:fixed; inset:0; pointer-events:none; box-shadow: inset 0 0 120px 30px rgba(239,68,68,.75); opacity:0; transition:opacity .15s; }
+  #evt { position:fixed; top:12px; left:50%; transform:translateX(-50%); font-weight:600; color:#fff; background:#e5484d; padding:3px 12px; border-radius:8px; display:none; }
+  #time { min-width:92px; text-align:right; font-variant-numeric:tabular-nums; color:var(--mut); font-size:12px; }
+  .mut { color:var(--mut); font-size:11px; }
+  #err { position:fixed; bottom:60px; left:10px; color:#e5484d; }
+  @media (max-width: 1100px) {
+    #ctl { width:auto; right:auto; max-width:calc(100% - 20px); }
+    #stats { top:auto; bottom:58px; width:200px; }
+    #bar .spd[data-s="0.5"], #bar .lp { display:none; }
+  }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="flash"></div>
+<div id="evt"></div>
+<details id="ctl" class="panel" open>
+  <summary>교차로 주행</summary>
+  <label class="s">에피소드</label>
+  <select id="ep"></select>
+  <div id="tags"></div>
+  <label class="s">운전자</label>
+  <div class="row">
+    <button id="drvE" class="on">전문가</button>
+    <button id="drvS" disabled title="학생 모델은 아직 학습하지 않음">학생 (미학습)</button>
+  </div>
+  <label class="s">카메라</label>
+  <div class="row">
+    <button id="camTop" class="on">위에서</button>
+    <button id="camChase">뒤에서</button>
+  </div>
+  <div class="mut" style="margin-top:6px">파란 띠 = 계획 경로 (4초)</div>
+</details>
+<details id="stats" class="panel" open>
+  <summary>지표</summary>
+  <table id="epm"></table>
+  <div class="mut" style="margin-top:8px">전체 평가 (100개)</div>
+  <table id="evalt"></table>
+  <div class="mut" id="evnote"></div>
+  <div id="loss"></div>
+</details>
+<div id="bar" class="panel">
+  <button id="play">⏸</button>
+  <input id="slider" type="range" min="0" max="0" value="0">
+  <span id="time">0.0s</span>
+  <button class="spd" data-s="0.5">0.5×</button>
+  <button class="spd on" data-s="1">1×</button>
+  <button class="spd" data-s="2">2×</button>
+  <label class="mut lp"><input type="checkbox" id="loop" checked> 반복</label>
+  <label class="mut lp" title="자차가 볼 수 없는(가려짐·90 m 밖) 차와 보행자를 흐리게. 주황 = 1초 기억으로만 아는 대상"><input type="checkbox" id="fadeHidden"> 안 보이는 대상 흐리게</label>
+</div>
+<div id="err"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

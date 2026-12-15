@@ -1,0 +1,13 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+samples train 1753715 val 20000 maps 10500 prep 3s
+init {"full": "data/student_s1_iter0.pt"}
+start-moving samples 38050 (x5.0), turn-around samples 7019 (x3.0), by src {-1: 1352674, 0: 124261, 1: 99883, 2: 74405, 3: 59974, 4: 68670, 5: 63915}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"epoch": 1, "train_l1": 0.25349449779838323, "val_ade": 0.35171177983283997, "val_fde": 0.6546493172645569, "val_ade_by_src": {"map": 0.233, "rot": 0.554, "uns": 0.66, "obs": 0.965, "clo": 0.337, "aly": 0.948, "sch": 0.299}, "val_ade_man": 0.689, "minutes": 11.48, "steps": 2000}
+time budget reached
+done 11.48 min

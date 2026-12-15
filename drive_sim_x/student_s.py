@@ -1,0 +1,99 @@
+"""Scenario-interface student (model.Student(scen=True)) on every world type: sim.World (original map), maps.GWorld
+(procedural / held-out maps) and scen.SWorld (special situations). Same tokens as training (train_s.tokens_s):
+  ego  = [v/10 (signed), cmd one-hot(4: left, straight, right, turn-around), stopd/SC, own light one-hot(4: R, Y, G, none)]
+  obj  = scen.build_tokens_s object tokens (none on the signalised maps -> one padded dummy token)
+  lane/car/ped/sig = unchanged (maps.build_tokens_g / model.build_tokens)."""
+import numpy as np
+import torch
+import torch.nn.functional as F
+import sim, maps, scen
+import model as mdl
+
+CFG = dict(d=64, layers=3, route_feat=False, view=90.0, max_cars=24, ped_r=60.0, perceived=True, scen=True)
+_M = {}
+
+
+def ego_tok(v, cmd, stopd, own):
+    """(B,) tensors -> (B,10)."""
+    return torch.cat([(v.float() / 10).unsqueeze(1), F.one_hot(cmd.long(), 4).float(), (stopd.float() / mdl.SC).clamp(-1, 2).unsqueeze(1),
+                      F.one_hot(own.long(), 4).float()], 1)
+
+
+def obj_tok(ego, objs, obj_m):
+    """ego (B,4) world, objs (B,K,7) world [x,y,yaw,L,W,kind,val], obj_m (B,K) -> tokens (B,K,14), pad (B,K)."""
+    yaw = ego[:, 2]; c, s = torch.cos(yaw).unsqueeze(1), torch.sin(yaw).unsqueeze(1)
+    dx = objs[..., 0] - ego[:, 0:1]; dy = objs[..., 1] - ego[:, 1:2]
+    px = c * dx + s * dy; py = -s * dx + c * dy; dyaw = objs[..., 2] - yaw.unsqueeze(1)
+    t = torch.cat([(px / mdl.SC).unsqueeze(-1), (py / mdl.SC).unsqueeze(-1), torch.cos(dyaw).unsqueeze(-1), torch.sin(dyaw).unsqueeze(-1),
+                   objs[..., 3:5] / 5.0, F.one_hot(objs[..., 5].long(), 7).float(), objs[..., 6:7] / 10.0], -1)
+    return t, obj_m < 0.5
+
+
+def _no_obj(toks, pad):
+    B = toks['ego'].shape[0]
+    toks['obj'] = torch.zeros(B, 1, mdl.D_OBJ); pad['obj'] = torch.ones(B, 1, dtype=torch.bool)
+
+
+def tokens_world(net, w):
+    if isinstance(w, scen.SWorld):
+        if w.mp.name not in _M:
+            if len(_M) > 20:
+                _M.clear()
+            _M[w.mp.name] = scen.map_tensors_s(w.mp)
+        M = _M[w.mp.name]; b = scen.batch_s(w, M, getattr(net, 'max_obj', None) or scen.MAX_OBJ)
+        toks, pad = scen._base_tokens(b, M, net.view + 20)
+        toks['ego'] = ego_tok(b['ego'][:, 3], b['cmd'], b['stopd'], b['own']).unsqueeze(1)
+        toks['obj'], pad['obj'] = obj_tok(b['ego'], b['objs'], b['obj_m'])
+    elif isinstance(w, maps.GWorld):
+        b = maps.batch_g(net, w)
+        toks, pad = maps.build_tokens_g(b, maps.map_tensors(w.mp), sig_range=net.view + 20)
+        toks['ego'] = ego_tok(b['ego'][:, 3], b['cmd'], b['stopd'], b['own']).unsqueeze(1); _no_obj(toks, pad)
+    else:   # original map (sim.World)
+        b = mdl.obs_to_batch(mdl.observe_for(net, w), mdl.stop_dist(w.route.id, w.ego['s']))
+        toks, pad = mdl.build_tokens(b, route_feat=False, sig_range=net.view + 20)
+        route = b['route'].long(); lights = b['lights'].long(); B = route.shape[0]
+        own = torch.where((route % 3) == 0, lights[torch.arange(B), route // 3, 1], lights[torch.arange(B), route // 3, 0])
+        toks['ego'] = ego_tok(b['ego'][:, 3], route % 3, b['stopd'], own).unsqueeze(1); _no_obj(toks, pad)
+    return toks, pad
+
+
+def plan_s(net, w):
+    with torch.no_grad():
+        toks, pad = tokens_world(net, w)
+        return net(toks, pad)[0].numpy().astype(np.float64)
+
+
+def plan_any(net, w):
+    """Dispatch: scen students use plan_s, old students the original planners."""
+    if getattr(net, 'scen', False):
+        return plan_s(net, w)
+    if isinstance(w, scen.SWorld):
+        raise ValueError('old-interface student cannot drive scenario worlds')
+    return maps.plan_g(net, w) if isinstance(w, maps.GWorld) else mdl.plan_for(net, w)
+
+
+def patch_planners():
+    """Make eval.py / eval_maps.py (night_eval jobs) drive scen students: they call model.plan_for / maps.plan_g."""
+    if getattr(maps, '_scen_patched', False):
+        return
+    old_g, old_f = maps.plan_g, mdl.plan_for
+    maps.plan_g = lambda net, w: plan_s(net, w) if getattr(net, 'scen', False) else old_g(net, w)
+    mdl.plan_for = lambda net, w: plan_s(net, w) if getattr(net, 'scen', False) else old_f(net, w)
+    maps._scen_patched = True
+
+
+def warm_start(net, path):
+    """Copy every tensor whose shape matches; the ego input layer is copied column-wise (old 8 -> new 10 dims, the two new
+    one-hot columns 'turn-around' and 'no signal' keep their fresh init); everything else stays freshly initialised."""
+    src = torch.load(path, map_location='cpu')['state']; dst = net.state_dict()
+    copied, partial, reinit = [], [], []
+    for k, v in dst.items():
+        if k in src and src[k].shape == v.shape:
+            dst[k] = src[k].clone(); copied.append(k)
+        elif k == 'emb.ego.0.weight' and k in src and src[k].shape[1] == 8 and v.shape[1] == 10:
+            nv = v.clone(); nv[:, [0, 1, 2, 3, 5, 6, 7, 8]] = src[k]; dst[k] = nv
+            partial.append(k + ' (cols 0-3,5-8 from r4; cmd=turn-around col 4 and own=none col 9 new)')
+        else:
+            reinit.append(k)
+    net.load_state_dict(dst)
+    return dict(copied=len(copied), partial=partial, reinit=reinit)

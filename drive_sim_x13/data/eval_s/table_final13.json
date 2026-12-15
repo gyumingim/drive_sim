@@ -1,0 +1,1173 @@
+{
+ "created": "2026-12-11 01:42:06",
+ "inputs": {
+  "s10": {
+   "ckpt": "data/student_s10.pt",
+   "created": "2026-12-11 00:07:02",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "expert": {
+   "ckpt": "expert",
+   "created": "2026-12-11 00:20:27",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "s9": {
+   "ckpt": "data/student_s9.pt",
+   "created": "2026-12-11 00:41:42",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13c_s0": {
+   "ckpt": "data/c13c_s0.pt",
+   "created": "2026-12-11 00:54:45",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13c_s1": {
+   "ckpt": "data/c13c_s1.pt",
+   "created": "2026-12-11 01:23:00",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13c_s2": {
+   "ckpt": "data/c13c_s2.pt",
+   "created": "2026-12-11 01:35:41",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13f_s0": {
+   "ckpt": "data/c13f_s0.pt",
+   "created": "2026-12-11 01:08:00",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13f_s1": {
+   "ckpt": "data/c13f_s1.pt",
+   "created": "2026-12-11 01:29:18",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  },
+  "c13f_s2": {
+   "ckpt": "data/c13f_s2.pt",
+   "created": "2026-12-11 01:42:02",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "EXPERT_FIX11": false,
+    "CTRL_FIX9": true,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13_env": "",
+    "UNS_CTRL13_slice": "allstop for uns_aw only",
+    "DUAL11": "0"
+   }
+  }
+ },
+ "table": {
+  "s10": {
+   "rot": {
+    "n": 200,
+    "ok": 183,
+    "fault": 13
+   },
+   "uns": {
+    "n": 500,
+    "ok": 388,
+    "fault": 26
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 88,
+    "fault": 9
+   },
+   "obs": {
+    "n": 200,
+    "ok": 163,
+    "fault": 18
+   },
+   "clo": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "aly": {
+    "n": 200,
+    "ok": 195,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 104,
+    "n": 104,
+    "post_viol": 0,
+    "post_car_fault": 0
+   },
+   "uns_fault_all": 35,
+   "uns_ok_all": 476,
+   "fault_total": 66,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 140,
+     "fault": 8
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 222,
+     "fault": 17
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   }
+  },
+  "expert": {
+   "rot": {
+    "n": 200,
+    "ok": 191,
+    "fault": 0
+   },
+   "uns": {
+    "n": 500,
+    "ok": 399,
+    "fault": 3
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 98,
+    "fault": 0
+   },
+   "obs": {
+    "n": 200,
+    "ok": 178,
+    "fault": 0
+   },
+   "clo": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 104,
+    "n": 104,
+    "post_viol": 0,
+    "post_car_fault": 0
+   },
+   "uns_fault_all": 3,
+   "uns_ok_all": 497,
+   "fault_total": 3,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 137,
+     "fault": 1
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 236,
+     "fault": 1
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 2,
+    "only_b": 65,
+    "p": 0.0
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 2,
+    "only_b": 34,
+    "p": 0.0
+   }
+  },
+  "s9": {
+   "rot": {
+    "n": 200,
+    "ok": 183,
+    "fault": 10
+   },
+   "uns": {
+    "n": 500,
+    "ok": 374,
+    "fault": 14
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 88,
+    "fault": 7
+   },
+   "obs": {
+    "n": 200,
+    "ok": 159,
+    "fault": 9
+   },
+   "clo": {
+    "n": 200,
+    "ok": 185,
+    "fault": 1
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 89,
+    "n": 104,
+    "post_viol": 13,
+    "post_car_fault": 1
+   },
+   "uns_fault_all": 21,
+   "uns_ok_all": 462,
+   "fault_total": 41,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 138,
+     "fault": 6
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 211,
+     "fault": 7
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 25,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 17,
+    "only_b": 42,
+    "p": 0.0015
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 10,
+    "only_b": 24,
+    "p": 0.0243
+   }
+  },
+  "c13c_s0": {
+   "rot": {
+    "n": 200,
+    "ok": 175,
+    "fault": 17
+   },
+   "uns": {
+    "n": 500,
+    "ok": 396,
+    "fault": 31
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 93,
+    "fault": 3
+   },
+   "obs": {
+    "n": 200,
+    "ok": 166,
+    "fault": 18
+   },
+   "clo": {
+    "n": 200,
+    "ok": 172,
+    "fault": 1
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 76,
+    "n": 104,
+    "post_viol": 27,
+    "post_car_fault": 1
+   },
+   "uns_fault_all": 34,
+   "uns_ok_all": 489,
+   "fault_total": 70,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 144,
+     "fault": 9
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 226,
+     "fault": 21
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 40,
+    "only_b": 36,
+    "p": 0.731
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 24,
+    "only_b": 25,
+    "p": 1.0
+   }
+  },
+  "c13c_s1": {
+   "rot": {
+    "n": 200,
+    "ok": 184,
+    "fault": 11
+   },
+   "uns": {
+    "n": 500,
+    "ok": 383,
+    "fault": 22
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 91,
+    "fault": 5
+   },
+   "obs": {
+    "n": 200,
+    "ok": 165,
+    "fault": 13
+   },
+   "clo": {
+    "n": 200,
+    "ok": 169,
+    "fault": 1
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 73,
+    "n": 104,
+    "post_viol": 30,
+    "post_car_fault": 1
+   },
+   "uns_fault_all": 27,
+   "uns_ok_all": 474,
+   "fault_total": 52,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 139,
+     "fault": 10
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 218,
+     "fault": 11
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 27,
+    "only_b": 41,
+    "p": 0.1143
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 17,
+    "only_b": 25,
+    "p": 0.28
+   }
+  },
+  "c13c_s2": {
+   "rot": {
+    "n": 200,
+    "ok": 178,
+    "fault": 14
+   },
+   "uns": {
+    "n": 500,
+    "ok": 398,
+    "fault": 23
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 96,
+    "fault": 1
+   },
+   "obs": {
+    "n": 200,
+    "ok": 161,
+    "fault": 11
+   },
+   "clo": {
+    "n": 200,
+    "ok": 182,
+    "fault": 1
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 86,
+    "n": 104,
+    "post_viol": 17,
+    "post_car_fault": 1
+   },
+   "uns_fault_all": 24,
+   "uns_ok_all": 494,
+   "fault_total": 50,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 146,
+     "fault": 7
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 226,
+     "fault": 15
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 27,
+    "only_b": 43,
+    "p": 0.0722
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 18,
+    "only_b": 29,
+    "p": 0.1439
+   }
+  },
+  "c13f_s0": {
+   "rot": {
+    "n": 200,
+    "ok": 176,
+    "fault": 16
+   },
+   "uns": {
+    "n": 500,
+    "ok": 393,
+    "fault": 30
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 93,
+    "fault": 4
+   },
+   "obs": {
+    "n": 200,
+    "ok": 165,
+    "fault": 16
+   },
+   "clo": {
+    "n": 200,
+    "ok": 159,
+    "fault": 0
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 63,
+    "n": 104,
+    "post_viol": 41,
+    "post_car_fault": 0
+   },
+   "uns_fault_all": 34,
+   "uns_ok_all": 486,
+   "fault_total": 66,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 139,
+     "fault": 11
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 228,
+     "fault": 18
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 30,
+    "only_b": 30,
+    "p": 1.0
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 20,
+    "only_b": 21,
+    "p": 1.0
+   }
+  },
+  "c13f_s1": {
+   "rot": {
+    "n": 200,
+    "ok": 175,
+    "fault": 14
+   },
+   "uns": {
+    "n": 500,
+    "ok": 392,
+    "fault": 30
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 93,
+    "fault": 4
+   },
+   "obs": {
+    "n": 200,
+    "ok": 164,
+    "fault": 20
+   },
+   "clo": {
+    "n": 200,
+    "ok": 167,
+    "fault": 1
+   },
+   "aly": {
+    "n": 200,
+    "ok": 199,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 71,
+    "n": 104,
+    "post_viol": 32,
+    "post_car_fault": 1
+   },
+   "uns_fault_all": 34,
+   "uns_ok_all": 485,
+   "fault_total": 69,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 141,
+     "fault": 11
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 225,
+     "fault": 18
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 39,
+    "only_b": 36,
+    "p": 0.8176
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 22,
+    "only_b": 23,
+    "p": 1.0
+   }
+  },
+  "c13f_s2": {
+   "rot": {
+    "n": 200,
+    "ok": 180,
+    "fault": 13
+   },
+   "uns": {
+    "n": 500,
+    "ok": 399,
+    "fault": 21
+   },
+   "uns_aw": {
+    "n": 100,
+    "ok": 94,
+    "fault": 2
+   },
+   "obs": {
+    "n": 200,
+    "ok": 163,
+    "fault": 13
+   },
+   "clo": {
+    "n": 200,
+    "ok": 160,
+    "fault": 0
+   },
+   "aly": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "sch": {
+    "n": 200,
+    "ok": 200,
+    "fault": 0
+   },
+   "turn": {
+    "ok": 64,
+    "n": 104,
+    "post_viol": 40,
+    "post_car_fault": 0
+   },
+   "uns_fault_all": 23,
+   "uns_ok_all": 493,
+   "fault_total": 49,
+   "uns_by": {
+    "by_일시정지(부도로)": {
+     "n": 191,
+     "ok": 143,
+     "fault": 3
+    },
+    "by_비보호 좌회전": {
+     "n": 281,
+     "ok": 230,
+     "fault": 17
+    },
+    "by_우선도로": {
+     "n": 28,
+     "ok": 26,
+     "fault": 1
+    }
+   },
+   "vs_s10_fault_all": {
+    "only_a": 21,
+    "only_b": 38,
+    "p": 0.0363
+   },
+   "vs_s10_fault_uns": {
+    "only_a": 14,
+    "only_b": 26,
+    "p": 0.0807
+   }
+  }
+ },
+ "arms": {
+  "control": {
+   "models": [
+    "c13c_s0",
+    "c13c_s1",
+    "c13c_s2"
+   ],
+   "uns_fault_all": {
+    "mean": 28.3,
+    "lo": 24,
+    "hi": 34,
+    "vals": [
+     34,
+     27,
+     24
+    ]
+   },
+   "uns_fault_held": {
+    "mean": 25.3,
+    "lo": 22,
+    "hi": 31,
+    "vals": [
+     31,
+     22,
+     23
+    ]
+   },
+   "uns_fault_aw": {
+    "mean": 3.0,
+    "lo": 1,
+    "hi": 5,
+    "vals": [
+     3,
+     5,
+     1
+    ]
+   },
+   "uns_ok_all": {
+    "mean": 485.7,
+    "lo": 474,
+    "hi": 494,
+    "vals": [
+     489,
+     474,
+     494
+    ]
+   },
+   "aw_ok": {
+    "mean": 93.3,
+    "lo": 91,
+    "hi": 96,
+    "vals": [
+     93,
+     91,
+     96
+    ]
+   },
+   "post_viol": {
+    "mean": 24.7,
+    "lo": 17,
+    "hi": 30,
+    "vals": [
+     27,
+     30,
+     17
+    ]
+   },
+   "turn_ok": {
+    "mean": 78.3,
+    "lo": 73,
+    "hi": 86,
+    "vals": [
+     76,
+     73,
+     86
+    ]
+   },
+   "fault_total": {
+    "mean": 57.3,
+    "lo": 50,
+    "hi": 70,
+    "vals": [
+     70,
+     52,
+     50
+    ]
+   },
+   "rot_ok": {
+    "mean": 179.0,
+    "lo": 175,
+    "hi": 184,
+    "vals": [
+     175,
+     184,
+     178
+    ]
+   },
+   "uns_ok": {
+    "mean": 392.3,
+    "lo": 383,
+    "hi": 398,
+    "vals": [
+     396,
+     383,
+     398
+    ]
+   },
+   "uns_aw_ok": {
+    "mean": 93.3,
+    "lo": 91,
+    "hi": 96,
+    "vals": [
+     93,
+     91,
+     96
+    ]
+   },
+   "obs_ok": {
+    "mean": 164.0,
+    "lo": 161,
+    "hi": 166,
+    "vals": [
+     166,
+     165,
+     161
+    ]
+   },
+   "clo_ok": {
+    "mean": 174.3,
+    "lo": 169,
+    "hi": 182,
+    "vals": [
+     172,
+     169,
+     182
+    ]
+   },
+   "aly_ok": {
+    "mean": 200.0,
+    "lo": 200,
+    "hi": 200,
+    "vals": [
+     200,
+     200,
+     200
+    ]
+   },
+   "sch_ok": {
+    "mean": 200.0,
+    "lo": 200,
+    "hi": 200,
+    "vals": [
+     200,
+     200,
+     200
+    ]
+   }
+  },
+  "feature": {
+   "models": [
+    "c13f_s0",
+    "c13f_s1",
+    "c13f_s2"
+   ],
+   "uns_fault_all": {
+    "mean": 30.3,
+    "lo": 23,
+    "hi": 34,
+    "vals": [
+     34,
+     34,
+     23
+    ]
+   },
+   "uns_fault_held": {
+    "mean": 27.0,
+    "lo": 21,
+    "hi": 30,
+    "vals": [
+     30,
+     30,
+     21
+    ]
+   },
+   "uns_fault_aw": {
+    "mean": 3.3,
+    "lo": 2,
+    "hi": 4,
+    "vals": [
+     4,
+     4,
+     2
+    ]
+   },
+   "uns_ok_all": {
+    "mean": 488.0,
+    "lo": 485,
+    "hi": 493,
+    "vals": [
+     486,
+     485,
+     493
+    ]
+   },
+   "aw_ok": {
+    "mean": 93.3,
+    "lo": 93,
+    "hi": 94,
+    "vals": [
+     93,
+     93,
+     94
+    ]
+   },
+   "post_viol": {
+    "mean": 37.7,
+    "lo": 32,
+    "hi": 41,
+    "vals": [
+     41,
+     32,
+     40
+    ]
+   },
+   "turn_ok": {
+    "mean": 66.0,
+    "lo": 63,
+    "hi": 71,
+    "vals": [
+     63,
+     71,
+     64
+    ]
+   },
+   "fault_total": {
+    "mean": 61.3,
+    "lo": 49,
+    "hi": 69,
+    "vals": [
+     66,
+     69,
+     49
+    ]
+   },
+   "rot_ok": {
+    "mean": 177.0,
+    "lo": 175,
+    "hi": 180,
+    "vals": [
+     176,
+     175,
+     180
+    ]
+   },
+   "uns_ok": {
+    "mean": 394.7,
+    "lo": 392,
+    "hi": 399,
+    "vals": [
+     393,
+     392,
+     399
+    ]
+   },
+   "uns_aw_ok": {
+    "mean": 93.3,
+    "lo": 93,
+    "hi": 94,
+    "vals": [
+     93,
+     93,
+     94
+    ]
+   },
+   "obs_ok": {
+    "mean": 164.0,
+    "lo": 163,
+    "hi": 165,
+    "vals": [
+     165,
+     164,
+     163
+    ]
+   },
+   "clo_ok": {
+    "mean": 162.0,
+    "lo": 159,
+    "hi": 167,
+    "vals": [
+     159,
+     167,
+     160
+    ]
+   },
+   "aly_ok": {
+    "mean": 199.7,
+    "lo": 199,
+    "hi": 200,
+    "vals": [
+     200,
+     199,
+     200
+    ]
+   },
+   "sch_ok": {
+    "mean": 200.0,
+    "lo": 200,
+    "hi": 200,
+    "vals": [
+     200,
+     200,
+     200
+    ]
+   }
+  }
+ },
+ "feature_vs_control": {
+  "all": {
+   "per_seed": [
+    {
+     "only_a": 20,
+     "only_b": 24,
+     "p": 0.6516
+    },
+    {
+     "only_a": 31,
+     "only_b": 14,
+     "p": 0.0161
+    },
+    {
+     "only_a": 18,
+     "only_b": 19,
+     "p": 1.0
+    }
+   ],
+   "pooled_only_feature_fault": 69,
+   "pooled_only_control_fault": 57,
+   "p": 0.3271
+  },
+  "uns": {
+   "per_seed": [
+    {
+     "only_a": 13,
+     "only_b": 13,
+     "p": 1.0
+    },
+    {
+     "only_a": 16,
+     "only_b": 9,
+     "p": 0.2295
+    },
+    {
+     "only_a": 12,
+     "only_b": 13,
+     "p": 1.0
+    }
+   ],
+   "pooled_only_feature_fault": 41,
+   "pooled_only_control_fault": 35,
+   "p": 0.5666
+  },
+  "uns_aw": {
+   "per_seed": [
+    {
+     "only_a": 4,
+     "only_b": 3,
+     "p": 1.0
+    },
+    {
+     "only_a": 2,
+     "only_b": 3,
+     "p": 1.0
+    },
+    {
+     "only_a": 2,
+     "only_b": 1,
+     "p": 1.0
+    }
+   ],
+   "pooled_only_feature_fault": 8,
+   "pooled_only_control_fault": 7,
+   "p": 1.0
+  }
+ }
+}

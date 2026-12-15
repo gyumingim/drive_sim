@@ -1,0 +1,2 @@
+[05:57:23] START d1_all_s19 steps 32000 
+[06:20:41] DONE d1_all_s19

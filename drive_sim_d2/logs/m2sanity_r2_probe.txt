@@ -1,0 +1,1 @@
+{"mode": "probe", "n": 120, "wall": 155.2, "ms_per_step": 9.27, "outcomes": {"obs": {"fault": 0, "ok": 29, "timeout": 1, "unavoid": 0}, "uns": {"fault": 0, "ok": 52, "timeout": 8, "unavoid": 0}, "unsallstop": {"fault": 1, "ok": 27, "timeout": 0, "unavoid": 2}}, "stats": {"calls": 40500, "filtered": 0, "replaced": 0, "stop_used": 0, "none_safe": 0, "zone_steps": 6221}}

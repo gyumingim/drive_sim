@@ -1,0 +1,7 @@
+{
+ "phase": "wait_d1",
+ "detail": "e1·d1 기다림 + 메인 세션 GO d2 필요 (HOLD: d1 BASE 의심) | e1 done, d1 running | smoke_train.txt: step 30",
+ "eta": "GO d2 뒤",
+ "updated": "2026-12-14 19:55:22",
+ "resume": "cd S/drive_sim_d2 && bash pipe_d2.sh   (S = scratchpad; Phase B: finished steps skipped, trainings resume from .ckpt). Phase A only: bash wait_b.sh"
+}

@@ -1,0 +1,2 @@
+[10:13:50] START r1_s2 steps 8000 gpu 
+[10:19:10] DONE r1_s2

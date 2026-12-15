@@ -1,0 +1,714 @@
+{
+ "created": "2026-12-11 06:19:59",
+ "ref": "s11",
+ "rules": "decisions.md 04:48 rule 4",
+ "s10": {
+  "name": "s10",
+  "ckpt": "data/student_s10.pt",
+  "created": "2026-12-11 04:58:15",
+  "viol": 0,
+  "turn_ok": 104,
+  "turn_n": 105,
+  "fam": {
+   "rot": {
+    "ok": 88,
+    "n": 100,
+    "fault": 8
+   },
+   "uns": {
+    "ok": 252,
+    "n": 300,
+    "fault": 13
+   },
+   "uns_aw": {
+    "ok": 90,
+    "n": 100,
+    "fault": 8
+   },
+   "obs": {
+    "ok": 86,
+    "n": 100,
+    "fault": 7
+   },
+   "clo": {
+    "ok": 199,
+    "n": 200,
+    "fault": 0
+   },
+   "aly": {
+    "ok": 100,
+    "n": 100,
+    "fault": 0
+   },
+   "sch": {
+    "ok": 100,
+    "n": 100,
+    "fault": 0
+   }
+  },
+  "fault": 36,
+  "gate_sum": 915
+ },
+ "s11": {
+  "name": "s11",
+  "ckpt": "data/student_s11.pt",
+  "created": "2026-12-11 05:11:02",
+  "viol": 3,
+  "turn_ok": 101,
+  "turn_n": 105,
+  "fam": {
+   "rot": {
+    "ok": 87,
+    "n": 100,
+    "fault": 8
+   },
+   "uns": {
+    "ok": 257,
+    "n": 300,
+    "fault": 6
+   },
+   "uns_aw": {
+    "ok": 92,
+    "n": 100,
+    "fault": 4
+   },
+   "obs": {
+    "ok": 90,
+    "n": 100,
+    "fault": 5
+   },
+   "clo": {
+    "ok": 196,
+    "n": 200,
+    "fault": 0
+   },
+   "aly": {
+    "ok": 100,
+    "n": 100,
+    "fault": 0
+   },
+   "sch": {
+    "ok": 100,
+    "n": 100,
+    "fault": 0
+   }
+  },
+  "fault": 23,
+  "gate_sum": 922
+ },
+ "F": {
+  "0": {
+   "name": "s11",
+   "ckpt": "data/student_s11.pt",
+   "created": "2026-12-11 05:11:02",
+   "viol": 3,
+   "turn_ok": 101,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 87,
+     "n": 100,
+     "fault": 8
+    },
+    "uns": {
+     "ok": 257,
+     "n": 300,
+     "fault": 6
+    },
+    "uns_aw": {
+     "ok": 92,
+     "n": 100,
+     "fault": 4
+    },
+    "obs": {
+     "ok": 90,
+     "n": 100,
+     "fault": 5
+    },
+    "clo": {
+     "ok": 196,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 23,
+   "gate_sum": 922
+  },
+  "1": {
+   "name": "c14f_s1",
+   "ckpt": "data/c14f_s1.pt",
+   "created": "2026-12-11 05:28:30",
+   "viol": 10,
+   "turn_ok": 95,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 4
+    },
+    "uns": {
+     "ok": 254,
+     "n": 300,
+     "fault": 5
+    },
+    "uns_aw": {
+     "ok": 90,
+     "n": 100,
+     "fault": 7
+    },
+    "obs": {
+     "ok": 86,
+     "n": 100,
+     "fault": 7
+    },
+    "clo": {
+     "ok": 190,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 23,
+   "gate_sum": 910
+  },
+  "2": {
+   "name": "c14f_s2",
+   "ckpt": "data/c14f_s2.pt",
+   "created": "2026-12-11 05:44:30",
+   "viol": 22,
+   "turn_ok": 80,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 4
+    },
+    "uns": {
+     "ok": 251,
+     "n": 300,
+     "fault": 7
+    },
+    "uns_aw": {
+     "ok": 91,
+     "n": 100,
+     "fault": 3
+    },
+    "obs": {
+     "ok": 87,
+     "n": 100,
+     "fault": 7
+    },
+    "clo": {
+     "ok": 175,
+     "n": 200,
+     "fault": 3
+    },
+    "aly": {
+     "ok": 97,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 24,
+   "gate_sum": 891
+  },
+  "3": {
+   "name": "c15f_s3",
+   "ckpt": "data/c15f_s3.pt",
+   "created": "2026-12-11 06:04:13",
+   "viol": 13,
+   "turn_ok": 90,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 92,
+     "n": 100,
+     "fault": 3
+    },
+    "uns": {
+     "ok": 257,
+     "n": 300,
+     "fault": 7
+    },
+    "uns_aw": {
+     "ok": 95,
+     "n": 100,
+     "fault": 3
+    },
+    "obs": {
+     "ok": 87,
+     "n": 100,
+     "fault": 7
+    },
+    "clo": {
+     "ok": 185,
+     "n": 200,
+     "fault": 2
+    },
+    "aly": {
+     "ok": 98,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 22,
+   "gate_sum": 914
+  }
+ },
+ "H": {
+  "0": {
+   "name": "c15h_s0",
+   "ckpt": "data/c15h_s0.pt",
+   "created": "2026-12-11 05:46:02",
+   "viol": 0,
+   "turn_ok": 105,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 90,
+     "n": 100,
+     "fault": 5
+    },
+    "uns": {
+     "ok": 256,
+     "n": 300,
+     "fault": 8
+    },
+    "uns_aw": {
+     "ok": 91,
+     "n": 100,
+     "fault": 8
+    },
+    "obs": {
+     "ok": 84,
+     "n": 100,
+     "fault": 4
+    },
+    "clo": {
+     "ok": 200,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 25,
+   "gate_sum": 921
+  },
+  "1": {
+   "name": "c15h_s1",
+   "ckpt": "data/c15h_s1.pt",
+   "created": "2026-12-11 05:59:44",
+   "viol": 0,
+   "turn_ok": 105,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 86,
+     "n": 100,
+     "fault": 7
+    },
+    "uns": {
+     "ok": 251,
+     "n": 300,
+     "fault": 7
+    },
+    "uns_aw": {
+     "ok": 93,
+     "n": 100,
+     "fault": 5
+    },
+    "obs": {
+     "ok": 88,
+     "n": 100,
+     "fault": 6
+    },
+    "clo": {
+     "ok": 200,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 99,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 25,
+   "gate_sum": 917
+  },
+  "2": {
+   "name": "c15h_s2",
+   "ckpt": "data/c15h_s2.pt",
+   "created": "2026-12-11 06:00:59",
+   "viol": 0,
+   "turn_ok": 104,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 88,
+     "n": 100,
+     "fault": 8
+    },
+    "uns": {
+     "ok": 255,
+     "n": 300,
+     "fault": 11
+    },
+    "uns_aw": {
+     "ok": 91,
+     "n": 100,
+     "fault": 6
+    },
+    "obs": {
+     "ok": 88,
+     "n": 100,
+     "fault": 4
+    },
+    "clo": {
+     "ok": 199,
+     "n": 200,
+     "fault": 1
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 30,
+   "gate_sum": 921
+  },
+  "3": {
+   "name": "c15h_s3",
+   "ckpt": "data/c15h_s3.pt",
+   "created": "2026-12-11 06:19:58",
+   "viol": 0,
+   "turn_ok": 104,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 88,
+     "n": 100,
+     "fault": 7
+    },
+    "uns": {
+     "ok": 250,
+     "n": 300,
+     "fault": 5
+    },
+    "uns_aw": {
+     "ok": 91,
+     "n": 100,
+     "fault": 5
+    },
+    "obs": {
+     "ok": 89,
+     "n": 100,
+     "fault": 4
+    },
+    "clo": {
+     "ok": 199,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 21,
+   "gate_sum": 917
+  },
+  "4": {
+   "name": "c15h_s4",
+   "ckpt": "data/c15h_s4.pt",
+   "created": "2026-12-11 06:08:41",
+   "viol": 0,
+   "turn_ok": 105,
+   "turn_n": 105,
+   "fam": {
+    "rot": {
+     "ok": 87,
+     "n": 100,
+     "fault": 7
+    },
+    "uns": {
+     "ok": 251,
+     "n": 300,
+     "fault": 10
+    },
+    "uns_aw": {
+     "ok": 93,
+     "n": 100,
+     "fault": 5
+    },
+    "obs": {
+     "ok": 89,
+     "n": 100,
+     "fault": 4
+    },
+    "clo": {
+     "ok": 200,
+     "n": 200,
+     "fault": 0
+    },
+    "aly": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    },
+    "sch": {
+     "ok": 100,
+     "n": 100,
+     "fault": 0
+    }
+   },
+   "fault": 26,
+   "gate_sum": 920
+  }
+ },
+ "inputs": {
+  "s11": {
+   "file": "data/eval_s/s11_gate.json",
+   "created": "2026-12-11 05:11:02",
+   "ckpt": "data/student_s11.pt"
+  },
+  "c14f_s1": {
+   "file": "data/eval_s/c14f_s1_gate.json",
+   "created": "2026-12-11 05:28:30",
+   "ckpt": "data/c14f_s1.pt"
+  },
+  "c14f_s2": {
+   "file": "data/eval_s/c14f_s2_gate.json",
+   "created": "2026-12-11 05:44:30",
+   "ckpt": "data/c14f_s2.pt"
+  },
+  "c15f_s3": {
+   "file": "data/eval_s/c15f_s3_gate.json",
+   "created": "2026-12-11 06:04:13",
+   "ckpt": "data/c15f_s3.pt"
+  },
+  "c15h_s0": {
+   "file": "data/eval_s/c15h_s0_gate.json",
+   "created": "2026-12-11 05:46:02",
+   "ckpt": "data/c15h_s0.pt"
+  },
+  "c15h_s1": {
+   "file": "data/eval_s/c15h_s1_gate.json",
+   "created": "2026-12-11 05:59:44",
+   "ckpt": "data/c15h_s1.pt"
+  },
+  "c15h_s2": {
+   "file": "data/eval_s/c15h_s2_gate.json",
+   "created": "2026-12-11 06:00:59",
+   "ckpt": "data/c15h_s2.pt"
+  },
+  "c15h_s3": {
+   "file": "data/eval_s/c15h_s3_gate.json",
+   "created": "2026-12-11 06:19:58",
+   "ckpt": "data/c15h_s3.pt"
+  },
+  "c15h_s4": {
+   "file": "data/eval_s/c15h_s4_gate.json",
+   "created": "2026-12-11 06:08:41",
+   "ckpt": "data/c15h_s4.pt"
+  },
+  "s10": {
+   "file": "data/eval_s/s10_gate.json",
+   "created": "2026-12-11 04:58:15",
+   "ckpt": "data/student_s10.pt"
+  }
+ },
+ "arm": {
+  "R1": true,
+  "R2": true,
+  "R3": true,
+  "H_viol": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n_H": 5,
+  "paired": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "H_pair_sum": 0,
+  "F_pair_sum": 48,
+  "PASS": true
+ },
+ "ckpt": {
+  "c15h_s0": {
+   "C1": true,
+   "C2": true,
+   "C3": false,
+   "C3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": false,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "C4": true,
+   "fault_vs_s11": {
+    "only_cand": 12,
+    "only_s11": 10,
+    "p": 0.8318
+   },
+   "PASS": false
+  },
+  "c15h_s1": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "C4": true,
+   "fault_vs_s11": {
+    "only_cand": 9,
+    "only_s11": 7,
+    "p": 0.8036
+   },
+   "PASS": true
+  },
+  "c15h_s2": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "C4": false,
+   "fault_vs_s11": {
+    "only_cand": 15,
+    "only_s11": 8,
+    "p": 0.21
+   },
+   "PASS": false
+  },
+  "c15h_s3": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "C4": true,
+   "fault_vs_s11": {
+    "only_cand": 6,
+    "only_s11": 8,
+    "p": 0.7905
+   },
+   "PASS": true
+  },
+  "c15h_s4": {
+   "C1": true,
+   "C2": true,
+   "C3": true,
+   "C3_by": {
+    "rot": true,
+    "uns": true,
+    "uns_aw": true,
+    "obs": true,
+    "clo": true,
+    "aly": true,
+    "sch": true
+   },
+   "C4": true,
+   "fault_vs_s11": {
+    "only_cand": 11,
+    "only_s11": 8,
+    "p": 0.6476
+   },
+   "PASS": true
+  }
+ },
+ "passing": [
+  "c15h_s1",
+  "c15h_s3",
+  "c15h_s4"
+ ],
+ "adopt": "c15h_s4",
+ "adopted_file": "data/student_s12.pt"
+}

@@ -1,0 +1,5 @@
+expert {"n": 240, "ok": 229, "fault": 0, "unavoid": 4, "timeout": 7, "red": 0, "off": 0, "ret": 4.9599, "still": 0.225, "speed": 3.813, "uns": {"n": 125, "ok": 117, "fault": 0}, "errors": 0} 41s
+r2 {"n": 240, "ok": 227, "fault": 2, "unavoid": 4, "timeout": 7, "red": 0, "off": 0, "ret": 4.8552, "still": 0.21, "speed": 3.878, "uns": {"n": 125, "ok": 117, "fault": 1}, "errors": 0} 99s
+r2_explore {"n": 240, "ok": 210, "fault": 6, "unavoid": 16, "timeout": 0, "red": 8, "off": 0, "ret": 4.2531, "still": 0.202, "speed": 3.853, "uns": {"n": 125, "ok": 113, "fault": 3}, "errors": 0} 151s
+random {"n": 240, "ok": 154, "fault": 62, "unavoid": 9, "timeout": 0, "red": 14, "off": 1, "ret": 1.2265, "still": 0.136, "speed": 3.818, "uns": {"n": 125, "ok": 76, "fault": 39}, "errors": 0} 191s
+still {"n": 240, "ok": 0, "fault": 0, "unavoid": 1, "timeout": 239, "red": 0, "off": 0, "ret": -1.9303, "still": 0.988, "speed": 0.034, "uns": {"n": 125, "ok": 0, "fault": 0}, "errors": 0} 245s

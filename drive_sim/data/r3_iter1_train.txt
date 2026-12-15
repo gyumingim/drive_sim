@@ -1,0 +1,8 @@
+samples train 662168 val 20000 prep 9s
+start-moving samples: 10707 of 697730 (weight 5.0)
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"epoch": 1, "train_l1": 0.2396325375899177, "val_l1": 0.15376314222812654, "val_ade": 0.25519186556339263, "val_fde": 0.3916646510362625, "minutes": 5.69, "steps": 1293}
+{"epoch": 2, "train_l1": 0.19073754035504006, "val_l1": 0.12636529952287673, "val_ade": 0.210600745677948, "val_fde": 0.3196029543876648, "minutes": 9.56, "steps": 827}
+time budget reached
+done 9.56 min

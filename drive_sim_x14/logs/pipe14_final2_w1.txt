@@ -1,0 +1,15 @@
+[03:41:08] w1 final c14b_s1 (procs 10)
+[03:52:15] w1 final c14b_s1 done
+[03:52:15] w1 final c14g_s0 (procs 7)
+[04:04:08] w1 final c14g_s0 done
+[04:04:09] w1 final c14f_s1 (procs 10)
+[04:13:28] w1 final c14f_s1 done
+[04:13:29] w1 final c14b_s2 (procs 10)
+[04:23:28] w1 final c14b_s2 done
+[04:23:29] w1 final c14f_s2 (procs 13)
+[04:30:44] w1 final c14f_s2 done
+[04:32:06] gen c14r_s0 done
+[04:33:29] gen c14b_s0 done
+[04:34:50] gen c14b_s1 done
+[04:36:14] gen c14b_s2 done
+[04:36:14] W1 FINAL PIPE DONE

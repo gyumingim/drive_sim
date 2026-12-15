@@ -1,0 +1,44 @@
+== s8s0
+rot: 41->44 /50 (+3) fault 4->4 
+uns: 67->75 /100 (+8) fault 4->7 stop-viol 16->4 
+obs: 41->45 /50 (+4) fault 8->3 
+clo: 106->177 /200 (+71) fault 0->20 turnaround 0/94->71/94 barrier/curb contacts 0->20 post-turn stop-viol 0->3 FAIL
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.970 fault 0->0 /100 
+tee: success 0.920->0.880 fault 0->0 /50 
+skew: success 1.000->0.980 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->1.000 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.883->0.893 fault 7->4 /300 
+persbig: success 0.905->0.903 fault 17->19 /1000 
+GATE FAIL
+-- vs s7_x9
+rot: 43->44 /50 (+1) fault 6->4 
+uns: 77->75 /100 (-2) fault 5->7 stop-viol 6->4 
+obs: 46->45 /50 (-1) fault 1->3 
+clo: 149->177 /200 (+28) fault 20->20 turnaround 43/94->71/94 barrier/curb contacts 20->20 post-turn stop-viol 30->3 
+GATE PASS
+== s8s1
+rot: 41->48 /50 (+7) fault 4->1 
+uns: 67->79 /100 (+12) fault 4->4 stop-viol 16->4 
+obs: 41->44 /50 (+3) fault 8->3 
+clo: 106->149 /200 (+43) fault 0->38 turnaround 0/94->43/94 barrier/curb contacts 0->38 post-turn stop-viol 0->0 FAIL
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.970 fault 0->0 /100 
+tee: success 0.920->0.860 fault 0->1 /50 
+skew: success 1.000->0.960 fault 0->1 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->1.000 fault 0->0 /50 
+curve: success 0.940->0.960 fault 0->0 /50 
+pers: success 0.883->0.873 fault 7->6 /300 
+persbig: success 0.905->0.892 fault 17->26 /1000 FAIL
+GATE FAIL
+-- vs s7_x9
+rot: 43->48 /50 (+5) fault 6->1 
+uns: 77->79 /100 (+2) fault 5->4 stop-viol 6->4 
+obs: 46->44 /50 (-2) fault 1->3 
+clo: 149->149 /200 (+0) fault 20->38 turnaround 43/94->43/94 barrier/curb contacts 20->38 post-turn stop-viol 30->0 FAIL
+GATE FAIL

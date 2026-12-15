@@ -1,0 +1,17 @@
+{
+ "created": "2026-12-10 21:12:37",
+ "code": "drive_sim_x12",
+ "fam": "clo",
+ "name": "s10",
+ "ckpt": "data/student_s10.pt",
+ "held": true,
+ "seed0": 72100000,
+ "n": 300,
+ "outcomes": {
+  "ok": 300
+ },
+ "n_fault_car": 0,
+ "classes": {},
+ "takeover": {},
+ "seconds": 95.4
+}

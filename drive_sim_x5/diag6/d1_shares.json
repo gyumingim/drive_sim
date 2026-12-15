@@ -1,0 +1,200 @@
+{
+ "s2_iter0": {
+  "fam": {
+   "map": {
+    "loss": 26.6,
+    "samples": 44.6
+   },
+   "rot": {
+    "loss": 5.6,
+    "samples": 8.4
+   },
+   "uns": {
+    "loss": 5.0,
+    "samples": 7.7
+   },
+   "obs": {
+    "loss": 29.1,
+    "samples": 15.8
+   },
+   "clo": {
+    "loss": 27.9,
+    "samples": 13.3
+   },
+   "aly": {
+    "loss": 3.1,
+    "samples": 5.4
+   },
+   "sch": {
+    "loss": 2.7,
+    "samples": 4.7
+   }
+  },
+  "turn_loss_share": 22.2
+ },
+ "s2_iter1": {
+  "fam": {
+   "map": {
+    "loss": 24.7,
+    "samples": 44.8
+   },
+   "rot": {
+    "loss": 7.8,
+    "samples": 9.9
+   },
+   "uns": {
+    "loss": 5.7,
+    "samples": 8.1
+   },
+   "obs": {
+    "loss": 27.4,
+    "samples": 14.7
+   },
+   "clo": {
+    "loss": 29.2,
+    "samples": 12.5
+   },
+   "aly": {
+    "loss": 3.0,
+    "samples": 5.7
+   },
+   "sch": {
+    "loss": 2.3,
+    "samples": 4.3
+   }
+  },
+  "turn_loss_share": 24.7
+ },
+ "s2_iter2": {
+  "fam": {
+   "map": {
+    "loss": 23.9,
+    "samples": 43.3
+   },
+   "rot": {
+    "loss": 4.8,
+    "samples": 7.7
+   },
+   "uns": {
+    "loss": 4.9,
+    "samples": 8.1
+   },
+   "obs": {
+    "loss": 27.1,
+    "samples": 19.8
+   },
+   "clo": {
+    "loss": 33.9,
+    "samples": 10.8
+   },
+   "aly": {
+    "loss": 2.9,
+    "samples": 5.4
+   },
+   "sch": {
+    "loss": 2.5,
+    "samples": 4.9
+   }
+  },
+  "turn_loss_share": 30.2
+ },
+ "s3_iter0": {
+  "fam": {
+   "map": {
+    "loss": 25.1,
+    "samples": 40.2
+   },
+   "rot": {
+    "loss": 6.2,
+    "samples": 9.1
+   },
+   "uns": {
+    "loss": 5.6,
+    "samples": 8.3
+   },
+   "obs": {
+    "loss": 24.0,
+    "samples": 17.3
+   },
+   "clo": {
+    "loss": 33.1,
+    "samples": 15.1
+   },
+   "aly": {
+    "loss": 3.3,
+    "samples": 5.4
+   },
+   "sch": {
+    "loss": 2.7,
+    "samples": 4.6
+   }
+  },
+  "turn_loss_share": 26.5
+ },
+ "s3_iter1": {
+  "fam": {
+   "map": {
+    "loss": 17.8,
+    "samples": 38.4
+   },
+   "rot": {
+    "loss": 6.1,
+    "samples": 10.4
+   },
+   "uns": {
+    "loss": 4.7,
+    "samples": 8.4
+   },
+   "obs": {
+    "loss": 20.6,
+    "samples": 17.3
+   },
+   "clo": {
+    "loss": 46.1,
+    "samples": 15.2
+   },
+   "aly": {
+    "loss": 2.5,
+    "samples": 5.4
+   },
+   "sch": {
+    "loss": 2.2,
+    "samples": 4.9
+   }
+  },
+  "turn_loss_share": 42.1
+ },
+ "s3_iter2": {
+  "fam": {
+   "map": {
+    "loss": 6.1,
+    "samples": 36.6
+   },
+   "rot": {
+    "loss": 1.6,
+    "samples": 8.4
+   },
+   "uns": {
+    "loss": 1.5,
+    "samples": 7.9
+   },
+   "obs": {
+    "loss": 5.6,
+    "samples": 14.9
+   },
+   "clo": {
+    "loss": 83.7,
+    "samples": 22.9
+   },
+   "aly": {
+    "loss": 0.8,
+    "samples": 5.0
+   },
+   "sch": {
+    "loss": 0.7,
+    "samples": 4.2
+   }
+  },
+  "turn_loss_share": 82.5
+ }
+}

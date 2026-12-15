@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주행 학습 (drive_sim)</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1c1c1e; --mut:#6b6b70; --bg:#fafaf7; --card:#fff; --line:#e4e4e0; --acc:#2a6df4; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececec; --mut:#9a9aa0; --bg:#151517; --card:#1e1e21; --line:#2e2e33; --acc:#6c9dff; } }
+  body { margin:0; font:16px/1.55 system-ui, "Malgun Gothic", sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:760px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--mut); margin:0 0 26px; }
+  h2 { font-size:14px; letter-spacing:.04em; color:var(--mut); margin:30px 0 8px; font-weight:600; }
+  ul { list-style:none; padding:0; margin:0; border:1px solid var(--line); border-radius:10px; background:var(--card); overflow:hidden; }
+  li + li { border-top:1px solid var(--line); }
+  a { display:flex; justify-content:space-between; gap:12px; padding:12px 14px; color:var(--fg); text-decoration:none; min-height:24px; }
+  a:hover { background:color-mix(in srgb, var(--acc) 8%, transparent); }
+  a b { font-weight:600; }
+  a span { color:var(--mut); font-size:14px; white-space:nowrap; }
+  .all { margin-top:30px; font-size:14px; }
+  .all a { display:inline; padding:0; color:var(--acc); }
+</style>
+</head>
+<body>
+<main>
+  <h1>주행 학습 (drive_sim)</h1>
+  <p class="sub">모방학습 주행 실험 모음 · 12-07 ~ 12-14</p>
+
+  <h2>보고서</h2>
+  <ul>
+    <li><a href="drive_sim_ds1/"><b>ds1: 방해물 민감도 시험 (상관없는 차·사람·물체를 넣어도 학생이 그대로인가)</b><span>12-15</span></a></li>
+    <li><a href="drive_sim_s1/"><b>s1: 신호 Y·5갈래 지도 추가 실험 (진행·결과)</b><span>12-14</span></a></li>
+    <li><a href="roadbook/"><b>도로 모양과 교통 상황 정리</b><span>12-14</span></a></li>
+    <li><a href="drive_sim_x/night1211.html"><b>밤샘 요약 (사이클 12–15)</b><span>12-11</span></a></li>
+    <li><a href="drive_sim/night/report.html"><b>밤샘 보고서 (사이클 1–7)</b><span>12-10</span></a></li>
+    <li><a href="drive_sim/night/progress.html"><b>밤샘 진행 페이지</b><span>12-09</span></a></li>
+  </ul>
+
+  <h2>최근 화면</h2>
+  <ul>
+    <li><a href="drive_sim_v1/app/"><b>v1 화면 (카메라 → BEV)</b><span>12-14</span></a></li>
+    <li><a href="drive_sim_v1/app/bev/"><b>v1 BEV</b><span>12-14</span></a></li>
+    <li><a href="drive_sim_x/e1/?cat=final"><b>e1</b><span>12-13</span></a></li>
+    <li><a href="drive_sim_x/rl2/?cat=final"><b>rl2 (강화학습 2)</b><span>12-13</span></a></li>
+    <li><a href="drive_sim_x/rl1/?cat=final"><b>rl1 (강화학습 1)</b><span>12-11</span></a></li>
+    <li><a href="drive_sim_x/r2/?cat=final"><b>r2 (처음부터 학습 2)</b><span>12-11</span></a></li>
+    <li><a href="drive_sim_x/r1/?cat=final"><b>r1 (처음부터 학습 1)</b><span>12-11</span></a></li>
+  </ul>
+
+  <h2>사이클별 화면</h2>
+  <ul>
+    <li><a href="drive_sim_x/cyc15/?cat=final"><b>사이클 15</b><span>12-11</span></a></li>
+    <li><a href="drive_sim_x/cyc14/?cat=final"><b>사이클 14</b><span>12-11</span></a></li>
+    <li><a href="drive_sim_x/cyc13/?cat=final"><b>사이클 13</b><span>12-10</span></a></li>
+    <li><a href="drive_sim_x/cyc12/?cat=final"><b>사이클 12</b><span>12-10</span></a></li>
+    <li><a href="drive_sim_x/cyc11/?cat=final"><b>사이클 11</b><span>12-10</span></a></li>
+    <li><a href="drive_sim_x/cyc10/?cat=final"><b>사이클 10</b><span>12-10</span></a></li>
+    <li><a href="drive_sim_x/cyc9/?cat=final"><b>사이클 9</b><span>12-10</span></a></li>
+    <li><a href="drive_sim_x/cyc8/?cat=final"><b>사이클 8</b><span>12-10</span></a></li>
+    <li><a href="drive_sim/"><b>처음 시뮬레이터</b><span>12-09</span></a></li>
+    <li><a href="drive_vision/"><b>drive_vision</b><span>12-09</span></a></li>
+  </ul>
+
+  <p class="all">전체 파일은 각 폴더 이름으로 들어가면 목록이 나옵니다 (예: <a href="drive_sim_r2/">drive_sim_r2/</a>).</p>
+</main>
+</body>
+</html>

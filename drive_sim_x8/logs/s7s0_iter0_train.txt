@@ -1,0 +1,39 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+loaded data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+samples train 5184959 val 20000 maps 31900 prep 13s
+init {"copied": 71, "partial": ["emb.ego.0.weight (cols 0-9 copied; new cols zero -> identical output while they are 0)"], "reinit": ["aux_head.0.weight", "aux_head.0.bias", "aux_head.1.weight", "aux_head.1.bias"]}
+start x man cap 8.0: 70692 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14904 of 64804 weighted man samples
+total weight cap 6.0: 4817 samples capped
+phase counts (weight>0) {"cruise": 4512449, "stop_hold": 80562, "stop_done_go": 49594, "lane_borrow": 172261, "turn_approach": 83864, "turn_reverse": 14872, "turn_forward": 30609, "turn_cusp": 4419}
+lane-borrow samples 284844 (x6.0, 5.22%), turn-around incl. approach 268436 (x6.0, 4.92%)
+start-moving samples 183361 (x5.0), turn-around samples 184572 (x6.0), by src {-1: 2233255, 0: 502121, 1: 727375, 2: 717924, 3: 730702, 4: 285130, 5: 257410}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 161352 new train samples, ~3.97 passes over them
+expected loss share % {"map": 21.8, "rot": 8.4, "uns": 14.4, "obs": 18.2, "clo": 29.0, "aly": 4.7, "sch": 3.5, "turn-around (man)": 10.8}
+expected loss share by phase % {"cruise": 61.4, "stop_hold": 1.7, "stop_done_go": 2.8, "lane_borrow": 14.3, "turn_approach": 8.9, "turn_reverse": 3.2, "turn_forward": 6.6, "turn_cusp": 1.0}
+{"epoch": 1, "train_l1": 0.311898882011978, "val_ade": 0.45929569005966187, "val_fde": 0.8573593497276306, "val_ade_by_src": {"map": 0.246, "rot": 0.836, "uns": 0.508, "obs": 0.577, "clo": 0.484, "aly": 0.95, "sch": 0.259}, "val_ade_man": 1.267, "val_phase_acc": 0.9263, "val_phase_acc_by": {"cruise": 0.953, "stop_hold": 0.539, "stop_done_go": 0.96, "lane_borrow": 0.921, "turn_approach": 1.0, "turn_reverse": 0.307, "turn_forward": 0.628, "turn_cusp": 0.722}, "minutes": 25.15, "steps": 2450}
+time budget reached
+done 25.15 min

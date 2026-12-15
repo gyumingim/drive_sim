@@ -1,0 +1,46 @@
+{
+ "created": "2026-12-11 01:42:16",
+ "inputs": "data/eval_s/{s10,c13c_s*,c13f_s*}_final.json",
+ "res": {
+  "c:uns_aw": {
+   "only_s10_fault": 24,
+   "only_arm_fault": 6,
+   "p": 0.0014
+  },
+  "c:uns_held": {
+   "only_s10_fault": 55,
+   "only_arm_fault": 53,
+   "p": 0.9234
+  },
+  "c:uns_all": {
+   "only_s10_fault": 79,
+   "only_arm_fault": 59,
+   "p": 0.1055
+  },
+  "c:all": {
+   "only_s10_fault": 120,
+   "only_arm_fault": 94,
+   "p": 0.0872
+  },
+  "f:uns_aw": {
+   "only_s10_fault": 22,
+   "only_arm_fault": 5,
+   "p": 0.0015
+  },
+  "f:uns_held": {
+   "only_s10_fault": 48,
+   "only_arm_fault": 51,
+   "p": 0.8408
+  },
+  "f:uns_all": {
+   "only_s10_fault": 70,
+   "only_arm_fault": 56,
+   "p": 0.2467
+  },
+  "f:all": {
+   "only_s10_fault": 104,
+   "only_arm_fault": 90,
+   "p": 0.3507
+  }
+ }
+}

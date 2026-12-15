@@ -1,0 +1,11 @@
+[12:46:11] CTRL_FIX9=1 cl s7fix=../drive_sim_x8/data/student_s7.pt 1 71000000 300
+exit 0
+[12:48:29] CTRL_FIX9=1 ex 1 71000000 300
+exit 0
+[12:49:00] CTRL_FIX9=0 cl s7s1i2=../drive_sim_x8/data/s7s1_iter2.pt 0 70000000 340
+exit 0
+[12:50:51] CTRL_FIX9=0 cl s7s0i2=../drive_sim_x8/data/s7s0_iter2.pt 0 70000000 340
+exit 0
+[12:53:05] CTRL_FIX9=0 cl s7s0i1=../drive_sim_x8/data/s7s0_iter1.pt 0 70000000 340
+exit 0
+DIAG2_DONE

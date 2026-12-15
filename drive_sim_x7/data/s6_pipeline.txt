@@ -1,0 +1,30 @@
+[03:40:05] DAgger 1
+man share 8.2 %
+[03:46:03] iter1 train
+init {"copied": 71, "partial": ["emb.ego.0.weight (cols 0-9 copied; new cols zero -> identical output while they are 0)"], "reinit": []}
+start x man cap 8.0: 69261 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 172674 old man-mode samples (files < 99)
+weight 0 for 294135 old obs samples (files < 9)
+uns stop-hold samples 41115 (x6.0)
+new-data share 0.5: 314191 new train samples, ~1.22 passes over them
+expected loss share % {"map": 21.0, "rot": 9.2, "uns": 31.9, "obs": 21.0, "clo": 10.2, "aly": 3.5, "sch": 3.2, "turn-around (man)": 0.0}
+done 12.11 min
+gate eval s6_iter1 done 04:06:59
+[s6_iter1] rot: 41->42 /50 (+1) fault 4->4 
+[s6_iter1] uns: 67->46 /100 (-21) fault 4->1 stop-viol 16->0 timeout 7->41 FAIL
+[s6_iter1] obs: 41->22 /50 (-19) fault 8->27 under 0.02->0.54 FAIL
+[s6_iter1] clo: 29->29 /50 (+0) fault 0->0 turnaround 0/21->0/20 
+[s6_iter1] aly: 50->50 /50 (+0) fault 0->0 
+[s6_iter1] sch: 50->50 /50 (+0) fault 0->0 
+[s6_iter1] orig: success 0.970->0.960 fault 0->0 /100 
+[s6_iter1] tee: success 0.920->0.880 fault 0->0 /50 
+[s6_iter1] skew: success 1.000->1.000 fault 0->0 /50 
+[s6_iter1] narrow: success 0.960->0.920 fault 0->0 /50 
+[s6_iter1] double: success 1.000->1.000 fault 0->0 /50 
+[s6_iter1] curve: success 0.940->0.960 fault 0->0 /50 
+[s6_iter1] pers: success 0.883->0.883 fault 7->6 /300 
+[s6_iter1] persbig: success 0.905->0.890 fault 17->13 /1000 
+[s6_iter1] GATE FAIL
+data/eval_s/s6_iter1.json 20 {'collision during turn': 16, 'timeout during turn': 4}
+[04:07:00] DAgger 2

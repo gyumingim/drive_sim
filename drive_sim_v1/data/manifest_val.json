@@ -1,0 +1,86 @@
+{
+ "created": "2026-12-14 11:03:58",
+ "split": "val",
+ "seeds": [
+  2920000000,
+  2920000069
+ ],
+ "fams": [
+  [
+   "scen",
+   "obs"
+  ],
+  [
+   "scen",
+   "uns"
+  ],
+  [
+   "scen",
+   "rot"
+  ],
+  [
+   "scen",
+   "aly"
+  ],
+  [
+   "scen",
+   "sch"
+  ],
+  [
+   "scen",
+   "clo"
+  ],
+  [
+   "night",
+   "ctrl"
+  ],
+  [
+   "night",
+   "tee"
+  ],
+  [
+   "night",
+   "skew"
+  ],
+  [
+   "night",
+   "narrow"
+  ],
+  [
+   "night",
+   "double"
+  ],
+  [
+   "night",
+   "curve"
+  ],
+  [
+   "night",
+   "yjunc"
+  ],
+  [
+   "night",
+   "five"
+  ]
+ ],
+ "frame_step": 5,
+ "cap": 80,
+ "driver": "expert (rule-based teacher)",
+ "sim": "C:\\Users\\a3162\\AppData\\Local\\Temp\\claude\\b2ff6dea35ed22b8\\b0a73375-a577-4a98-9610-8572114f0310\\scratchpad\\drive_sim_e1 (e1 flags ON)",
+ "rig": "app/rig6.json",
+ "image": [
+  96,
+  160
+ ],
+ "bev": {
+  "m": 40.0,
+  "res": 0.5,
+  "classes": [
+   "drivable",
+   "lane",
+   "stop_cw",
+   "vehicle",
+   "ped"
+  ]
+ }
+}

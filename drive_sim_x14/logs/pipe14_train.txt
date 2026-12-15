@@ -1,0 +1,6 @@
+[02:16:53] round R0 B0 done: [02:15:08] DONE c14r_s0 | [02:16:53] DONE c14b_s0
+[02:32:39] round F0 G0 done: [02:31:00] DONE c14f_s0 | [02:32:39] DONE c14g_s0
+[03:01:32] round B1 F1 done: [03:00:59] DONE c14b_s1 | [03:01:32] DONE c14f_s1
+[03:23:40] round G1 B2 done: [03:22:42] DONE c14g_s1 | [03:23:40] DONE c14b_s2
+[03:41:07] round F2 done: [03:41:07] DONE c14f_s2 | 
+[03:41:07] TRAIN PIPE DONE

@@ -1,0 +1,8 @@
+100/611 23s
+200/611 45s
+300/611 67s
+400/611 72s
+500/611 83s
+600/611 96s
+611/611 98s
+DONE expert clean ninth {"summary_score": 0.9773, "total_fault": 2, "total_n": 611, "total_timeout": 15} 98s

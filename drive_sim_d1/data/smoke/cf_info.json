@@ -1,0 +1,107 @@
+{
+ "created": "2026-12-14 01:04:19",
+ "code": "drive_sim_d1",
+ "argv": [
+  "d1gen.py",
+  "--mode",
+  "cf",
+  "--episodes",
+  "6",
+  "--seed0",
+  "6900000100",
+  "--fams",
+  "uns",
+  "--ctrl_aw",
+  "1",
+  "--out",
+  "data/smoke/cf.npz",
+  "--procs",
+  "4"
+ ],
+ "mode": "cf",
+ "episodes": 6,
+ "samples": 60,
+ "policy": [],
+ "pmix": null,
+ "dis": 0,
+ "flags": {},
+ "ctrl_aw": 1.0,
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "fams": [
+  "uns"
+ ],
+ "map_frac": 0.0,
+ "stuck_cut": 200,
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 6,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.0
+  }
+ },
+ "samples_by_src": {
+  "1": 60
+ },
+ "aw_samples": 60,
+ "fut_valid_frac": [
+  0.4857,
+  0.4686
+ ],
+ "cf": {
+  "tried": 485,
+  "flipped": 30,
+  "by_kind": {
+   "time": [
+    184,
+    6
+   ],
+   "ped": [
+    257,
+    5
+   ],
+   "order": [
+    44,
+    19
+   ]
+  }
+ },
+ "n_dis_mean": {
+  "park": 0.0,
+  "cone": 0.0,
+  "leave": 0.0,
+  "walk": 0.0
+ },
+ "expert_flags": {
+  "EXPERT_FIX11": false,
+  "UNS_WIDE12": false,
+  "ALLWAY13": false,
+  "CTRL_FIX9": true,
+  "E1": [
+   "EXPERT_FIX_E1_EQSTOP",
+   "EXPERT_FIX_E1_MUTUAL",
+   "EXPERT_FIX_E1_PEDPASS",
+   "EXPERT_FIX_E1_PEEK",
+   "EXPERT_FIX_E1_UNJAM",
+   "EXPERT_FIX_E1_VIOL"
+  ]
+ },
+ "jobs_file": null,
+ "seed_list": [
+  6900000100,
+  6900000101,
+  6900000102,
+  6900000103,
+  6900000104,
+  6900000105
+ ],
+ "skipped": [],
+ "seconds": 10.5
+}

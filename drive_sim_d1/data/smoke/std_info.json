@@ -1,0 +1,139 @@
+{
+ "created": "2026-12-14 01:04:07",
+ "code": "drive_sim_d1",
+ "argv": [
+  "d1gen.py",
+  "--mode",
+  "std",
+  "--episodes",
+  "8",
+  "--seed0",
+  "6900000000",
+  "--fams",
+  "uns,rot",
+  "--map_frac",
+  "0.3",
+  "--pmix",
+  "train",
+  "--dis",
+  "1",
+  "--out",
+  "data/smoke/std.npz",
+  "--procs",
+  "4"
+ ],
+ "mode": "std",
+ "episodes": 8,
+ "samples": 1278,
+ "policy": [],
+ "pmix": {
+  "normal": 0.55,
+  "aggr": 0.18,
+  "hes": 0.17,
+  "roll": 0.1
+ },
+ "dis": 1,
+ "flags": {},
+ "ctrl_aw": 0.0,
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "fams": [
+  "uns",
+  "rot"
+ ],
+ "map_frac": 0.3,
+ "stuck_cut": 200,
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 4,
+   "completed": 0.75,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.25,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.25
+  },
+  "rot": {
+   "n": 2,
+   "completed": 0.5,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.5,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.5
+  },
+  "map": {
+   "n": 2,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "coll_fault": 0.0,
+   "stuck_cut": 0.0
+  }
+ },
+ "samples_by_src": {
+  "-1": 322,
+  "0": 252,
+  "1": 704
+ },
+ "aw_samples": 169,
+ "fut_valid_frac": [
+  0.9386,
+  0.8909
+ ],
+ "cf": {
+  "tried": 0,
+  "flipped": 0,
+  "by_kind": {
+   "time": [
+    0,
+    0
+   ],
+   "ped": [
+    0,
+    0
+   ],
+   "order": [
+    0,
+    0
+   ]
+  }
+ },
+ "n_dis_mean": {
+  "park": 1.67,
+  "cone": 1.0,
+  "leave": 0.33,
+  "walk": 1.17
+ },
+ "expert_flags": {
+  "EXPERT_FIX11": false,
+  "UNS_WIDE12": false,
+  "ALLWAY13": false,
+  "CTRL_FIX9": true,
+  "E1": [
+   "EXPERT_FIX_E1_EQSTOP",
+   "EXPERT_FIX_E1_MUTUAL",
+   "EXPERT_FIX_E1_PEDPASS",
+   "EXPERT_FIX_E1_PEEK",
+   "EXPERT_FIX_E1_UNJAM",
+   "EXPERT_FIX_E1_VIOL"
+  ]
+ },
+ "jobs_file": null,
+ "seed_list": [
+  6900000000,
+  6900000001,
+  6900000002,
+  6900000003,
+  6900000004,
+  6900000005,
+  6900000006,
+  6900000007
+ ],
+ "skipped": [],
+ "seconds": 5.1
+}

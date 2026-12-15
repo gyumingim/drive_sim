@@ -1,0 +1,6 @@
+200/1000 204s
+400/1000 464s
+600/1000 669s
+800/1000 970s
+1000/1000 1050s
+EVAL13 c15h_s0 gate {"clo": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 105, "turnaround_ok": 105, "postturn_viol": 0, "postturn_car_coll": 0, "postturn_car_fault": 0}, "uns_aw": {"n": 100, "ok": 91, "fault": 8, "unavoid": 0, "red": 0, "timeout": 1, "off": 0}, "uns": {"n": 300, "ok": 256, "fault": 8, "unavoid": 19, "red": 0, "timeout": 17, "off": 0}, "rot": {"n": 100, "ok": 90, "fault": 5, "unavoid": 0, "red": 0, "timeout": 4, "off": 1}, "obs": {"n": 100, "ok": 84, "fault": 4, "unavoid": 0, "red": 0, "timeout": 12, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1050s

@@ -1,0 +1,50 @@
+{
+ "created": "2026-12-10 02:32:07",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,data/s4_d0.npz,data/s4_d1.npz",
+  "out": "data/student_s4_iter1.pt",
+  "init": "data/student_s4_iter0.pt",
+  "epochs": 3,
+  "minutes": 12.0,
+  "bs": 512,
+  "lr": 0.0004,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 8.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "drop_old_man": 12,
+  "recent": 1,
+  "recent_frac": 0.5,
+  "threads": 8,
+  "max_steps": 1500
+ },
+ "init": {
+  "full": "data/student_s4_iter0.pt"
+ },
+ "n_train": 4141426,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.2271709833741188,
+   "val_ade": 0.4416852593421936,
+   "val_fde": 0.8163993954658508,
+   "val_ade_by_src": {
+    "map": 0.245,
+    "rot": 0.851,
+    "uns": 0.519,
+    "obs": 0.525,
+    "clo": 0.563,
+    "aly": 0.903,
+    "sch": 0.223
+   },
+   "val_ade_man": 1.571,
+   "minutes": 9.73,
+   "steps": 1500
+  }
+ ],
+ "new_passes": 2.26,
+ "train_minutes": 9.73
+}

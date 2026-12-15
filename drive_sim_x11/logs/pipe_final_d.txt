@@ -1,0 +1,7 @@
+[18:58:07] c11c_s1 (data/c11c_s1.pt) seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c11c_s1_final11 {"scen_rot_test": {"n": 200, "success": 0.91, "timeout": 0.025, "coll_any": 0.06, "coll_fault": 0.06}, "scen_uns_test": {"n": 200, "success": 0.74, "timeout": 0.09, "coll_any": 0.165, "coll_fault": 0.075}, "scen_obs_test": {"n": 200, "success": 0.885, "timeout": 0.065, "coll_any
+[19:12:06] c11f_s1 (data/c11f_s1.pt) seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c11f_s1_final11 {"scen_rot_test": {"n": 200, "success": 0.915, "timeout": 0.03, "coll_any": 0.055, "coll_fault": 0.055}, "scen_uns_test": {"n": 200, "success": 0.775, "timeout": 0.095, "coll_any": 0.13, "coll_fault": 0.055}, "scen_obs_test": {"n": 200, "success": 0.885, "timeout": 0.07, "coll_a
+[19:24:34] c11s_s1 (data/c11s_s1.pt) seeds 930000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL c11s_s1_final11 {"scen_rot_test": {"n": 200, "success": 0.88, "timeout": 0.03, "coll_any": 0.08, "coll_fault": 0.08}, "scen_uns_test": {"n": 200, "success": 0.725, "timeout": 0.09, "coll_any": 0.18, "coll_fault": 0.035}, "scen_obs_test": {"n": 200, "success": 0.895, "timeout": 0.065, "coll_any"
+[19:36:01] FINAL EVAL DONE final11

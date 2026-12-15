@@ -1,0 +1,359 @@
+{
+ "created": "2026-12-09 17:02:27",
+ "results": [
+  {
+   "seed": 100053,
+   "commit_t": 66,
+   "frames": [
+    {
+     "t": 51,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 4.7,
+       "v": 9.0,
+       "eta_s": -2.8,
+       "visible": true
+      },
+      {
+       "d": 17.6,
+       "v": 8.2,
+       "eta_s": -0.7,
+       "visible": true
+      },
+      {
+       "d": 77.5,
+       "v": 8.6,
+       "eta_s": 6.4,
+       "visible": false
+      }
+     ]
+    },
+    {
+     "t": 54,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 7.0,
+       "v": 9.1,
+       "eta_s": -3.1,
+       "visible": true
+      },
+      {
+       "d": 14.9,
+       "v": 8.2,
+       "eta_s": -1.0,
+       "visible": true
+      },
+      {
+       "d": 74.6,
+       "v": 8.7,
+       "eta_s": 6.0,
+       "visible": false
+      }
+     ]
+    },
+    {
+     "t": 57,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 9.7,
+       "v": 9.1,
+       "eta_s": -3.4,
+       "visible": true
+      },
+      {
+       "d": 12.3,
+       "v": 8.3,
+       "eta_s": -1.2,
+       "visible": true
+      },
+      {
+       "d": 71.8,
+       "v": 8.7,
+       "eta_s": 5.7,
+       "visible": false
+      }
+     ]
+    },
+    {
+     "t": 60,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 9.6,
+       "v": 8.4,
+       "eta_s": -1.5,
+       "visible": true
+      },
+      {
+       "d": 12.6,
+       "v": 9.1,
+       "eta_s": -3.7,
+       "visible": true
+      },
+      {
+       "d": 68.8,
+       "v": 8.7,
+       "eta_s": 5.4,
+       "visible": false
+      }
+     ]
+    },
+    {
+     "t": 63,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 6.9,
+       "v": 8.4,
+       "eta_s": -1.8,
+       "visible": true
+      },
+      {
+       "d": 15.8,
+       "v": 9.1,
+       "eta_s": -4.0,
+       "visible": true
+      },
+      {
+       "d": 65.7,
+       "v": 8.7,
+       "eta_s": 5.1,
+       "visible": false
+      },
+      {
+       "d": 94.3,
+       "v": 7.4,
+       "eta_s": 9.9,
+       "visible": false
+      }
+     ]
+    },
+    {
+     "t": 66,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 4.4,
+       "v": 8.4,
+       "eta_s": -2.1,
+       "visible": true
+      },
+      {
+       "d": 19.2,
+       "v": 9.2,
+       "eta_s": -4.3,
+       "visible": true
+      },
+      {
+       "d": 62.3,
+       "v": 8.8,
+       "eta_s": 4.8,
+       "visible": false
+      },
+      {
+       "d": 91.3,
+       "v": 7.7,
+       "eta_s": 9.2,
+       "visible": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 100056,
+   "commit_t": 103,
+   "frames": [
+    {
+     "t": 90,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 31.0,
+       "v": 0.0,
+       "eta_s": 16.6,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 93,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 30.7,
+       "v": 0.0,
+       "eta_s": 16.6,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 96,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 30.3,
+       "v": 0.4,
+       "eta_s": 16.4,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 99,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 29.6,
+       "v": 1.0,
+       "eta_s": 7.8,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 102,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 28.7,
+       "v": 1.6,
+       "eta_s": 4.7,
+       "visible": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 100077,
+   "commit_t": 62,
+   "frames": [
+    {
+     "t": 48,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 25.4,
+       "v": 8.9,
+       "eta_s": -5.6,
+       "visible": true
+      },
+      {
+       "d": 33.6,
+       "v": 0.6,
+       "eta_s": 14.3,
+       "visible": true
+      },
+      {
+       "d": 42.4,
+       "v": 2.3,
+       "eta_s": 7.7,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 51,
+     "busy": false,
+     "oncoming": [
+      {
+       "d": 28.7,
+       "v": 8.9,
+       "eta_s": -5.9,
+       "visible": true
+      },
+      {
+       "d": 32.7,
+       "v": 1.0,
+       "eta_s": 9.0,
+       "visible": true
+      },
+      {
+       "d": 41.1,
+       "v": 2.0,
+       "eta_s": 8.4,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 54,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 31.6,
+       "v": 1.6,
+       "eta_s": 5.3,
+       "visible": true
+      },
+      {
+       "d": 32.2,
+       "v": 9.0,
+       "eta_s": -6.2,
+       "visible": true
+      },
+      {
+       "d": 39.8,
+       "v": 1.6,
+       "eta_s": 10.1,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 57,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 30.1,
+       "v": 2.2,
+       "eta_s": 3.6,
+       "visible": true
+      },
+      {
+       "d": 35.8,
+       "v": 9.0,
+       "eta_s": -6.4,
+       "visible": true
+      },
+      {
+       "d": 38.4,
+       "v": 1.5,
+       "eta_s": 10.7,
+       "visible": true
+      }
+     ]
+    },
+    {
+     "t": 60,
+     "busy": true,
+     "oncoming": [
+      {
+       "d": 28.2,
+       "v": 2.8,
+       "eta_s": 2.5,
+       "visible": true
+      },
+      {
+       "d": 36.9,
+       "v": 1.6,
+       "eta_s": 9.5,
+       "visible": true
+      },
+      {
+       "d": 39.5,
+       "v": 9.0,
+       "eta_s": -6.7,
+       "visible": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

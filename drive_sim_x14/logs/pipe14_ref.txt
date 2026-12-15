@@ -1,0 +1,8 @@
+[02:14:28] gate eval s10 done
+EVAL13 s10 gate {"clo": {"n": 200, "ok": 199, "fault": 1, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 100, "turnaround_ok": 99, "postturn_viol": 0, "postturn_car_coll": 1, "postturn_car_fault": 1}, "uns_aw": {"n": 100, "ok": 91, "fault": 5, "unavoid": 3, "red": 1, "timeout": 0, "off": 0}, "uns": {"n": 300, "ok": 247, "fault": 13, "unavoid": 16, "red": 1, "timeout": 23, "off": 0
+[02:14:29] gen11 s10 (data/student_s10.pt)
+EVAL s10_gen11 {"tee": {"n": 50, "success": 0.88, "coll_fault": 0.0, "timeout": 0.12, "coll_any": 0.0, "vs_r4_fail": [0, 1], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.02, 
+[02:17:37] GEN EVAL DONE
+[02:17:37] gen s10 done
+[02:20:40] R sanity: EVAL13 c14r_s0 rchk {"clo": {"n": 200, "ok": 178, "fault": 1, "unavoid": 0, "red": 0, "timeout": 21, "off": 0, "turnaround_n": 100, "turnaround_ok": 78, "postturn_viol": 0, "postturn_car_coll": 1, "postturn_car_fault": 1}} 182s
+[02:20:40] REF PIPE DONE

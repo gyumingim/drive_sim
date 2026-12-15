@@ -1,0 +1,742 @@
+{
+ "created": "2026-12-11 18:28:49",
+ "inputs": {
+  "r2_s4": {
+   "file": "data/eval_s/r2_s4_evalr1.json",
+   "created": "2026-12-11 15:23:38",
+   "ckpt": "data/r2_s4.pt"
+  },
+  "expert": {
+   "file": "data/eval_s/expert_evalr1.json",
+   "created": "2026-12-11 10:17:15",
+   "ckpt": "expert"
+  },
+  "rl_s0": {
+   "file": "data/eval_s/rl_s0_evalr1.json",
+   "created": "2026-12-11 17:01:41",
+   "ckpt": "data/rl_s0.pt"
+  },
+  "rl_s1": {
+   "file": "data/eval_s/rl_s1_evalr1.json",
+   "created": "2026-12-11 17:37:07",
+   "ckpt": "data/rl_s1.pt"
+  },
+  "rl_s2": {
+   "file": "data/eval_s/rl_s2_evalr1.json",
+   "created": "2026-12-11 18:28:48",
+   "ckpt": "data/rl_s2.pt"
+  },
+  "ctl_s0": {
+   "file": "data/eval_s/ctl_s0_evalr1.json",
+   "created": "2026-12-11 17:46:36",
+   "ckpt": "data/ctl_s0.pt"
+  },
+  "ctl_s1": {
+   "file": "data/eval_s/ctl_s1_evalr1.json",
+   "created": "2026-12-11 18:01:22",
+   "ckpt": "data/ctl_s1.pt"
+  },
+  "ctl_s2": {
+   "file": "data/eval_s/ctl_s2_evalr1.json",
+   "created": "2026-12-11 18:25:42",
+   "ckpt": "data/ctl_s2.pt"
+  }
+ },
+ "rules": "decisions.md (16:00, snapshot logs/decisions_snapshot_*)",
+ "arms": {
+  "rl": {
+   "D1": true,
+   "d1_pp": {
+    "obs": 0.89,
+    "uns": 0.41,
+    "rot": -1.87,
+    "clo": -0.11,
+    "aly": 1.53,
+    "sch": 0.0,
+    "sig": 0.73,
+    "unseen": -1.33
+   },
+   "D2": false,
+   "fault_rate_mean": 0.0153,
+   "r2_fault_rate": 0.01179,
+   "D3": true,
+   "postturn": [
+    0,
+    0,
+    0
+   ],
+   "D4": false,
+   "uns_fault_pooled": {
+    "r2_only": 25,
+    "arm_only": 51,
+    "p": 0.0038
+   },
+   "passed": false,
+   "mcnemar_vs_r2": {
+    "rl_s0": {
+     "obs": {
+      "fail": [
+       6,
+       8
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 0.7905,
+      "p_fault": 1.0
+     },
+     "uns": {
+      "fail": [
+       34,
+       25
+      ],
+      "fault": [
+       9,
+       17
+      ],
+      "p_fail": 0.2976,
+      "p_fault": 0.1686
+     },
+     "rot": {
+      "fail": [
+       3,
+       14
+      ],
+      "fault": [
+       4,
+       14
+      ],
+      "p_fail": 0.0127,
+      "p_fault": 0.0309
+     },
+     "clo": {
+      "fail": [
+       0,
+       2
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 0.5,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       9,
+       0
+      ],
+      "fault": [
+       9,
+       0
+      ],
+      "p_fail": 0.0039,
+      "p_fault": 0.0039
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       7,
+       3
+      ],
+      "fault": [
+       1,
+       2
+      ],
+      "p_fail": 0.3438,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       9,
+       21
+      ],
+      "fault": [
+       4,
+       18
+      ],
+      "p_fail": 0.0428,
+      "p_fault": 0.0043
+     }
+    },
+    "rl_s1": {
+     "obs": {
+      "fail": [
+       11,
+       6
+      ],
+      "fault": [
+       1,
+       2
+      ],
+      "p_fail": 0.3323,
+      "p_fault": 1.0
+     },
+     "uns": {
+      "fail": [
+       31,
+       32
+      ],
+      "fault": [
+       7,
+       20
+      ],
+      "p_fail": 1.0,
+      "p_fault": 0.0192
+     },
+     "rot": {
+      "fail": [
+       8,
+       12
+      ],
+      "fault": [
+       7,
+       9
+      ],
+      "p_fail": 0.5034,
+      "p_fault": 0.8036
+     },
+     "clo": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       8,
+       0
+      ],
+      "fault": [
+       8,
+       0
+      ],
+      "p_fail": 0.0078,
+      "p_fault": 0.0078
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       8,
+       5
+      ],
+      "fault": [
+       1,
+       1
+      ],
+      "p_fail": 0.5811,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       15,
+       18
+      ],
+      "fault": [
+       5,
+       12
+      ],
+      "p_fail": 0.7283,
+      "p_fault": 0.1435
+     }
+    },
+    "rl_s2": {
+     "obs": {
+      "fail": [
+       17,
+       4
+      ],
+      "fault": [
+       1,
+       1
+      ],
+      "p_fail": 0.0072,
+      "p_fault": 1.0
+     },
+     "uns": {
+      "fail": [
+       26,
+       21
+      ],
+      "fault": [
+       9,
+       14
+      ],
+      "p_fail": 0.5601,
+      "p_fault": 0.4049
+     },
+     "rot": {
+      "fail": [
+       6,
+       19
+      ],
+      "fault": [
+       6,
+       14
+      ],
+      "p_fail": 0.0146,
+      "p_fault": 0.1153
+     },
+     "clo": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       8,
+       2
+      ],
+      "fault": [
+       8,
+       1
+      ],
+      "p_fail": 0.1094,
+      "p_fault": 0.0391
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       7,
+       3
+      ],
+      "fault": [
+       1,
+       0
+      ],
+      "p_fail": 0.3438,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       6,
+       11
+      ],
+      "fault": [
+       3,
+       9
+      ],
+      "p_fail": 0.3323,
+      "p_fault": 0.146
+     }
+    }
+   }
+  },
+  "ctl": {
+   "D1": true,
+   "d1_pp": {
+    "obs": 0.0,
+    "uns": 0.6,
+    "rot": -0.73,
+    "clo": 0.0,
+    "aly": 0.27,
+    "sch": 0.0,
+    "sig": 0.6,
+    "unseen": -1.27
+   },
+   "D2": false,
+   "fault_rate_mean": 0.01375,
+   "r2_fault_rate": 0.01179,
+   "D3": true,
+   "postturn": [
+    0,
+    0,
+    0
+   ],
+   "D4": false,
+   "uns_fault_pooled": {
+    "r2_only": 15,
+    "arm_only": 22,
+    "p": 0.324
+   },
+   "passed": false,
+   "mcnemar_vs_r2": {
+    "ctl_s0": {
+     "obs": {
+      "fail": [
+       1,
+       5
+      ],
+      "fault": [
+       1,
+       0
+      ],
+      "p_fail": 0.2188,
+      "p_fault": 1.0
+     },
+     "uns": {
+      "fail": [
+       19,
+       17
+      ],
+      "fault": [
+       6,
+       8
+      ],
+      "p_fail": 0.8679,
+      "p_fault": 0.7905
+     },
+     "rot": {
+      "fail": [
+       8,
+       13
+      ],
+      "fault": [
+       5,
+       10
+      ],
+      "p_fail": 0.3833,
+      "p_fault": 0.3018
+     },
+     "clo": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       2,
+       0
+      ],
+      "fault": [
+       2,
+       0
+      ],
+      "p_fail": 0.5,
+      "p_fault": 0.5
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       3,
+       0
+      ],
+      "fault": [
+       2,
+       1
+      ],
+      "p_fail": 0.25,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       5,
+       11
+      ],
+      "fault": [
+       1,
+       7
+      ],
+      "p_fail": 0.2101,
+      "p_fault": 0.0703
+     }
+    },
+    "ctl_s1": {
+     "obs": {
+      "fail": [
+       7,
+       6
+      ],
+      "fault": [
+       1,
+       4
+      ],
+      "p_fail": 1.0,
+      "p_fault": 0.375
+     },
+     "uns": {
+      "fail": [
+       21,
+       19
+      ],
+      "fault": [
+       4,
+       7
+      ],
+      "p_fail": 0.8746,
+      "p_fault": 0.5488
+     },
+     "rot": {
+      "fail": [
+       5,
+       8
+      ],
+      "fault": [
+       3,
+       5
+      ],
+      "p_fail": 0.5811,
+      "p_fault": 0.7266
+     },
+     "clo": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       6,
+       1
+      ],
+      "fault": [
+       4,
+       1
+      ],
+      "p_fail": 0.125,
+      "p_fault": 0.375
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       4,
+       1
+      ],
+      "fault": [
+       1,
+       0
+      ],
+      "p_fail": 0.375,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       5,
+       12
+      ],
+      "fault": [
+       1,
+       6
+      ],
+      "p_fail": 0.1435,
+      "p_fault": 0.125
+     }
+    },
+    "ctl_s2": {
+     "obs": {
+      "fail": [
+       4,
+       1
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 0.375,
+      "p_fault": 1.0
+     },
+     "uns": {
+      "fail": [
+       25,
+       10
+      ],
+      "fault": [
+       5,
+       7
+      ],
+      "p_fail": 0.0167,
+      "p_fault": 0.7744
+     },
+     "rot": {
+      "fail": [
+       6,
+       9
+      ],
+      "fault": [
+       5,
+       7
+      ],
+      "p_fail": 0.6072,
+      "p_fault": 0.7744
+     },
+     "clo": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "aly": {
+      "fail": [
+       5,
+       8
+      ],
+      "fault": [
+       4,
+       8
+      ],
+      "p_fail": 0.5811,
+      "p_fault": 0.3877
+     },
+     "sch": {
+      "fail": [
+       0,
+       0
+      ],
+      "fault": [
+       0,
+       0
+      ],
+      "p_fail": 1.0,
+      "p_fault": 1.0
+     },
+     "sig": {
+      "fail": [
+       3,
+       0
+      ],
+      "fault": [
+       1,
+       0
+      ],
+      "p_fail": 0.25,
+      "p_fault": 1.0
+     },
+     "unseen": {
+      "fail": [
+       6,
+       12
+      ],
+      "fault": [
+       3,
+       6
+      ],
+      "p_fail": 0.2379,
+      "p_fault": 0.5078
+     }
+    }
+   }
+  }
+ },
+ "rl_vs_ctl": {
+  "obs": {
+   "rl_only": 16,
+   "ctl_only": 32,
+   "p": 0.0293
+  },
+  "uns": {
+   "rl_only": 77,
+   "ctl_only": 71,
+   "p": 0.6812
+  },
+  "rot": {
+   "rl_only": 44,
+   "ctl_only": 27,
+   "p": 0.0568
+  },
+  "clo": {
+   "rl_only": 2,
+   "ctl_only": 0,
+   "p": 0.5
+  },
+  "aly": {
+   "rl_only": 9,
+   "ctl_only": 28,
+   "p": 0.0026
+  },
+  "sch": {
+   "rl_only": 0,
+   "ctl_only": 0,
+   "p": 1.0
+  },
+  "sig": {
+   "rl_only": 13,
+   "ctl_only": 15,
+   "p": 0.8506
+  },
+  "unseen": {
+   "rl_only": 43,
+   "ctl_only": 42,
+   "p": 1.0
+  }
+ },
+ "adopted": null,
+ "decision": "NO ADOPTION: r2 stays official"
+}

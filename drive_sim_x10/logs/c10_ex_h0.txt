@@ -1,0 +1,20 @@
+{"n": 340, "n_turn": 112, "ok": 111, "contact": 0, "outs": {"timeout": 1, "ok": 111}, "last_rev_segs": 112, "overshoot_mean": -0.237, "overshoot_max": -0.229, "overshoot_gt_0_1": 0, "overshoot_gt_0_3": 0, "v_at_06_med": 0.93, "v_at_03_med": 0.306, "all_segs_overshoot_max": -0.22, "take": {"n": 0, "ok": 0, "contact": 0, "outs": {}}}
+   {"along": 0.2, "n": 542, "v": 0.064, "rem": 0.221, "pe": 0.241, "ve": 0.482, "ps": null, "vs": null, "slack": 0.632}
+   {"along": 0.3, "n": 112, "v": 0.605, "rem": 0.301, "pe": 0.326, "ve": 0.652, "ps": null, "vs": null, "slack": 0.639}
+   {"along": 0.4, "n": 111, "v": 0.907, "rem": 0.401, "pe": 0.417, "ve": 0.834, "ps": null, "vs": null, "slack": 0.634}
+   {"along": 0.5, "n": 113, "v": 0.916, "rem": 0.5, "pe": 0.51, "ve": 1.013, "ps": null, "vs": null, "slack": 0.632}
+   {"along": 0.6, "n": 140, "v": 0.96, "rem": 0.621, "pe": 0.625, "ve": 1.008, "ps": null, "vs": null, "slack": 0.633}
+   {"along": 0.7, "n": 129, "v": 0.985, "rem": 0.736, "pe": 0.739, "ve": 1.005, "ps": null, "vs": null, "slack": 0.637}
+   {"along": 0.8, "n": 122, "v": 0.999, "rem": 0.848, "pe": 0.85, "ve": 1.004, "ps": null, "vs": null, "slack": 0.644}
+   {"along": 0.9, "n": 133, "v": 1.006, "rem": 0.96, "pe": 0.962, "ve": 1.005, "ps": null, "vs": null, "slack": 0.667}
+   {"along": 1.0, "n": 120, "v": 1.008, "rem": 1.074, "pe": 1.077, "ve": 1.006, "ps": null, "vs": null, "slack": 0.683}
+   {"along": 1.1, "n": 115, "v": 0.981, "rem": 1.18, "pe": 1.183, "ve": 1.002, "ps": null, "vs": null, "slack": 0.701}
+   {"along": 1.2, "n": 110, "v": 1.014, "rem": 1.28, "pe": 1.285, "ve": 1.011, "ps": null, "vs": null, "slack": 0.721}
+   {"along": 1.3, "n": 110, "v": 1.015, "rem": 1.38, "pe": 1.386, "ve": 1.013, "ps": null, "vs": null, "slack": 0.744}
+   {"along": 1.4, "n": 113, "v": 1.012, "rem": 1.478, "pe": 1.485, "ve": 1.016, "ps": null, "vs": null, "slack": 0.769}
+   {"along": 1.5, "n": 113, "v": 1.015, "rem": 1.581, "pe": 1.589, "ve": 1.018, "ps": null, "vs": null, "slack": 0.796}
+   {"along": 1.6, "n": 111, "v": 1.013, "rem": 1.683, "pe": 1.692, "ve": 1.02, "ps": null, "vs": null, "slack": 0.826}
+   {"along": 1.7, "n": 122, "v": 1.002, "rem": 1.785, "pe": 1.797, "ve": 1.025, "ps": null, "vs": null, "slack": 0.793}
+   {"along": 1.8, "n": 128, "v": 0.941, "rem": 1.893, "pe": 1.905, "ve": 1.012, "ps": null, "vs": null, "slack": 0.7}
+   {"along": 1.9, "n": 108, "v": 1.009, "rem": 2.001, "pe": 2.014, "ve": 1.028, "ps": null, "vs": null, "slack": 0.923}
+EXIT 0

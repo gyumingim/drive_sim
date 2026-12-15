@@ -1,0 +1,26 @@
+[13:14:50] int2 r2_s4 procs 3
+[13:57:34] int2 r2_s4 exit 0 ok True: 200/2200 243s 400/2200 477s 600/2200 722s 800/2200 958s 1000/2200 1195s 1200/2200 1380s 1400/2200 1610s 1600/2200 1889s 1800/2200 2161s 2000/2200 2424s 2200/2200 2564s INT2 r2_s4 {"uns": {"n": 2000, "success": 0.903, "fault": 26}, "y5": {"n": 200, "success": 0.9, "fault": 7}} 2564s 
+[13:57:34] int2 r2_s3 procs 3
+[14:39:55] int2 r2_s3 exit 0 ok True: 200/2200 223s 400/2200 447s 600/2200 690s 800/2200 912s 1000/2200 1142s 1200/2200 1340s 1400/2200 1559s 1600/2200 1852s 1800/2200 2122s 2000/2200 2392s 2200/2200 2540s INT2 r2_s3 {"uns": {"n": 2000, "success": 0.89, "fault": 34}, "y5": {"n": 200, "success": 0.9, "fault": 8}} 2540s 
+[14:39:55] int2 r2_s5 procs 3
+[15:23:14] int2 r2_s5 exit 0 ok True: 200/2200 230s 400/2200 464s 600/2200 719s 800/2200 956s 1000/2200 1216s 1200/2200 1417s 1400/2200 1640s 1600/2200 1925s 1800/2200 2189s 2000/2200 2451s 2200/2200 2598s INT2 r2_s5 {"uns": {"n": 2000, "success": 0.88, "fault": 37}, "y5": {"n": 200, "success": 0.89, "fault": 10}} 2598s 
+[15:23:14] int2 expert procs 3
+[15:52:32] int2 expert exit 0 ok True: 200/2200 157s 400/2200 310s 600/2200 478s 800/2200 636s 1000/2200 800s 1200/2200 938s 1400/2200 1089s 1600/2200 1288s 1800/2200 1475s 2000/2200 1657s 2200/2200 1757s INT2 expert {"uns": {"n": 2000, "success": 0.9015, "fault": 3}, "y5": {"n": 200, "success": 0.915, "fault": 8}} 1757s 
+[15:52:32] int2 rl_s0 procs 3
+[16:35:29] int2 rl_s0 exit 0 ok True: 200/2200 230s 400/2200 463s 600/2200 713s 800/2200 954s 1000/2200 1200s 1200/2200 1398s 1400/2200 1613s 1600/2200 1899s 1800/2200 2161s 2000/2200 2426s 2200/2200 2576s INT2 rl_s0 {"uns": {"n": 2000, "success": 0.9085, "fault": 18}, "y5": {"n": 200, "success": 0.885, "fault": 7}} 2576s 
+[16:35:29] int2 rl_s1 procs 3
+[17:18:52] int2 rl_s1 exit 0 ok True: 200/2200 231s 400/2200 466s 600/2200 715s 800/2200 955s 1000/2200 1203s 1200/2200 1402s 1400/2200 1628s 1600/2200 1916s 1800/2200 2183s 2000/2200 2451s 2200/2200 2602s INT2 rl_s1 {"uns": {"n": 2000, "success": 0.9015, "fault": 23}, "y5": {"n": 200, "success": 0.905, "fault": 5}} 2602s 
+[17:18:52] evalr1 rl_s0 procs 3
+[18:33:09] evalr1 rl_s0 exit 0 ok True: ": 500, "success": 0.994, "fault": 1}, "sch": {"n": 500, "success": 1.0, "fault": 0}, "sig": {"n": 500, "success": 0.938, "fault": 4}, "unseen": {"n": 500, "success": 0.854, "fault": 21}} {"summary_score": 0.9486, "total_fault_rate": 0.01053, "total_fault": 50, "total_n": 4750, "families": 8} 4456s 
+[18:33:09] int2 rl_s2 procs 3
+[19:12:37] int2 rl_s2 exit 0 ok True: 200/2200 233s 400/2200 452s 600/2200 689s 800/2200 915s 1000/2200 1134s 1200/2200 1311s 1400/2200 1511s 1600/2200 1766s 1800/2200 2002s 2000/2200 2233s 2200/2200 2364s INT2 rl_s2 {"uns": {"n": 2000, "success": 0.9055, "fault": 18}, "y5": {"n": 200, "success": 0.89, "fault": 7}} 2364s 
+[19:12:37] int2 ctl_s0 procs 7
+[19:31:08] int2 ctl_s0 exit 0 ok True: 200/2200 98s 400/2200 195s 600/2200 302s 800/2200 403s 1000/2200 510s 1200/2200 595s 1400/2200 693s 1600/2200 815s 1800/2200 932s 2000/2200 1044s 2200/2200 1110s INT2 ctl_s0 {"uns": {"n": 2000, "success": 0.903, "fault": 26}, "y5": {"n": 200, "success": 0.925, "fault": 9}} 1110s 
+[19:31:08] int2 ctl_s1 procs 7
+[19:49:35] int2 ctl_s1 exit 0 ok True: 200/2200 99s 400/2200 198s 600/2200 305s 800/2200 407s 1000/2200 510s 1200/2200 595s 1400/2200 692s 1600/2200 815s 1800/2200 929s 2000/2200 1042s 2200/2200 1107s INT2 ctl_s1 {"uns": {"n": 2000, "success": 0.9035, "fault": 25}, "y5": {"n": 200, "success": 0.94, "fault": 5}} 1107s 
+[19:49:35] evalr1 ctl_s0 procs 7
+[20:20:53] evalr1 ctl_s0 exit 0 ok True: : 500, "success": 0.968, "fault": 12}, "sch": {"n": 500, "success": 1.0, "fault": 0}, "sig": {"n": 500, "success": 0.936, "fault": 3}, "unseen": {"n": 500, "success": 0.902, "fault": 29}} {"summary_score": 0.9506, "total_fault_rate": 0.01411, "total_fault": 67, "total_n": 4750, "families": 8} 1877s 
+[20:20:53] evalr1 ctl_s2 procs 7
+[20:48:18] evalr1 ctl_s2 exit 0 ok True: n": 500, "success": 0.978, "fault": 9}, "sch": {"n": 500, "success": 1.0, "fault": 0}, "sig": {"n": 500, "success": 0.942, "fault": 4}, "unseen": {"n": 500, "success": 0.908, "fault": 28}} {"summary_score": 0.951, "total_fault_rate": 0.01495, "total_fault": 71, "total_n": 4750, "families": 8} 1644s 
+[20:48:18] queue empty
+[20:48:18] WORKER DONE

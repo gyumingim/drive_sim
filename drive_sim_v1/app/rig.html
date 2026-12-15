@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang=ko><meta charset=utf-8><title>v1 카메라 설정</title>
+<style>body{background:#07090d;color:#e6e9ef;font:14px system-ui,'Malgun Gothic';max-width:900px;margin:30px auto;padding:0 16px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #222a35;padding:6px 8px;text-align:left}.m{color:#8a93a1;font-size:12px}a{color:#6aa5ff}
+svg{background:#0d1015;border-radius:10px}</style>
+<h2>가상 카메라 3대 (자차에 달림)</h2><p class=m><a href="index.html">← 3D 보기</a> · 원본 숫자: <a href="rig.json">rig.json</a> · 만든 시각 2026-12-14 10:34:42</p>
+<table><tr><th>카메라</th><th>해상도</th><th>화각 가로/세로</th><th>fx = fy (px)</th><th>cx, cy</th><th>위치 x,y,z (m)</th><th>방향 (왼쪽 +)</th></tr><tr><td>앞 (주)<br><span class=m>front_main</span></td><td>320×180</td><td>50° / 29.4°</td><td>343.1</td><td>160, 90</td><td>(1.0, 0.0, 1.45)</td><td>0°</td></tr><tr><td>왼쪽 B필러<br><span class=m>left_pillar</span></td><td>320×180</td><td>90° / 58.7°</td><td>160.0</td><td>160, 90</td><td>(-0.3, 1.0, 1.3)</td><td>75°</td></tr><tr><td>오른쪽 B필러<br><span class=m>right_pillar</span></td><td>320×180</td><td>90° / 58.7°</td><td>160.0</td><td>160, 90</td><td>(-0.3, -1.0, 1.3)</td><td>-75°</td></tr></table>
+<p>자차 좌표: x 앞, y 왼쪽, z 위, 원점 = 차 가운데 바닥. 카메라 좌표 (OpenCV): X 오른쪽, Y 아래, Z 앞. 왜곡 없음, 기울기 0.<br>
+투영: p_cam = R·p_ego + t, u = fx·X/Z + cx, v = fy·Y/Z + cy. (R, t 는 rig.json)</p>
+<svg width=360 height=300 viewBox="-9 -7.5 18 15"><g transform="scale(1,-1) rotate(90)">
+<rect x=-2.25 y=-0.95 width=4.5 height=1.9 rx=.4 fill="#e8eef8"/>
+<path d="M1.0,0.0 L7.3441545092565494,-2.9583278321848963 L7.3441545092565494,2.9583278321848963 Z" fill="#2f7cf6" fill-opacity=.25 stroke="#2f7cf6" stroke-width=.06/><path d="M-0.3,1.0 L5.7621778264910715,4.5 L-3.799999999999998,7.062177826491071 Z" fill="#22c55e" fill-opacity=.25 stroke="#22c55e" stroke-width=.06/><path d="M-0.3,-1.0 L-3.799999999999998,-7.062177826491071 L5.7621778264910715,-4.5 Z" fill="#f59e0b" fill-opacity=.25 stroke="#f59e0b" stroke-width=.06/>
+</g></svg><p class=m>위에서 본 화각 (위 = 차 앞). 파랑 앞, 초록 왼쪽, 주황 오른쪽.</p>

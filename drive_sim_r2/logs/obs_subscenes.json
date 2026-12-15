@@ -1,0 +1,328 @@
+{
+ "created": "2026-12-11 13:59:35",
+ "inputs": [
+  "r1data.FILES",
+  "logs/inventory.json"
+ ],
+ "rows": [
+  {
+   "file": "s3_d0.npz",
+   "in_s12": true,
+   "policy": "",
+   "n": 91696,
+   "gate": 8449,
+   "gate_go": 1161,
+   "gate_hold": 2164,
+   "borrow": 38202,
+   "eps": 542,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s3_d1.npz",
+   "in_s12": true,
+   "policy": "data/student_s3_iter0.pt",
+   "n": 43924,
+   "gate": 10788,
+   "gate_go": 2996,
+   "gate_hold": 5104,
+   "borrow": 17438,
+   "eps": 256,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s3_d2.npz",
+   "in_s12": true,
+   "policy": "data/student_s3_iter1.pt",
+   "n": 37900,
+   "gate": 2782,
+   "gate_go": 273,
+   "gate_hold": 1004,
+   "borrow": 16241,
+   "eps": 246,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s4_d0.npz",
+   "in_s12": true,
+   "policy": "",
+   "n": 54702,
+   "gate": 4572,
+   "gate_go": 668,
+   "gate_hold": 1068,
+   "borrow": 23588,
+   "eps": 323,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s4_d1.npz",
+   "in_s12": true,
+   "policy": "data/student_s4_iter0.pt",
+   "n": 25352,
+   "gate": 3672,
+   "gate_go": 325,
+   "gate_hold": 2056,
+   "borrow": 11071,
+   "eps": 168,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s4_d2.npz",
+   "in_s12": true,
+   "policy": "data/student_s4_iter1.pt",
+   "n": 27120,
+   "gate": 3085,
+   "gate_go": 252,
+   "gate_hold": 877,
+   "borrow": 10671,
+   "eps": 164,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s5_d1.npz",
+   "in_s12": true,
+   "policy": "data/init_s4_iter1.pt",
+   "n": 41969,
+   "gate": 6829,
+   "gate_go": 454,
+   "gate_hold": 2668,
+   "borrow": 14745,
+   "eps": 235,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s5_d2.npz",
+   "in_s12": false,
+   "policy": "data/student_s5_iter1.pt",
+   "n": 31831,
+   "gate": 2905,
+   "gate_go": 430,
+   "gate_hold": 343,
+   "borrow": 14087,
+   "eps": 201,
+   "p12": 0.0
+  },
+  {
+   "file": "s6_d1.npz",
+   "in_s12": true,
+   "policy": "../drive_sim_x/data/student_s2.pt",
+   "n": 36235,
+   "gate": 9088,
+   "gate_go": 564,
+   "gate_hold": 795,
+   "borrow": 12622,
+   "eps": 224,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s6_d2.npz",
+   "in_s12": true,
+   "policy": "data/student_s6_iter1.pt",
+   "n": 28789,
+   "gate": 1868,
+   "gate_go": 320,
+   "gate_hold": 167,
+   "borrow": 12862,
+   "eps": 207,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s6_d3.npz",
+   "in_s12": false,
+   "policy": "data/student_s6_iter2.pt",
+   "n": 37808,
+   "gate": 7050,
+   "gate_go": 442,
+   "gate_hold": 2781,
+   "borrow": 14852,
+   "eps": 218,
+   "p12": 0.0
+  },
+  {
+   "file": "s7_d0.npz",
+   "in_s12": true,
+   "policy": "",
+   "n": 14993,
+   "gate": 2357,
+   "gate_go": 188,
+   "gate_hold": 1431,
+   "borrow": 5729,
+   "eps": 81,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s7s0_d1.npz",
+   "in_s12": false,
+   "policy": "data/s7s0_iter0.pt",
+   "n": 21381,
+   "gate": 2353,
+   "gate_go": 251,
+   "gate_hold": 204,
+   "borrow": 9794,
+   "eps": 137,
+   "p12": 0.0
+  },
+  {
+   "file": "s7s0_d2.npz",
+   "in_s12": false,
+   "policy": "data/s7s0_iter1.pt",
+   "n": 23011,
+   "gate": 1355,
+   "gate_go": 193,
+   "gate_hold": 121,
+   "borrow": 10399,
+   "eps": 157,
+   "p12": 0.0
+  },
+  {
+   "file": "s7s1_d1.npz",
+   "in_s12": true,
+   "policy": "data/s7s1_iter0.pt",
+   "n": 24148,
+   "gate": 1685,
+   "gate_go": 252,
+   "gate_hold": 166,
+   "borrow": 11517,
+   "eps": 164,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s7s1_d2.npz",
+   "in_s12": true,
+   "policy": "data/s7s1_iter1.pt",
+   "n": 27445,
+   "gate": 2079,
+   "gate_go": 358,
+   "gate_hold": 147,
+   "borrow": 12375,
+   "eps": 177,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s8s0_d1.npz",
+   "in_s12": true,
+   "policy": "../drive_sim_x8/data/student_s7.pt",
+   "n": 24205,
+   "gate": 1521,
+   "gate_go": 285,
+   "gate_hold": 131,
+   "borrow": 11249,
+   "eps": 165,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "s8s1_d1.npz",
+   "in_s12": false,
+   "policy": "../drive_sim_x8/data/student_s7.pt",
+   "n": 24722,
+   "gate": 2018,
+   "gate_go": 326,
+   "gate_hold": 187,
+   "borrow": 10305,
+   "eps": 157,
+   "p12": 0.0
+  },
+  {
+   "file": "c10_d0.npz",
+   "in_s12": true,
+   "policy": "../drive_sim_x9/data/s8s0.pt",
+   "n": 26705,
+   "gate": 3314,
+   "gate_go": 274,
+   "gate_hold": 1454,
+   "borrow": 11685,
+   "eps": 175,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "c10_d1.npz",
+   "in_s12": true,
+   "policy": "../drive_sim_x9/data/s8s0.pt",
+   "n": 23655,
+   "gate": 1938,
+   "gate_go": 277,
+   "gate_hold": 245,
+   "borrow": 10454,
+   "eps": 158,
+   "p12": 7.379393044922055e-08
+  },
+  {
+   "file": "c11_d0.npz",
+   "in_s12": true,
+   "policy": "data/student_s9.pt",
+   "n": 24531,
+   "gate": 2146,
+   "gate_go": 270,
+   "gate_hold": 553,
+   "borrow": 10690,
+   "eps": 159,
+   "p12": 6.569747619951046e-07
+  },
+  {
+   "file": "c11_x1.npz",
+   "in_s12": false,
+   "policy": "data/student_s9.pt",
+   "n": 13893,
+   "gate": 966,
+   "gate_go": 143,
+   "gate_hold": 146,
+   "borrow": 5959,
+   "eps": 92,
+   "p12": 0.0
+  },
+  {
+   "file": "c11_x2.npz",
+   "in_s12": false,
+   "policy": "",
+   "n": 15131,
+   "gate": 1555,
+   "gate_go": 164,
+   "gate_hold": 674,
+   "borrow": 7124,
+   "eps": 96,
+   "p12": 0.0
+  },
+  {
+   "file": "c12_d0.npz",
+   "in_s12": true,
+   "policy": "data/student_s10.pt",
+   "n": 25258,
+   "gate": 2010,
+   "gate_go": 291,
+   "gate_hold": 182,
+   "borrow": 11509,
+   "eps": 164,
+   "p12": 6.569747619951046e-07
+  }
+ ],
+ "totals": {
+  "n": 746404,
+  "gate": 86385,
+  "gate_go": 11157,
+  "gate_hold": 24668,
+  "borrow": 315168
+ },
+ "share_within_obs": {
+  "r1b": {
+   "n": 1.0,
+   "gate": 0.1157,
+   "gate_go": 0.0149,
+   "gate_hold": 0.033,
+   "borrow": 0.4222
+  },
+  "s12": {
+   "n": 1.0,
+   "gate": 0.1039,
+   "gate_go": 0.014,
+   "gate_hold": 0.0268,
+   "borrow": 0.4301
+  },
+  "student_driven_frac": {
+   "r1b": 0.764,
+   "s12": 0.834
+  },
+  "c11d0_c12d0_frac": {
+   "r1b": 0.067,
+   "s12": 0.456
+  }
+ }
+}

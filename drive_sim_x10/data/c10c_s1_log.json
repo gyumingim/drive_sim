@@ -1,0 +1,95 @@
+{
+ "created": "2026-12-10 15:22:01",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,../drive_sim_x5/data/s4_d0.npz,../drive_sim_x5/data/s4_d1.npz,../drive_sim_x5/data/s4_d2.npz,../drive_sim_x6/data/s5_d1.npz,../drive_sim_x7/data/s6_d0.npz,../drive_sim_x7/data/s6_d1.npz,../drive_sim_x7/data/s6_d2.npz,../drive_sim_x8/data/s7s1_d1.npz,../drive_sim_x8/data/s7s1_d2.npz,../drive_sim_x8/data/s7_d0.npz,data/c10_e0.npz,../drive_sim_x9/data/s8s0_d1.npz,data/c10_d1.npz",
+  "out": "data/c10c_s1.pt",
+  "init": "../drive_sim_x9/data/s8s0.pt",
+  "epochs": 3,
+  "minutes": 45.0,
+  "bs": 512,
+  "lr": 0.0004,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 6.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "dry": 0,
+  "drop_ambig": 1,
+  "man_cap": 150,
+  "stop_weight": 1.0,
+  "w_cap": 8.0,
+  "max_clo_share": 0.0,
+  "min_uns_share": 0.0,
+  "drop_old_man": 12,
+  "recent": 2,
+  "recent_frac": 0.5,
+  "threads": 8,
+  "max_steps": 1200,
+  "seed": 1,
+  "aux_weight": 0.2,
+  "w_total_cap": 6.0,
+  "max_share": 35.0,
+  "cusp_feat": 0,
+  "label_key": "wps",
+  "zero_old_cusp": 0.0
+ },
+ "init": {
+  "full": "../drive_sim_x9/data/s8s0.pt"
+ },
+ "n_train": 5840031,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.26555966893358834,
+   "val_ade": 0.4615947902202606,
+   "val_fde": 0.8554096817970276,
+   "val_ade_by_src": {
+    "map": 0.239,
+    "rot": 0.946,
+    "uns": 0.504,
+    "obs": 0.575,
+    "clo": 0.439,
+    "aly": 0.943,
+    "sch": 0.261
+   },
+   "val_ade_man": 1.137,
+   "val_phase_acc": 0.9586,
+   "val_phase_acc_by": {
+    "cruise": 0.984,
+    "stop_hold": 0.444,
+    "stop_done_go": 0.968,
+    "lane_borrow": 0.926,
+    "turn_approach": 1.0,
+    "turn_reverse": 0.512,
+    "turn_forward": 0.906,
+    "turn_cusp": 0.833
+   },
+   "minutes": 45.8,
+   "steps": 1134
+  }
+ ],
+ "new_passes": 1.03,
+ "loss_share": {
+  "map": 18.9,
+  "rot": 8.6,
+  "uns": 12.2,
+  "obs": 25.4,
+  "clo": 27.9,
+  "aly": 3.7,
+  "sch": 3.3,
+  "turn-around (man)": 10.8
+ },
+ "loss_share_phase": {
+  "cruise": 56.2,
+  "stop_hold": 1.2,
+  "stop_done_go": 2.1,
+  "lane_borrow": 20.9,
+  "turn_approach": 8.8,
+  "turn_reverse": 3.4,
+  "turn_forward": 5.7,
+  "turn_cusp": 1.7
+ },
+ "train_minutes": 45.8
+}

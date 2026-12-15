@@ -1,0 +1,6 @@
+[09:48:59] eval s12 procs 6 (training procs 0)
+[10:30:23] eval s12 exit 0 ok True: ": 500, "success": 0.992, "fault": 3}, "sch": {"n": 500, "success": 1.0, "fault": 0}, "sig": {"n": 500, "success": 0.94, "fault": 4}, "unseen": {"n": 500, "success": 0.784, "fault": 53}} {"summary_score": 0.9219, "total_fault_rate": 0.03747, "total_fault": 178, "total_n": 4750, "families": 8} 2483s 
+[10:30:23] eval r1_s1 procs 6 (training procs 0)
+[11:05:58] eval r1_s1 exit 0 ok True: 500, "success": 0.952, "fault": 23}, "sch": {"n": 500, "success": 1.0, "fault": 0}, "sig": {"n": 500, "success": 0.712, "fault": 15}, "unseen": {"n": 500, "success": 0.624, "fault": 41}} {"summary_score": 0.8172, "total_fault_rate": 0.03853, "total_fault": 183, "total_n": 4750, "families": 8} 2133s 
+[11:05:58] queue empty
+[11:05:58] WORKER DONE

@@ -1,0 +1,42 @@
+drive_sim/data/r4_d0.npz 569672 569672 wps {"ambig": 0, "old_man": 0, "stale_obs": 0, "old_stop": 0}
+drive_sim/data/r4_d1.npz 255531 255531 wps {"ambig": 0, "old_man": 0, "stale_obs": 0, "old_stop": 0}
+drive_sim/data/r4_d2.npz 276968 276968 wps {"ambig": 0, "old_man": 0, "stale_obs": 0, "old_stop": 0}
+drive_sim_x/data/s1_d0.npz 504757 433970 wps {"ambig": 10519, "old_man": 7019, "stale_obs": 48428, "old_stop": 4821}
+drive_sim_x/data/s1_d1.npz 236854 202113 wps {"ambig": 6555, "old_man": 0, "stale_obs": 25977, "old_stop": 2209}
+drive_sim_x/data/s1_d2.npz 244824 211890 wps {"ambig": 6142, "old_man": 2184, "stale_obs": 21944, "old_stop": 2664}
+drive_sim_x/data/s2_d0.npz 417831 291668 wps {"ambig": 8150, "old_man": 14361, "stale_obs": 99442, "old_stop": 4210}
+drive_sim_x/data/s2_d1.npz 195396 144574 wps {"ambig": 4180, "old_man": 5227, "stale_obs": 39949, "old_stop": 1466}
+drive_sim_x/data/s2_d2.npz 195242 128202 wps {"ambig": 1980, "old_man": 5366, "stale_obs": 58395, "old_stop": 1299}
+drive_sim_x/data/s3_d0.npz 420522 394631 wps {"ambig": 7511, "old_man": 13750, "old_stop": 4630}
+drive_sim_x/data/s3_d1.npz 209020 185731 wps {"ambig": 4921, "old_man": 16518, "old_stop": 1850}
+drive_sim_x/data/s3_d2.npz 232423 173256 wps {"ambig": 2556, "old_man": 55343, "old_stop": 1268}
+drive_sim_x5/data/s4_d0.npz 420149 404770 wps {"ambig": 9450, "man_cap": 0, "old_stop": 5929}
+drive_sim_x5/data/s4_d1.npz 178910 174649 wps {"ambig": 2751, "man_cap": 0, "old_stop": 1510}
+drive_sim_x5/data/s4_d2.npz 186879 181326 wps {"ambig": 3423, "man_cap": 0, "old_stop": 2130}
+drive_sim_x6/data/s5_d1.npz 199816 188581 wps {"ambig": 8342, "man_cap": 0, "old_stop": 2893}
+drive_sim_x6/data/s5_d2.npz 259985 179933 wps {"ambig": 77700, "man_cap": 0, "old_stop": 2352}
+drive_sim_x7/data/s6_d0.npz 115298 106138 wps {"old_stop": 9160}
+drive_sim_x7/data/s6_d1.npz 214425 193535 wps {"man_cap": 12966, "old_stop": 7924}
+drive_sim_x7/data/s6_d2.npz 209939 191460 wps {"man_cap": 1938, "old_stop": 16541}
+drive_sim_x7/data/s6_d3.npz 194946 188670 wps {"man_cap": 932, "old_stop": 5344}
+drive_sim_x8/data/s7_d0.npz 169461 164856 wps {"man_cap": 0, "old_stop": 4605}
+drive_sim_x8/data/s7s0_d1.npz 154193 148388 wps {"man_cap": 1020, "old_stop": 4785}
+drive_sim_x8/data/s7s0_d2.npz 155186 150304 wps {"man_cap": 0, "old_stop": 4882}
+drive_sim_x8/data/s7s1_d1.npz 140031 137481 wps {"man_cap": 0, "old_stop": 2550}
+drive_sim_x8/data/s7s1_d2.npz 159391 153283 wps {"man_cap": 13, "old_stop": 6095}
+drive_sim_x9/data/s8s0_d1.npz 157938 152903 wps {"man_cap": 42, "old_stop": 4993}
+drive_sim_x9/data/s8s1_d1.npz 158114 153039 wps {"man_cap": 42, "old_stop": 5033}
+drive_sim_x10/data/c10_d0.npz 156269 150072 wps {"man_cap": 0, "old_stop": 6197}
+drive_sim_x10/data/c10_d1.npz 159150 153298 wps {"man_cap": 0, "old_stop": 5852}
+drive_sim_x10/data/c10_e0.npz 72721 69916 wps {"man_cap": 0, "old_stop": 2805}
+drive_sim_x11/data/c11_d0.npz 161109 161101 wps_fix11 {"man_cap": 8}
+drive_sim_x11/data/c11_x1.npz 160041 156822 wps {"man_cap": 0, "old_stop": 3219}
+drive_sim_x11/data/c11_x2.npz 171139 167971 wps {"man_cap": 474, "old_stop": 2694}
+drive_sim_x12/data/c12_d0.npz 161640 161640 wps_fix11 {"man_cap": 0}
+drive_sim_x12/data/c12_u0.npz 149266 149266 wps_fix11 {}
+drive_sim_x12/data/c12_u1.npz 75332 75332 wps_fix11 {}
+drive_sim_x13/data/c13_a0.npz 114920 114920 wps_fix11 {}
+drive_sim_x13/data/p0_fresh.npz 73256 73256 wps_fix11 {}
+drive_sim_x15/data/h15_a.npz 83749 83749 wps_fix11 {"man_cap": 0}
+drive_sim_x15/data/h15_b.npz 83000 83000 wps_fix11 {"man_cap": 0}
+INVENTORY DONE

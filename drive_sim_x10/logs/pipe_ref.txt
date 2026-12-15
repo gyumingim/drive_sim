@@ -1,0 +1,11 @@
+gate eval s2_ref10 done 15:11:37
+gate eval s8s0_ref10 done 15:18:39
+[15:18:40] expert () seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL expert_final10 {"scen_rot_test": {"n": 200, "success": 0.91, "timeout": 0.075, "coll_any": 0.015, "coll_fault": 0.015}, "scen_uns_test": {"n": 200, "success": 0.84, "timeout": 0.1, "coll_any": 0.06, "coll_fault": 0.005}, "scen_obs_test": {"n": 200, "success": 0.905, "timeout": 0.095, "coll_any"
+[15:29:41] s2 (../drive_sim_x/data/student_s2.pt) seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL s2_final10 {"scen_rot_test": {"n": 200, "success": 0.805, "timeout": 0.125, "coll_any": 0.065, "coll_fault": 0.065}, "scen_uns_test": {"n": 200, "success": 0.57, "timeout": 0.065, "coll_any": 0.16, "coll_fault": 0.08}, "scen_obs_test": {"n": 200, "success": 0.675, "timeout": 0.115, "coll_any": 
+[15:52:48] s8s0 (../drive_sim_x9/data/s8s0.pt) seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+EVAL s8s0_final10 {"scen_rot_test": {"n": 200, "success": 0.75, "timeout": 0.145, "coll_any": 0.1, "coll_fault": 0.095}, "scen_uns_test": {"n": 200, "success": 0.705, "timeout": 0.055, "coll_any": 0.18, "coll_fault": 0.1}, "scen_obs_test": {"n": 200, "success": 0.845, "timeout": 0.105, "coll_any": 0
+[16:14:05] FINAL EVAL DONE final10
+[16:14:05] expertfix () seeds 920000.. x200 fams rot,uns,obs,clo,aly,sch
+[16:18:11] pipe_ref killed by hand after expertfix started (cont10 s2/expert dropped: x10 reproduces x9 exactly, reuse x9 910000 results)

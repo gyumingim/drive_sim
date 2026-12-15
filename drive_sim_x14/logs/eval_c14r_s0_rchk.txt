@@ -1,0 +1,2 @@
+200/200 182s
+EVAL13 c14r_s0 rchk {"clo": {"n": 200, "ok": 178, "fault": 1, "unavoid": 0, "red": 0, "timeout": 21, "off": 0, "turnaround_n": 100, "turnaround_ok": 78, "postturn_viol": 0, "postturn_car_coll": 1, "postturn_car_fault": 1}} 182s

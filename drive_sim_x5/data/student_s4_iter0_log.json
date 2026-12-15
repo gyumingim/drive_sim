@@ -1,0 +1,54 @@
+{
+ "created": "2026-12-10 02:02:56",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,data/s4_d0.npz",
+  "out": "data/student_s4_iter0.pt",
+  "init": "../drive_sim_x/data/student_s2.pt",
+  "epochs": 4,
+  "minutes": 25.0,
+  "bs": 512,
+  "lr": 0.0005,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 8.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "drop_old_man": 12,
+  "recent": 1,
+  "recent_frac": 0.5,
+  "threads": 8,
+  "max_steps": 3200
+ },
+ "init": {
+  "copied": 71,
+  "partial": [
+   "emb.ego.0.weight (cols 0-9 from the scen student; 7 nav cols zero -> identical output while nav = 0)"
+  ],
+  "reinit": []
+ },
+ "n_train": 3971220,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.23321734954137355,
+   "val_ade": 0.43861714005470276,
+   "val_fde": 0.8094421029090881,
+   "val_ade_by_src": {
+    "map": 0.244,
+    "rot": 0.777,
+    "uns": 0.579,
+    "obs": 0.508,
+    "clo": 0.558,
+    "aly": 0.923,
+    "sch": 0.287
+   },
+   "val_ade_man": 1.493,
+   "minutes": 22.05,
+   "steps": 3200
+  }
+ ],
+ "new_passes": 2.05,
+ "train_minutes": 22.05
+}

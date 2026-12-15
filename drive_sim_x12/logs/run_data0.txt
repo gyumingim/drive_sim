@@ -1,0 +1,5 @@
+[21:31:00] c12d_s0 train (from s10) recent 4 --label_key wps_fix11 --zero_old_stop 1
+{"epoch": 1, "train_l1": 0.2699574084728956, "val_ade": 0.4596593677997589, "val_fde": 0.8530297875404358, "val_ade_by_src": {"map": 0.256, "rot": 0.91, "uns": 0.495, "obs": 0.554, "clo": 0.397, "aly": 0.902, "sch": 0.267}, "val_ade_man": 1.012, "val_phase_acc": 0.9603, "val_phase_acc_by": {"cruise": 0.976, "stop_hold": 0.653, "stop_done_go": 1.0, "lane_borrow": 0.935, "turn_approach": 1.0, "turn_
+time budget reached
+done 19.52 min
+[21:51:05] DONE c12d_s0

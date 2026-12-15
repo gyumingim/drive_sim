@@ -1,0 +1,25 @@
+{
+ "phase": "DONE",
+ "detail": "끝: S1 채택 (student_s1.pt = s1_s33). unseen 과실 52.7 → 27.3 (3 시드 모두 감소, p=1.5e-10). RESULT.md 참고",
+ "updated": "2026-12-14 23:40:10",
+ "eta": "-",
+ "resume": "cd /c/Users/a3162/drive_sim_project/drive_sim_s1 && nohup bash pipe_s1.sh &   (끝난 단계는 건너뜀, 학습은 .ckpt 에서 이어감)",
+ "started": "2026-12-14 21:56:42",
+ "watch": {
+  "at": "2026-12-14 23:41:04",
+  "newest_file": "logs\\pipe_s1.txt",
+  "idle_min": 3.3,
+  "gpu_util_temp_power_mem": "0, 51, 54.41, 3684",
+  "log_tail": [
+   "[2026-12-14 22:39:51] START s1_s33",
+   "[2026-12-14 23:00:37] EVAL DONE s1_s31",
+   "[2026-12-14 23:00:55] DONE s1_s33",
+   "[2026-12-14 23:01:05] EVAL START s1_s33 (bg)",
+   "[2026-12-14 23:22:17] EVAL DONE s1_s32",
+   "[2026-12-14 23:37:44] EVAL DONE s1_s33",
+   "[2026-12-14 23:37:45] S1 judged effect=True adopted=True",
+   "[2026-12-14 23:37:45] PIPE S1 DONE"
+  ]
+ },
+ "latest_log": "logs/pipe_s1.txt"
+}

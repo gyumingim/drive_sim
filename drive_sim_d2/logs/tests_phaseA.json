@@ -1,0 +1,204 @@
+{
+ "created": "2026-12-13 22:52:49",
+ "results": {
+  "labels_synthetic": {
+   "ok": true,
+   "info": {
+    "valid_entries": 834,
+    "max_err": 3.051757815342171e-06,
+    "agents": 128,
+    "links": 834
+   },
+   "sec": 0.0
+  },
+  "labels_vs_sim_truth": {
+   "ok": true,
+   "info": {
+    "n": 3957,
+    "median": 6.178256660692696e-07,
+    "q90": 4.264961199760036e-06,
+    "max": 0.8039168058123715,
+    "by_h": {
+     "1": 0.0,
+     "3": 0.0,
+     "7": 0.0
+    }
+   },
+   "sec": 4.2
+  },
+  "geom_penalties": {
+   "ok": true,
+   "info": {
+    "col": [
+     0.0,
+     0.7748939990997314,
+     0.0,
+     0.0
+    ],
+    "off": [
+     0.0,
+     0.0,
+     2.0,
+     0.0
+    ],
+    "rear": 0.0
+   },
+   "sec": 0.0
+  },
+  "model_mm_roundtrip": {
+   "ok": true,
+   "info": {
+    "plan": [
+     -0.9025707244873047,
+     -0.5071167349815369
+    ]
+   },
+   "sec": 0.2
+  },
+  "toy_bimodal_creep": {
+   "ok": true,
+   "info": {
+    "0.5": {
+     "single_len": 1.09,
+     "mm_top_len": 9.99,
+     "mm_p_go": 0.501
+    },
+    "0.6": {
+     "single_len": 9.96,
+     "mm_top_len": 10.01,
+     "mm_p_go": 0.588
+    }
+   },
+   "sec": 2.3
+  },
+  "filter_checks": {
+   "ok": true,
+   "info": {
+    "tf": [
+     1.2000000000000002,
+     Infinity,
+     1.5
+    ],
+    "kinds": [
+     "col",
+     "",
+     "off"
+    ],
+    "red": {
+     "seed": 6100000020,
+     "kinds": [
+      "stop",
+      ""
+     ],
+     "tf": [
+      1.4000000000000001,
+      Infinity
+     ]
+    }
+   },
+   "sec": 0.7
+  },
+  "filter_stop_sign": {
+   "ok": true,
+   "info": {
+    "seed": 6100000100,
+    "kinds": [
+     "stop",
+     ""
+    ],
+    "tf": [
+     1.4000000000000001,
+     Infinity
+    ]
+   },
+   "sec": 0.5
+  },
+  "eval_paths_with_patch": {
+   "ok": true,
+   "info": {
+    "probe/r2": [
+     [
+      "uns",
+      "ok",
+      154
+     ],
+     [
+      "obs",
+      "ok",
+      395
+     ],
+     [
+      "gworld",
+      60
+     ]
+    ],
+    "probe/mm_rand": [
+     [
+      "uns",
+      "ok",
+      154
+     ],
+     [
+      "obs",
+      "ok",
+      395
+     ],
+     [
+      "gworld",
+      29
+     ]
+    ],
+    "probe/stats": {
+     "calls": 1187,
+     "filtered": 0,
+     "replaced": 0,
+     "stop_used": 0,
+     "none_safe": 0,
+     "zone_steps": 84
+    },
+    "m2/r2": [
+     [
+      "uns",
+      "ok",
+      154
+     ],
+     [
+      "obs",
+      "ok",
+      395
+     ],
+     [
+      "gworld",
+      60
+     ]
+    ],
+    "m2/mm_rand": [
+     [
+      "uns",
+      "ok",
+      154
+     ],
+     [
+      "obs",
+      "ok",
+      395
+     ],
+     [
+      "gworld",
+      28
+     ]
+    ],
+    "m2/stats": {
+     "calls": 1186,
+     "filtered": 1186,
+     "replaced": 16,
+     "stop_used": 2,
+     "none_safe": 3,
+     "zone_steps": 168
+    }
+   },
+   "sec": 15.2
+  }
+ },
+ "all_ok": true
+}

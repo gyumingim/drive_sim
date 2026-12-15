@@ -1,0 +1,8 @@
+done 92s
+TF_EXIT 0
+s2 {'reverses_then_stuck': 53, 'fails_after_turn(red)': 25, 'never_reverses(stuck)': 15, 'reverses_then_timeout': 5, 'not_turn_case': 1, 'fails_after_turn(fault)': 1}
+s4 {'fails_after_turn(red)': 49, 'never_reverses(collide)': 27, 'reverses_then_collides': 12, 'ok': 10, 'fails_after_turn(fault)': 1, 'fails_after_turn(timeout)': 1}
+s4i1 {'reverses_then_collides': 29, 'fails_after_turn(red)': 70, 'fails_after_turn(fault)': 1}
+s6i2 {'never_reverses(collide)': 90, 'ok': 4, 'reverses_then_stuck': 6}
+done 162s
+CL_EXIT 0

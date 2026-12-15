@@ -1,0 +1,41 @@
+# cyc15 decisions (written BEFORE any cyc15 training, gate or final result)
+
+## 2026-12-11 04:48 — data H, arms, eval sets, rules
+
+0. **Code x15** = x14 copy (code + small .pt; big data referenced from x8–x13, not copied; g14_* data discarded, not used).
+   - `gen_s.py` env `PERT15=1` (class `Pert15`, clo only) + `CLO_FAR15=1` (clo seeds restricted to the 'far' variant = dead end -> turnaround -> post-turn stop approach).
+     Perturbs the ROLLOUT action only on the post-turnaround stop approach (rerouted == 'turn', turn done, stop not yet made):
+     *late* (p 0.5): plan x1.10–1.35 from d 7–11 m, released once d < max(3.5, v²/4 + 2) m (a 2 m/s² stop still possible) or after 2 s;
+     *over* (p 0.9): creep plan 1.1–2.0 m from d 0.5–3 m (or once nearly stopped within 4 m) until the front is −0.5..+0.6 m past the line (violation only past +1.0), then released;
+     *re-creep* (0–2 more, p 0.6 each): once at rest again with the stop not made, creep to +0.1..0.3 m further (cap +0.7 m).
+     No *fast* approach (cyc14: 19/24 unrecoverable). Labels = fixed expert `wps_fix11` (DUAL11).
+   - `eval15.py`: cyc15 gate/final seed sets (below). Everything else (sim, scoring, expert, controller, model, train_s.py) unchanged.
+
+1. **Data H (new, fresh seeds)**: clo far-variant episodes, DAgger with two drivers:
+   `h15_a` driver s10 (seeds from 69,000,000), `h15_b` driver c14f_s2 (seeds from 69,500,000). Size chosen from the smoke run so that
+   overshoot-correction samples (train_s.py `overshoot_corr_clo` definition, weight>0) ≥ 3,000 in total.
+   **Sanity (before training)**: expert-driven PERT15 run (EXPERT_FIX11=1, seeds 9,990,500–, 100 far eps): among approaches with a perturbation released,
+   ≥ 90 % end with no stop violation. If not: fix the generator first. Smoke (diag only): s10 driver, seeds 9,990,700–.
+
+2. **Arms** (warm start s10, F recipe = run_c14.sh ARM=F: labels wps_fix11, zero_old_stop, lr 2e-4, 1,000 steps, 6 threads, 45-min cap, ≤ 2 at once):
+   - **F** control: c14f_s0 (= s11), c14f_s1, c14f_s2 reused (cyc14 weights); **one new seed F3** (same script, same src_mult).
+   - **H** = F + h15_a, h15_b appended to the recent set (`--recent 8`), seeds 0–4; `--src_mult` tuned on dry runs only so family loss shares match F within ~0.2 pp (`match15.py`).
+   Order: (H0,H1) (H2,F3) (H3,H4). If short of time H4 is dropped (said in RESULT).
+   Share table (loss + sampling, incl. overshoot-correction and creep-label shares) printed and appended below before training.
+
+3. **Eval sets (fresh; grep of x*–x14 scripts found none)**:
+   - GATE (selection): uns held=True 9,800,000–299 + all-way slice (uns held=False, allstop) 9,810,000–099; rot/obs/aly/sch held=True 9,820,000–099; clo held=True 9,820,000–199.
+     Models: s10, s11 (= F0), F1, F2, F3, H0–H4.
+   - FINAL (report only, never selects): uns 970,000–499 + all-way 971,000–099; rot/obs/clo/aly/sch 970,000–199. Models (priority order): s11, adopted, H0–H4, s10, expert, F1–F3.
+   - GENERALISATION (report only): night sets tee/skew/double + unseen yjunc/five (gen_eval11.sh) for s11 (reuse cyc14 json, same code/seeds) and the adopted model.
+   - Paired exact McNemar (same seeds).
+
+4. **Rules** ("post-turn violations" = clo-slice turnaround episodes ending in a stop violation, gate set):
+   - ARM conditions (all must hold, else s11 stays, no checkpoint adopted):
+     (R1) max over H0–H4 of post-turn violations ≤ 5;  (R2) at least 4 of 5 H seeds have ≤ 2 (if H4 dropped: all 4 ≤ 2 and R1);
+     (R3) paired seeds s0–s3: sum of H violations ≤ sum of F violations (F0 = s11 re-run on the gate seeds).
+   - CHECKPOINT conditions (each H checkpoint, vs s11 on the gate set):
+     (C1) post-turn violations ≤ s11 + 1;  (C2) turnaround successes ≥ s11 − 2;  (C3) every family success rate (rot, uns, uns_aw, obs, clo, aly, sch) ≥ s11 − 3 pp;
+     (C4) at-fault sum over all families ≤ s11 + 3.
+   - Among passing H checkpoints the best gate success sum (ties: fewer at-fault) becomes **s12** → `S/drive_sim_x15/data/student_s12.pt`.
+   - F3 is a control, not a candidate. Final seeds are never used for selection.

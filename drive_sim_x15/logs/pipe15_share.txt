@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\a3162\AppData\Local\Temp\claude\b2ff6dea35ed22b8\b0a73375-a577-4a98-9610-8572114f0310\scratchpad\drive_sim_x15\share15.py", line 6, in <module>
+    m = json.load(open('logs/match15_H.json'))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'logs/match15_H.json'
+
+## 2026-12-11 04:57 — share table (dry runs, BEFORE any H training; F3 training already started with the unchanged cyc14 F recipe)
+| arm | train samples | map | rot | uns | obs | clo | aly | sch | turn-around (man) | overshoot_corr_clo draw/loss (n) | overshoot_corr_uns+clo draw/loss (n) | creep_label_uns+clo draw/loss (n) | hold_label_uns+clo draw/loss (n) | stop_done_go draw/loss (n) | h15_a+h15_b draw/loss | c11_d0 draw |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F (target, c14 F src_mult) | 6616812 | 15.7 | 5.2 | 31.5 | 15.8 | 26.8 | 2.7 | 2.3 | 9.7 | 0.0235 / 0.0179 (284) | 0.2345 / 0.1713 (2828) | 0.7129 / 0.52 (8598) | 1.4492 / 1.0571 (17479) | 4.9467 / 4.6181 (120976) | 0 / 0 | 12.707 |
+| H (src_mult rot=0.9469,uns=1.2189,obs=0.9490,clo=0.6122,aly=0.9972,sch=0.9350) | 6775625 | 15.7 | 5.2 | 31.5 | 15.8 | 26.8 | 2.7 | 2.3 | 11.0 | 0.3739 / 0.1605 (5439) | 0.5487 / 0.31 (7983) | 0.7343 / 0.5494 (10683) | 1.7735 / 1.2374 (25802) | 4.9651 / 4.6451 (132407) | 10.916 / 12.225 | 10.534 |
+- matching: 3 dry iterations, max family error 0.0 pp (logs/match15_H.json).

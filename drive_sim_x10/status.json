@@ -1,0 +1,17 @@
+{
+ "started": "2026-12-10 14:44:48",
+ "phase": "done",
+ "step": "final",
+ "note": "cycle 10 done: contacts 0 in all 4 arms (fix effect not shown); c10f_s1, c10c_s1 GATE PASS -> c10c_s1 adopted (s9); RESULT.md written, verified",
+ "eta": "-",
+ "updated": "2026-12-10 17:02:23",
+ "adoption_rule": "gate3 (x9 rules) vs s2_ref10 (x10 code); candidates c10f_s0,c10f_s1,c10c_s0,c10c_s1; adopt GATE PASS with max dev success total, tie -> fewer clo contacts; none -> s2 stays. Night sets only for scen-part passers. Fix-effect claim needs both fix seeds < paired control in final clo contacts. See decisions.md",
+ "adoption_rule_written": "2026-12-10 14:53:30",
+ "gate": {
+  "c10f_s0": "FAIL (clo fault 2)",
+  "c10c_s0": "FAIL (clo fault 4)",
+  "c10f_s1": "PASS",
+  "c10c_s1": "PASS",
+  "adopted": "c10c_s1 (dev total 457 vs 455)"
+ }
+}

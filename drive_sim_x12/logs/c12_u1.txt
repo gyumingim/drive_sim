@@ -1,0 +1,63 @@
+250/400 episodes, 137s
+{
+ "created": "2026-12-10 21:23:23",
+ "code": "drive_sim_x12",
+ "uns_wide12": true,
+ "dual10": false,
+ "dual11": true,
+ "expert_fix11_default": false,
+ "stop_back11": 0.8,
+ "expert_fix10_default": false,
+ "expert_a10": 0.3,
+ "episodes": 400,
+ "seed0": 65000000,
+ "samples": 75332,
+ "policy": "",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.0,
+ "fams": [
+  "uns"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 400,
+   "completed": 0.9075,
+   "collision_car": 0.005,
+   "collision_ped": 0.025,
+   "timeout": 0.0625,
+   "avg_speed": 3.0905
+  }
+ },
+ "samples_by_src": {
+  "1": 75332
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "uns": 400
+ },
+ "near_violators": {},
+ "ambush": {
+  "None": 400
+ },
+ "skipped": [],
+ "seconds": 202.5
+}

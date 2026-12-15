@@ -1,0 +1,10 @@
+rot: 94->94 /100 fault 5->4 
+uns: 227->239 /300 fault 22->10 
+uns_aw: 89->95 /100 fault 7->3 
+obs: 91->92 /100 fault 4->3 
+clo: 199->167 /200 fault 1->1 FAIL
+aly: 99->100 /100 fault 0->0 
+sch: 100->100 /100 fault 0->0 
+A1 pooled at-fault 39->21 (only ref 28, only new 10, p=0.0051) 
+A2 post-turn viol [0, 32] FAIL | A3 turnaround ok [93, 61] FAIL | A5 unseen {'ok': 80, 'ref_ok': 75, 'only_new': 7, 'only_ref': 2, 'p': 0.1797} 
+GATE13 FAIL sum 887

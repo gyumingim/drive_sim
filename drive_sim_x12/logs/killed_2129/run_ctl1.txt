@@ -1,0 +1,2 @@
+[21:27:41] c12c_s1 train (from s10) recent 2 --label_key wps_fix11 --zero_old_stop 1
+[21:29:04] FAILED train c12c_s1

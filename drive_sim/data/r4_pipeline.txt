@@ -1,0 +1,12 @@
+[18:39:09] D0 expert data (procedural)
+[18:48:46] iter0 train
+EVAL {"expert": {"completed": 0.96, "progress": 0.9788, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.5828}, "student": {"completed": 0.96, "progress": 0.9785, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.4461}} 38s
+[19:03:32] DAgger 1 rollouts
+EVAL {"expert": {"completed": 0.96, "progress": 0.9788, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.5828}, "student": {"completed": 0.96, "progress": 0.9785, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.4461}} 53s
+[19:04:15] DAgger 1 rollouts
+[19:10:55] iter1 train
+EVAL {"expert": {"completed": 0.96, "progress": 0.9788, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.5828}, "student": {"completed": 0.97, "progress": 0.9833, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.03, "avg_speed": 3.4486}} 39s
+[19:23:01] DAgger 2 rollouts
+[19:30:14] iter2 train
+EVAL {"expert": {"completed": 0.96, "progress": 0.9788, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.04, "avg_speed": 3.5828}, "student": {"completed": 0.95, "progress": 0.9733, "collision_car": 0.0, "collision_ped": 0.0, "red": 0.0, "off_route": 0.0, "timeout": 0.05, "avg_speed": 3.4237}} 34s
+[19:42:01] PIPELINE DONE

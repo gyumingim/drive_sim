@@ -1,0 +1,7 @@
+[18:58:07] gen11 c11c_s1 (data/c11c_s1.pt)
+EVAL c11c_s1_gen11 {"tee": {"n": 50, "success": 0.86, "coll_fault": 0.0, "timeout": 0.14, "coll_any": 0.0, "vs_r4_fail": [0, 2], "r4_success": 0.9}, "skew": {"n": 50, "success": 1.0, "coll_fault": 0.0
+[19:03:56] gen11 c11f_s1 (data/c11f_s1.pt)
+EVAL c11f_s1_gen11 {"tee": {"n": 50, "success": 0.88, "coll_fault": 0.0, "timeout": 0.12, "coll_any": 0.0, "vs_r4_fail": [0, 1], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.
+[19:09:50] gen11 c11s_s1 (data/c11s_s1.pt)
+EVAL c11s_s1_gen11 {"tee": {"n": 50, "success": 0.9, "coll_fault": 0.0, "timeout": 0.1, "coll_any": 0.0, "vs_r4_fail": [0, 0], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.0,
+[19:15:40] GEN EVAL DONE

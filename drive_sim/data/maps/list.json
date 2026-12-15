@@ -1,0 +1,35 @@
+{
+ "created": "2026-12-09 19:49:47",
+ "maps": [
+  {
+   "name": "tee",
+   "label": "T자 교차로 (3갈래)",
+   "file": "data/maps/tee/index.json"
+  },
+  {
+   "name": "skew",
+   "label": "비스듬한 교차로 (70°/110°)",
+   "file": "data/maps/skew/index.json"
+  },
+  {
+   "name": "narrow",
+   "label": "좁은 차로 3.0 m · 짧은 좌회전 차로 22 m",
+   "file": "data/maps/narrow/index.json"
+  },
+  {
+   "name": "double",
+   "label": "연속 교차로 2개 (120 m 간격, 신호 독립)",
+   "file": "data/maps/double/index.json"
+  },
+  {
+   "name": "curve",
+   "label": "굽은 진입로 뒤 교차로",
+   "file": "data/maps/curve/index.json"
+  },
+  {
+   "name": "pers",
+   "label": "성격 많은 시험 (4갈래, 위험 상황 90%)",
+   "file": "data/maps/pers/index.json"
+  }
+ ]
+}

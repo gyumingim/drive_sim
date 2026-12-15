@@ -1,0 +1,8 @@
+   label key wps for ../drive_sim/data/r4_d0.npz
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d1.npz
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d2.npz
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim_x/data/s1_d0.npz
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884

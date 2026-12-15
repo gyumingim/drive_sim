@@ -1,0 +1,23 @@
+[04:52:54] gate s11 procs 3
+[05:11:02] gate s11 exit 0: "timeout": 4, "off": 0}, "obs": {"n": 100, "ok": 90, "fault": 5, "unavoid": 0, "red": 0, "timeout": 5, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1086s 
+[05:11:03] gate c14f_s1 procs 3
+[05:28:31] gate c14f_s1 exit 0: "timeout": 4, "off": 1}, "obs": {"n": 100, "ok": 86, "fault": 7, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1047s 
+[05:28:31] gate c15h_s0 procs 3
+[05:46:02] gate c15h_s0 exit 0: timeout": 4, "off": 1}, "obs": {"n": 100, "ok": 84, "fault": 4, "unavoid": 0, "red": 0, "timeout": 12, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1050s 
+[05:46:03] gate c15h_s2 procs 3
+[06:00:59] gate c15h_s2 exit 0:  "timeout": 4, "off": 0}, "obs": {"n": 100, "ok": 88, "fault": 4, "unavoid": 0, "red": 0, "timeout": 8, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 896s 
+[06:01:00] gate c15h_s3 procs 3
+[06:19:59] gate c15h_s3 exit 0: "timeout": 4, "off": 0}, "obs": {"n": 100, "ok": 89, "fault": 4, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1137s 
+[06:19:59] gate decision
+[06:19:59] 100 (0) | 100 (0) | 104/105 | 0 | 21 | 917 | ok | ok | ok | ok | PASS |
+| c15h_s4 | 87 (7) | 251 (10) | 93 (5) | 89 (4) | 200 (0) | 100 (0) | 100 (0) | 105/105 | 0 | 26 | 920 | ok | ok | ok | ok | PASS |
+
+Arm: R1 max H viol 0 <= 5: ok ; R2 H seeds with viol <= 2: 5/5: ok ; R3 paired s[0, 1, 2, 3]: H 0 <= F 48: ok -> ARM PASS
+passing checkpoints: ['c15h_s1', 'c15h_s3', 'c15h_s4'] -> adopt: c15h_s4
+
+[06:20:00] final c15h_s2 procs 3
+[06:49:43] final c15h_s2 exit 0: timeout": 3, "off": 3}, "obs": {"n": 200, "ok": 187, "fault": 7, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1781s 
+[06:49:43] final c14f_s2 procs 3
+[07:11:59] final c14f_s2 exit 0: imeout": 5, "off": 1}, "obs": {"n": 200, "ok": 180, "fault": 9, "unavoid": 0, "red": 0, "timeout": 11, "off": 0}, "aly": {"n": 200, "ok": 194, "fault": 0, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1335s 
+[07:11:59] queue empty
+[07:11:59] WORKER DONE

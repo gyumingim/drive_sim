@@ -1,0 +1,5 @@
+[03:41:15] w2 final c14f_s0 (procs 3)
+[04:12:44] w2 final c14f_s0 done
+[04:12:46] w2 final c14g_s1 (procs 3)
+[04:40:21] w2 final c14g_s1 done
+[04:40:21] W2 FINAL PIPE DONE

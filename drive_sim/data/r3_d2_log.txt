@@ -1,0 +1,35 @@
+200/1500 episodes, 62s
+400/1500 episodes, 123s
+600/1500 episodes, 185s
+800/1500 episodes, 250s
+1000/1500 episodes, 307s
+1200/1500 episodes, 369s
+1400/1500 episodes, 431s
+{
+ "created": "2026-12-09 17:59:19",
+ "args": {
+  "episodes": 1500,
+  "seed0": 7000,
+  "dart": 1,
+  "every": 2,
+  "out": "data/r3_d2.npz",
+  "procs": 8,
+  "levels": "0,0.5,1.0",
+  "view": "90,24,60,1",
+  "policy": "data/student_r3_iter1.pt",
+  "deadzone": 0.5
+ },
+ "samples": 237441,
+ "expert_metrics_with_dart_noise": {
+  "collision_car": 0.011333333333333334,
+  "collision_ped": 0.0,
+  "red": 0.004666666666666667,
+  "off_route": 0.0006666666666666666,
+  "completed": 0.9506666666666667,
+  "progress": 0.977414567815038,
+  "steps": 316.12533333333334,
+  "avg_speed": 3.2346016268185473,
+  "timeout": 0.037333333333333336
+ },
+ "seconds": 466.7
+}

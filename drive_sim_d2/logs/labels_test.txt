@@ -1,0 +1,2 @@
+{"created": "2026-12-13 22:45:13", "code": "drive_sim_d2/d2_labels.py", "input": "drive_sim_r2/data/r2o_d0.npz", "input_size": 135448696, "input_mtime": 1796965857, "every": 2, "dt": 0.2, "dt_check_median_disp_over_vdt": 1.0003513097763062, "KF": 6, "NH": 8, "R_KEEP": 40.0, "n": 57368, "agents": 66396, "links": 462004, "episodes": 400, "agents_per_sample": 1.1573699623483475, "seconds": 6.1}
+LABELS DONE 1

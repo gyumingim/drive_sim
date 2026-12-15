@@ -1,0 +1,4 @@
+base pred_w 0.0 {}
+p pred_w 0.05 {}
+mc pred_w 0.0 {"rot/other": -1.0, "uns/other": -5.0, "uns/mine": 3.0, "uns/cf": 2.0, "rot/mine": 1.0}
+all pred_w 0.05 {"rot/other": -2.0, "uns/other": -10.0, "obs/other": -1.0, "uns/mine": 3.0, "uns/cf": 2.0, "rot/mine": 1.0, "uns/pers": 3.0, "rot/pers": 1.0, "uns/dis": 2.0, "obs/dis": 1.0}

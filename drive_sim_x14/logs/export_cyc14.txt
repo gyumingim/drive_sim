@@ -1,0 +1,4 @@
+clo {'F': ['ok', 'ok', 'red', 'ok', 'ok', 'ok', 'ok', 'ok'], 'G': ['ok', 'red', 'red', 'red', 'red', 'ok', 'ok', 'ok'], 'B': ['red', 'red', 'red', 'red', 'red', 'red', 'ok', 'ok'], 's10': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+uns_aw {'F': ['ok', 'ok', 'ok', 'fault', 'fault', 'ok', 'ok', 'ok'], 'G': ['fault', 'ok', 'ok', 'fault', 'ok', 'ok', 'ok', 'ok'], 'B': ['ok', 'red', 'red', 'ok', 'fault', 'ok', 'ok', 'ok'], 's10': ['unavoid', 'red', 'ok', 'fault', 'ok', 'fault', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rerun mismatches vs final json: {'clo:F': [], 'clo:G': [], 'clo:B': [], 'clo:s10': [], 'uns_aw:F': [], 'uns_aw:G': [], 'uns_aw:B': [], 'uns_aw:s10': []}
+exported 16

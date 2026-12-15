@@ -1,0 +1,43 @@
+{
+ "created": "2026-12-09 22:52:00",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,data/s1_d0.npz,data/s1_d1.npz",
+  "out": "data/student_s1_iter1.pt",
+  "init": "data/student_s1_iter0.pt",
+  "epochs": 3,
+  "minutes": 15.0,
+  "bs": 512,
+  "lr": 0.0005,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 3.0,
+  "threads": 8,
+  "max_steps": 2000
+ },
+ "init": {
+  "full": "data/student_s1_iter0.pt"
+ },
+ "n_train": 1753715,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.25349449779838323,
+   "val_ade": 0.35171177983283997,
+   "val_fde": 0.6546493172645569,
+   "val_ade_by_src": {
+    "map": 0.233,
+    "rot": 0.554,
+    "uns": 0.66,
+    "obs": 0.965,
+    "clo": 0.337,
+    "aly": 0.948,
+    "sch": 0.299
+   },
+   "val_ade_man": 0.689,
+   "minutes": 11.48,
+   "steps": 2000
+  }
+ ],
+ "train_minutes": 11.48
+}

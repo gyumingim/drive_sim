@@ -1,0 +1,67 @@
+{
+ "created": "2026-12-10 04:38:41",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,../drive_sim_x5/data/s4_d0.npz,../drive_sim_x5/data/s4_d1.npz,../drive_sim_x5/data/s4_d2.npz,../drive_sim_x6/data/s5_d1.npz,data/s6_d1.npz,data/s6_d2.npz,data/s6_d3.npz,data/s6_d0.npz",
+  "out": "data/student_s6_iter3.pt",
+  "init": "data/student_s6_iter2.pt",
+  "epochs": 3,
+  "minutes": 12.0,
+  "bs": 512,
+  "lr": 0.0004,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 8.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "dry": 0,
+  "drop_ambig": 1,
+  "man_cap": 60,
+  "stop_weight": 1.0,
+  "w_cap": 8.0,
+  "max_clo_share": 40.0,
+  "min_uns_share": 10.0,
+  "drop_old_man": 99,
+  "recent": 2,
+  "recent_frac": 0.5,
+  "threads": 8,
+  "max_steps": 1500
+ },
+ "init": {
+  "full": "data/student_s6_iter2.pt"
+ },
+ "n_train": 5209239,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.28425286332766214,
+   "val_ade": 0.4668632745742798,
+   "val_fde": 0.8688331842422485,
+   "val_ade_by_src": {
+    "map": 0.245,
+    "rot": 0.916,
+    "uns": 0.479,
+    "obs": 0.55,
+    "clo": 0.537,
+    "aly": 0.863,
+    "sch": 0.249
+   },
+   "val_ade_man": 1.459,
+   "minutes": 9.71,
+   "steps": 1500
+  }
+ ],
+ "new_passes": 1.31,
+ "loss_share": {
+  "map": 20.8,
+  "rot": 7.7,
+  "uns": 29.4,
+  "obs": 24.9,
+  "clo": 9.6,
+  "aly": 3.9,
+  "sch": 3.7,
+  "turn-around (man)": 0.0
+ },
+ "train_minutes": 9.71
+}

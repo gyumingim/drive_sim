@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도로 모양과 교통 상황 — drive_sim</title>
+<style>
+  :root { color-scheme: light dark;
+    --fg:#1d1d1f; --mut:#6a6a70; --bg:#f7f7f4; --card:#fff; --line:#e2e2dd; --acc:#2f6fe4; --warn:#c2410c; --ok:#15803d;
+    --road:#b9bcc2; --ego:#2f6fe4; --st:#d97706; --wall:#8b8f97; --cw:#fff; }
+  @media (prefers-color-scheme: dark) { :root {
+    --fg:#ececee; --mut:#9a9aa2; --bg:#141416; --card:#1d1d20; --line:#2d2d32; --acc:#78a3ff; --warn:#fb923c; --ok:#4ade80;
+    --road:#4a4d55; --ego:#78a3ff; --st:#f59e0b; --wall:#6b6f78; --cw:#d8d8d8; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15.5px/1.6 system-ui, "Malgun Gothic", sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:1080px; margin:0 auto; padding:28px 18px 70px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  .sub { color:var(--mut); margin:0 0 22px; font-size:14px; }
+  h2 { font-size:19px; margin:38px 0 10px; }
+  .lead { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--warn); border-radius:10px; padding:14px 18px; }
+  .lead p { margin:6px 0; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; font-size:14px; }
+  th, td { padding:9px 10px; text-align:left; border-top:1px solid var(--line); vertical-align:top; }
+  th { background:color-mix(in srgb, var(--fg) 5%, transparent); font-weight:600; border-top:none; white-space:nowrap; }
+  td.n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .bad { color:var(--warn); font-weight:600; }
+  .tbl { overflow-x:auto; }
+  .fam { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:16px 0; }
+  .fam h3 { margin:0 0 2px; font-size:17px; }
+  .fam .meta { color:var(--mut); font-size:13.5px; margin-bottom:8px; }
+  .fam ul { margin:6px 0 10px; padding-left:20px; }
+  .fam li { margin:2px 0; }
+  .maps { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:10px; margin-top:8px; }
+  figure { margin:0; border:1px solid var(--line); border-radius:8px; padding:6px; background:color-mix(in srgb, var(--fg) 2%, var(--card)); }
+  figure svg { width:100%; height:auto; display:block; aspect-ratio:1; }
+  figcaption { font-size:12px; color:var(--mut); margin-top:4px; line-height:1.35; }
+  .tag { display:inline-block; font-size:11.5px; padding:1px 7px; border-radius:99px; border:1px solid var(--line); margin-right:4px; }
+  .tag.held { border-color:var(--warn); color:var(--warn); }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--mut); margin:6px 0 0; }
+  .sw { display:inline-block; width:22px; height:6px; border-radius:3px; vertical-align:middle; margin-right:5px; }
+  .anims { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px; margin-top:10px; }
+  .anim { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px; }
+  .anim canvas { width:100%; aspect-ratio:1; display:block; border-radius:6px; background:color-mix(in srgb, var(--fg) 3%, var(--card)); }
+  .anim .t { font-size:13.5px; font-weight:600; margin:6px 2px 0; }
+  .anim .d { font-size:12px; color:var(--mut); margin:1px 2px 0; }
+  .foot { color:var(--mut); font-size:13px; margin-top:34px; }
+  a { color:var(--acc); }
+</style>
+</head>
+<body>
+<main>
+  <h1>도로 모양과 교통 상황</h1>
+  <p class="sub">공식 모델 r2를 학습시킨 코드(drive_sim_d1/r2code) 기준 · 지도 그림은 그 코드로 직접 만든 실제 배치 · <span id="made"></span></p>
+
+  <div class="lead">
+    <p><b>결론:</b> 과실이 가장 많이 나는 "처음 보는 도로" 시험은 <b>신호등 있는</b> Y자·5갈래 교차로입니다.
+      그런데 학습 자료에는 Y자·5갈래가 <b>신호 없는</b> 형태로만 있고, 신호 교차로는 3·4갈래만 있습니다.</p>
+    <p>즉 "신호등 + 갈래가 3·4개가 아닌 교차로" 조합을 학생은 한 번도 못 봤습니다. r2 과실 81건 중 37건(45%)이 여기서 납니다.</p>
+  </div>
+
+  <h2>한눈에 보기</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>구분</th><th>도로 모양</th><th>교통·사건</th><th>학습 비중</th><th>시험 판 수</th><th>r2 성공</th><th>r2 과실</th></tr></thead>
+    <tbody>
+      <tr><td>회전교차로</td><td>4·5·6갈래, 안쪽 반지름 14–19 또는 25–32 m, 2차로</td><td>회전 차량 흐름, 양보 표지</td><td class="n">7%</td><td class="n">500</td><td class="n">91.9%</td><td class="n">15.7</td></tr>
+      <tr><td>무신호 교차로</td><td>3·4갈래, 비틀림 ±10°, 건물로 시야 가림</td><td>4방향 일시정지 40% / 부도로 일시정지 60%, 무례한 운전자 섞임, 보행자 0–0.05/s</td><td class="n">32%</td><td class="n">1,050</td><td class="n">93.3%</td><td class="n">19.7</td></tr>
+      <tr><td>　└ 무신호 Y·5갈래</td><td>Y자(가지 100–145°), 5갈래(대각선 28–62°)</td><td>위와 같음 (무신호)</td><td class="n">(무신호에 포함)</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+      <tr><td>장애물 회피</td><td>직선 또는 곡선 2차로, 차로폭 2.9–3.8 m</td><td>주차차·이중주차·고장차·공사구간, 맞은편 차량</td><td class="n">7.5%</td><td class="n">600</td><td class="n">94.0%</td><td class="n">0.3</td></tr>
+      <tr><td>도로 통제</td><td>굽은 길 끝 막다른 길</td><td>후진 방향 전환, 맞은편 차량</td><td class="n">25%</td><td class="n">600</td><td class="n">100%</td><td class="n">0</td></tr>
+      <tr><td>골목</td><td>폭 4.8–6.2 m, 양옆 건물, 틈새 다수</td><td>사각지대에서 차·사람 튀어나옴</td><td class="n">4%</td><td class="n">500</td><td class="n">98.5%</td><td class="n">6.7</td></tr>
+      <tr><td>어린이 보호구역</td><td>2차로 직선, 30 km/h 구간</td><td>주차차 뒤에서 어린이 튀어나옴</td><td class="n">3.5%</td><td class="n">500</td><td class="n">100%</td><td class="n">0</td></tr>
+      <tr><td>신호 교차로</td><td>학습: 4갈래·T자·비스듬한·굽은 진입·연속 2개 (무작위 치수·회전)</td><td>2현시 신호, 차량 0.03–0.09/s, 보행자 0.02–0.10/s, 무단횡단 45%</td><td class="n">21%</td><td class="n">500</td><td class="n">97.2%</td><td class="n">2.0</td></tr>
+      <tr><td><b>처음 보는 도로</b></td><td><b>신호 있는 Y자(120°)·5갈래(대각선 45°)</b> — 학습에 없음</td><td>신호 교차로와 같음</td><td class="n bad">0%</td><td class="n">500</td><td class="n">90.4%</td><td class="n bad">36.7</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub" style="margin-top:8px">시험 = EVAL-R2 (5,400판, 설정 해시 26f57749). 성공·과실은 r2 3시드 평균. 학습 비중 = r2 자료의 묶음별 뽑힘 몫(shares_base.json). 무신호 비중에 Y·5갈래가 섞여 있어 따로 나누지 못함.</p>
+
+  <h2>교통 상황 (움직이는 그림)</h2>
+  <p class="sub" style="margin:0 0 6px">선생님(정답 운전자)이 실제로 운전한 장면입니다. 카메라는 내 차를 따라가고, 화면은 약 90 m 범위입니다. 각 장면은 계속 반복됩니다.</p>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--ego)"></span>내 차</span>
+    <span><span class="sw" style="background:#6b7280"></span>다른 차</span>
+    <span><span class="sw" style="background:#e11d48"></span>보행자·어린이</span>
+    <span><span class="sw" style="background:var(--st)"></span>장애물·표지</span>
+  </div>
+  <div class="anims" id="anims"></div>
+
+  <h2>가족별 실제 지도</h2>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--road)"></span>차가 다니는 경로</span>
+    <span><span class="sw" style="background:var(--ego)"></span>내 차(자차) 경로</span>
+    <span><span class="sw" style="background:var(--st)"></span>장애물·표지</span>
+    <span><span class="sw" style="background:var(--wall)"></span>건물·벽</span>
+    <span><span class="tag held">시험 고정</span>학습에 안 쓰는 고정 치수 (held-out)</span>
+  </div>
+  <div id="fams"></div>
+
+  <p class="foot">만든 것: <code>roadbook/export_maps.py</code> → <code>roadbook/maps.json</code> → 이 페이지. 숫자 출처: <code>drive_sim_d1/logs/table_b2.md</code>, 각 <code>eval_*_evalr2.txt</code>, <code>sets_e1.py</code>, <code>evalr1.py</code>.
+    · <a href="../">← 처음 화면</a></p>
+</main>
+<script>
+const FAMS = [
+  ['rot', '회전교차로', ['갈래 수 4·5·6 (20/40/40%)', '안쪽 반지름 14–19 m 또는 25–32 m, 차로폭 3.4–3.8 m, 2차로', '시험 고정판: 6갈래 · 반지름 21.5 m (학습 범위 사이 값)'], ['회전 중인 차량 흐름 (밀도 0.05–0.11)', '양보 표지, 잘못된 차로에서 출발하는 판 섞임']],
+  ['uns', '무신호 교차로', ['3갈래 30% / 4갈래 70%, 비틀림 ±10°, 정지선 후퇴 3.2–7 m', '모서리 건물로 시야 가림', '시험 고정판: 차로폭 3.1 m · 비틀림 18°'], ['4방향 일시정지 40% / 부도로 일시정지 60%', '차량 밀도 0.03–0.07, 보행자 0–0.05/s, 무례한 운전자 섞임', '내 차 이동: 직진·좌회전·우회전']],
+  ['uny', '무신호 Y·5갈래 (학습 전용)', ['Y자: 가지 각도 100–145° (정확히 120° 대칭은 일부러 뺌)', '5갈래: 4갈래 + 대각선 28–62° (45° 근처는 일부러 뺌)', '<b>신호등 없음</b> — 시험의 Y·5갈래와 다름'], ['4방향 일시정지 50% / 부도로 일시정지 50%']],
+  ['obs', '장애물 회피', ['230 m 2차로, 직선 40% / 곡선(반지름 100–600 m) 60%', '차로폭 2.9–3.8 m'], ['장애물: 주차차 30% · 이중주차 20% · 고장차 20% · 공사구간 30% (길이 8–34 m)', '맞은편 차량 (밀도 0.04–0.12) — 틈을 봐서 넘어가야 함']],
+  ['clo', '도로 통제 (막다른 길)', ['굽은 길(45–65° 또는 85–100°) 뒤 통제 구간', '갓길·연석·벽'], ['후진으로 방향 전환해서 돌아 나와야 함', '맞은편 차량 (0.03–0.07)']],
+  ['aly', '골목', ['폭 4.8–6.2 m, 양옆 건물(깊이 6–10 m), 틈새 다수'], ['사각지대에서 사람(1.2–2.2 m/s)·차 튀어나옴, 다른 차량 없음']],
+  ['sch', '어린이 보호구역', ['2차로 직선, 30 km/h 구간 100 m 정도', '길가 주차차'], ['주차차 뒤에서 어린이(1.5–2.8 m/s) 튀어나옴', '맞은편 차량 (0.03–0.08)']],
+  ['sig_train', '신호 교차로 — 학습에 쓰는 무작위 지도', ['4갈래 28% · T자 20% · 비스듬한 20% · 굽은 진입 16% · 연속 2개 16%', '차로폭 3.2–3.9 m, 좌회전 차로 28–50 m, 무작위 회전'], ['2현시 신호, 차량 0.03–0.09/s, 보행자 0.02–0.10/s', '무단횡단 보행자 45% 판']],
+  ['sig_eval', '신호 교차로 — 시험 고정 지도', ['T자 · 비스듬한(70°/110°) · 좁은 차로(3.0 m) · 연속 2개(120 m) · 굽은 진입(40°)'], ['학습 지도와 같은 교통 규칙']],
+  ['unseen_eval', '처음 보는 도로 — 시험 전용 (과실 최다)', ['<b>신호 있는 Y자</b>: 가지 120° 간격, 직진 없음 (모든 이동이 좌·우회전)', '<b>신호 있는 5갈래</b>: 4갈래 + 45° 대각선, 큰 교차로(H 14 m)'], ['학습 신호 교차로와 같은 교통 규칙', '학습엔 이런 신호 교차로가 0판']],
+];
+const KIND_COL = { wall:'var(--wall)', curb:'var(--wall)', car:'var(--st)', cone:'var(--st)', barrier:'var(--st)', stop:'#dc2626', yield:'#dc2626', limit:'#7c3aed', school:'#7c3aed' };
+
+function svgMap(m) {
+  const P = [];
+  m.routes.forEach(r => r.pts.forEach(p => P.push(p)));
+  m.statics.forEach(s => P.push(s.p));
+  if (!P.length) return '<svg viewBox="0 0 10 10"></svg>';
+  let x0 = Math.min(...P.map(p => p[0])), x1 = Math.max(...P.map(p => p[0]));
+  let y0 = Math.min(...P.map(p => p[1])), y1 = Math.max(...P.map(p => p[1]));
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, half = Math.max(x1 - x0, y1 - y0) / 2 + 6;
+  const vb = `${(cx - half).toFixed(1)} ${(-cy - half).toFixed(1)} ${(2 * half).toFixed(1)} ${(2 * half).toFixed(1)}`;
+  const k = half / 100;  // stroke scale
+  const line = (pts) => pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + (-p[1])).join('');
+  let s = `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">`;
+  m.routes.filter(r => !r.ego).forEach(r => { s += `<path d="${line(r.pts)}" fill="none" stroke="var(--road)" stroke-width="${3.2}" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>`; });
+  m.crosswalks.forEach(c => {
+    const nx = -c.along[1], ny = c.along[0];
+    for (let t = -c.half; t <= c.half; t += 1.2) {
+      const px = c.c[0] + nx * t, py = c.c[1] + ny * t;
+      s += `<line x1="${px - c.along[0] * 1.5}" y1="${-(py - c.along[1] * 1.5)}" x2="${px + c.along[0] * 1.5}" y2="${-(py + c.along[1] * 1.5)}" stroke="var(--cw)" stroke-width=".55" opacity=".9"/>`;
+    }
+  });
+  m.statics.forEach(o => {
+    const col = KIND_COL[o.kind] || 'var(--st)';
+    const L = Math.max(o.L, 0.8), W = Math.max(o.W, 0.8);
+    const deg = -o.yaw * 180 / Math.PI;
+    s += `<rect x="${-L / 2}" y="${-W / 2}" width="${L}" height="${W}" fill="${col}" opacity="${o.kind === 'wall' || o.kind === 'curb' ? .55 : .95}" transform="translate(${o.p[0]} ${-o.p[1]}) rotate(${deg})"/>`;
+  });
+  m.routes.filter(r => r.ego).forEach(r => {
+    s += `<path d="${line(r.pts)}" fill="none" stroke="var(--ego)" stroke-width="${Math.max(1.6, 1.2 * k)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const a = r.pts[0]; s += `<circle cx="${a[0]}" cy="${-a[1]}" r="${Math.max(2.2, 2 * k)}" fill="var(--ego)"/>`;
+  });
+  return s + '</svg>';
+}
+
+function caption(m) {
+  const bits = [];
+  if (m.name) bits.push(m.label || m.name);
+  else if (m.label) bits.push(m.label);
+  const p = m.params || {};
+  const pick = ['n', 'legs', 'kind', 'ctrl', 'variant', 'Ri', 'lw', 'width', 'skew', 'zone_len'];
+  const kv = pick.filter(k => k in p).map(k => `${k} ${p[k]}`);
+  if (kv.length) bits.push(kv.join(' · '));
+  if (!m.name && m.tags && m.tags.length && !m.params?.n) bits.push(m.tags.slice(1, 3).join(' · '));
+  return (m.held ? '<span class="tag held">시험 고정</span>' : '<span class="tag">학습 범위</span>') + bits.filter(Boolean).join('<br>');
+}
+
+const CLIP_TITLE = { rot:'회전교차로', uns:'무신호 교차로', uny:'무신호 Y·5갈래', obs:'장애물 회피', clo:'도로 통제 (막다른 길)', aly:'골목', sch:'어린이 보호구역', sig_train:'신호 교차로 (학습)', unseen_eval:'처음 보는 도로 (시험 전용)' };
+const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function drawClip(cv, c, k) {
+  const ctx = cv.getContext('2d'), S = cv.width, f = c.frames[k], VIEW = 90, sc = S / VIEW;
+  const cx = f.e[0], cy = f.e[1];
+  const X = x => (x - cx) * sc + S / 2, Y = y => -(y - cy) * sc + S / 2;
+  ctx.clearRect(0, 0, S, S);
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = css('--road'); ctx.lineWidth = 3.4 * sc; ctx.globalAlpha = .7;
+  c.routes.forEach(r => { ctx.beginPath(); r.forEach((p, i) => i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1]))); ctx.stroke(); });
+  ctx.globalAlpha = .35; ctx.strokeStyle = css('--ego'); ctx.lineWidth = 1.2 * sc;
+  ctx.beginPath(); c.ego.forEach((p, i) => i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1]))); ctx.stroke();
+  ctx.globalAlpha = 1;
+  const box = (x, y, yaw, L, W, col, a = 1) => { ctx.save(); ctx.translate(X(x), Y(y)); ctx.rotate(-yaw); ctx.globalAlpha = a; ctx.fillStyle = col; ctx.fillRect(-L * sc / 2, -W * sc / 2, L * sc, W * sc); ctx.restore(); };
+  const colOf = k => { const v = KIND_COL[k] || 'var(--st)'; return v.startsWith('var(') ? css(v.slice(4, -1)) : v; };
+  c.statics.forEach(o => box(o.p[0], o.p[1], o.yaw, Math.max(o.L, .8), Math.max(o.W, .8), colOf(o.k), (o.k === 'wall' || o.k === 'curb') ? .5 : .95));
+  f.c.forEach(a => box(a[0], a[1], a[2], 4.6, 1.9, '#6b7280'));
+  ctx.fillStyle = '#e11d48'; f.p.forEach(p => { ctx.beginPath(); ctx.arc(X(p[0]), Y(p[1]), Math.max(2.5, .55 * sc), 0, 7); ctx.fill(); });
+  box(f.e[0], f.e[1], f.e[2], 4.6, 1.9, css('--ego'));
+  ctx.fillStyle = css('--mut'); ctx.font = `${Math.round(S / 22)}px system-ui`;
+  ctx.fillText(`${(k * c.dt).toFixed(1)} s · ${(f.e[3] * 3.6).toFixed(0)} km/h`, 8, S - 10);
+}
+fetch('anim.json').then(r => r.json()).then(d => {
+  const box = document.getElementById('anims');
+  const clips = d.clips.filter(c => c.ev && c.ev.completed);
+  const live = [];
+  clips.forEach(c => {
+    const el = document.createElement('div'); el.className = 'anim';
+    el.innerHTML = `<canvas width="480" height="480"></canvas><div class="t">${CLIP_TITLE[c.fam] || c.fam}</div><div class="d">${c.label}${c.tags && c.tags.length ? ' · ' + c.tags.slice(1, 3).join(' · ') : ''} · ${(c.frames.length * c.dt).toFixed(0)}초</div>`;
+    box.appendChild(el); live.push({ cv: el.querySelector('canvas'), c, k: 0 });
+  });
+  let last = 0;
+  function tick(ts) {
+    if (ts - last > 150) { last = ts; live.forEach(o => { drawClip(o.cv, o.c, o.k); o.k = (o.k + 1) % o.c.frames.length; }); }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}).catch(e => { document.getElementById('anims').textContent = '장면 자료(anim.json)를 못 읽었습니다: ' + e; });
+
+fetch('maps.json').then(r => r.json()).then(d => {
+  document.getElementById('made').textContent = '지도 내보낸 시각 ' + d.made;
+  const box = document.getElementById('fams');
+  FAMS.forEach(([key, title, road, traffic]) => {
+    const rows = (d.fams[key] || []).filter(m => !m.error);
+    const div = document.createElement('section'); div.className = 'fam';
+    div.innerHTML = `<h3>${title}</h3><div class="meta">${rows.length}개 예시</div>
+      <ul>${road.map(x => `<li>${x}</li>`).join('')}${traffic.map(x => `<li>${x}</li>`).join('')}</ul>
+      <div class="maps">${rows.map(m => `<figure>${svgMap(m)}<figcaption>${caption(m)}</figcaption></figure>`).join('')}</div>`;
+    box.appendChild(div);
+  });
+}).catch(e => { document.getElementById('fams').textContent = '지도 자료(maps.json)를 못 읽었습니다: ' + e; });
+</script>
+</body>
+</html>

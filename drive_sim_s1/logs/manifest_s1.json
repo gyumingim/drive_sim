@@ -1,0 +1,74 @@
+{
+ "created": "2026-12-14 22:05:58",
+ "arm": "s1",
+ "files": [
+  {
+   "file": "drive_sim_d1/data/d1_map_e.npz",
+   "tag": ""
+  },
+  {
+   "file": "drive_sim_d1/data/d1_map_d.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1_scen_e.npz",
+   "tag": ""
+  },
+  {
+   "file": "drive_sim_d1/data/d1_scen_d.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1_uns_aw.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1_uns_wide.npz",
+   "tag": ""
+  },
+  {
+   "file": "drive_sim_d1/data/d1_h15.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1_obs_d.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_A_scen.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_A_map.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_B_scen.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_d1/data/d1b2_B_map.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_e.npz",
+   "tag": ""
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_d.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_a.npz",
+   "tag": "dag"
+  },
+  {
+   "file": "drive_sim_s1/data/s1_map_b.npz",
+   "tag": "dag"
+  }
+ ],
+ "inputs": [
+  "../drive_sim_d1/logs/manifest_b2.json (created 2026-12-14 11:34:26)"
+ ],
+ "note": "S1: BASE2 files unchanged + signalised Y / 5-way procedural map episodes (bucket map/other)"
+}

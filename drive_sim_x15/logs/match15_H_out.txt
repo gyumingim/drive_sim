@@ -1,0 +1,4 @@
+0 rot=0.9265,uns=1.0962,obs=0.9018,clo=1.1460,aly=0.9619,sch=0.9083 {'map': 13.7, 'rot': 4.5, 'uns': 24.8, 'obs': 13.1, 'clo': 39.7, 'aly': 2.3, 'sch': 1.9, 'turn-around (man)': 15.4} maxerr 12.900000000000002
+1 rot=0.9342,uns=1.2150,obs=0.9491,clo=0.6751,aly=0.9853,sch=0.9595 {'map': 15.3, 'rot': 5.0, 'uns': 30.6, 'obs': 15.4, 'clo': 28.8, 'aly': 2.6, 'sch': 2.3, 'turn-around (man)': 11.8} maxerr 2.0
+2 rot=0.9469,uns=1.2189,obs=0.9490,clo=0.6122,aly=0.9972,sch=0.9350 {'map': 15.7, 'rot': 5.2, 'uns': 31.5, 'obs': 15.8, 'clo': 26.8, 'aly': 2.7, 'sch': 2.3, 'turn-around (man)': 11.0} maxerr 0.0
+CHOSEN rot=0.9469,uns=1.2189,obs=0.9490,clo=0.6122,aly=0.9972,sch=0.9350

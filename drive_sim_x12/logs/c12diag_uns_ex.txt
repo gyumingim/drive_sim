@@ -1,0 +1,22 @@
+{
+ "created": "2026-12-10 21:19:45",
+ "code": "drive_sim_x12",
+ "fam": "uns",
+ "name": "ex",
+ "ckpt": "",
+ "held": true,
+ "seed0": 72000000,
+ "n": 500,
+ "outcomes": {
+  "ok": 424,
+  "timeout": 47,
+  "unavoid": 28,
+  "fault": 1
+ },
+ "n_fault_car": 1,
+ "classes": {
+  "other": 1
+ },
+ "takeover": {},
+ "seconds": 120.3
+}

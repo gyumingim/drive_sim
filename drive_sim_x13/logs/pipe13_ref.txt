@@ -1,0 +1,10 @@
+[23:42:35] gate eval s10 done
+EVAL13 s10 gate {"clo": {"n": 200, "ok": 199, "fault": 1, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 94, "turnaround_ok": 93, "postturn_viol": 0, "postturn_car_coll": 1, "postturn_car_fault": 1}, "uns_aw": {"n": 100, "ok": 89, "fault": 7, "unavoid": 1, "red": 3, "timeout": 0, "o
+[23:42:35] gen11 s10 (data/student_s10.pt)
+EVAL s10_gen11 {"tee": {"n": 50, "success": 0.88, "coll_fault": 0.0, "timeout": 0.12, "coll_any": 0.0, "vs_r4_fail": [0, 1], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.02, 
+[23:46:19] GEN EVAL DONE
+[23:46:19] gen s10 done
+[00:07:02] final s10 done
+[00:20:27] final expert done
+[00:41:42] final s9 done
+[00:41:42] REF PIPE DONE

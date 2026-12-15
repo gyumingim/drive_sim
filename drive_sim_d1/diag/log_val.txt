@@ -1,0 +1,4 @@
+loaded drive_sim_d1/data/d1_scen_e.npz []: 1214829 -> 1214681, 6s
+loaded drive_sim_d1/data/d1_scen_d.npz [dag]: 753733 -> 752856, 10s
+loaded drive_sim_d1/data/d1_map_e.npz []: 462309 -> 462309, 12s
+val done 158 s

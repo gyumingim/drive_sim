@@ -1,0 +1,6 @@
+{
+ "phase": "ALL_DONE",
+ "updated": "2026-12-11T12:57:55",
+ "verdict": "r1 8k FAIL; r1b 32k FAIL (D1 obs -5.9pp); s12 kept",
+ "resume_cmd": "cd S/drive_sim_r1 && bash pipe_train_gpu.sh; bash pipe_post.sh; bash pipe_train_r1b.sh; bash pipe_post_r1b.sh"
+}

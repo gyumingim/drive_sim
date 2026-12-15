@@ -1,0 +1,66 @@
+[09:53:20] s7s0 iter0 train (from s2)
+start x man cap 8.0: 70692 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14904 of 64804 weighted man samples
+total weight cap 6.0: 4817 samples capped
+phase counts (weight>0) {"cruise": 4512449, "stop_hold": 80562, "stop_done_go": 49594, "lane_borrow": 172261, "turn_approach": 83864, "turn_reverse": 14872, "turn_forward": 30609, "turn_cusp": 4419}
+new-data share 0.5: 161352 new train samples, ~3.97 passes over them
+expected loss share % {"map": 21.8, "rot": 8.4, "uns": 14.4, "obs": 18.2, "clo": 29.0, "aly": 4.7, "sch": 3.5, "turn-around (man)": 10.8}
+expected loss share by phase % {"cruise": 61.4, "stop_hold": 1.7, "stop_done_go": 2.8, "lane_borrow": 14.3, "turn_approach": 8.9, "turn_reverse": 3.2, "turn_forward": 6.6, "turn_cusp": 1.0}
+time budget reached
+done 25.15 min
+[10:18:51] s7s0 DAgger 1 (policy data/s7s0_iter0.pt)
+man share 3.7 % skipped 1
+[10:26:37] s7s0 iter1 train
+phase counts (weight>0) {"cruise": 4638922, "stop_hold": 83493, "stop_done_go": 53357, "lane_borrow": 182951, "turn_approach": 88553, "turn_reverse": 16067, "turn_forward": 33315, "turn_cusp": 5145}
+new-data share 0.5: 308163 new train samples, ~1.25 passes over them
+expected loss share % {"map": 21.5, "rot": 8.3, "uns": 13.7, "obs": 21.3, "clo": 27.0, "aly": 4.5, "sch": 3.7, "turn-around (man)": 9.6}
+expected loss share by phase % {"cruise": 60.1, "stop_hold": 1.4, "stop_done_go": 2.5, "lane_borrow": 17.2, "turn_approach": 9.2, "turn_reverse": 2.7, "turn_forward": 5.7, "turn_cusp": 1.1}
+time budget reached
+done 14.17 min
+[10:41:18] s7s0 iter1 gate eval
+gate eval s7s0_iter1 done 10:55:31
+[s7s0_iter1] rot: 41->46 /50 (+5) fault 4->0 
+[s7s0_iter1] uns: 67->78 /100 (+11) fault 4->4 stop-viol 16->10 timeout 7->6 
+[s7s0_iter1] obs: 41->25 /50 (-16) fault 8->24 under 0.02->0.44 FAIL
+[s7s0_iter1] clo: 29->44 /50 (+15) fault 0->1 turnaround 0/21->15/21 
+[s7s0_iter1] aly: 50->50 /50 (+0) fault 0->0 
+[s7s0_iter1] sch: 50->50 /50 (+0) fault 0->0 
+[s7s0_iter1] orig: success 0.970->0.960 fault 0->0 /100 
+[s7s0_iter1] tee: success 0.920->0.880 fault 0->0 /50 
+[s7s0_iter1] skew: success 1.000->0.980 fault 0->0 /50 
+[s7s0_iter1] narrow: success 0.960->0.960 fault 0->0 /50 
+[s7s0_iter1] double: success 1.000->1.000 fault 0->0 /50 
+[s7s0_iter1] curve: success 0.940->0.940 fault 0->0 /50 
+[s7s0_iter1] pers: success 0.883->0.883 fault 7->6 /300 
+[s7s0_iter1] persbig: success 0.905->0.904 fault 17->19 /1000 
+[s7s0_iter1] GATE FAIL
+[10:55:31] s7s0 DAgger 2 (policy data/s7s0_iter1.pt)
+man share 4.0 % skipped 0
+[11:04:02] s7s0 iter2 train
+phase counts (weight>0) {"cruise": 4766224, "stop_hold": 85945, "stop_done_go": 58160, "lane_borrow": 193983, "turn_approach": 92015, "turn_reverse": 17776, "turn_forward": 36625, "turn_cusp": 6261}
+new-data share 0.5: 307761 new train samples, ~1.25 passes over them
+expected loss share % {"map": 20.7, "rot": 8.2, "uns": 13.1, "obs": 22.0, "clo": 27.8, "aly": 4.7, "sch": 3.5, "turn-around (man)": 10.6}
+expected loss share by phase % {"cruise": 59.5, "stop_hold": 1.3, "stop_done_go": 2.5, "lane_borrow": 17.8, "turn_approach": 8.4, "turn_reverse": 3.1, "turn_forward": 6.1, "turn_cusp": 1.4}
+time budget reached
+done 14.17 min
+[11:18:39] s7s0 iter2 gate eval
+gate eval s7s0_iter2 done 11:32:43
+[s7s0_iter2] rot: 41->45 /50 (+4) fault 4->1 
+[s7s0_iter2] uns: 67->78 /100 (+11) fault 4->4 stop-viol 16->5 timeout 7->6 
+[s7s0_iter2] obs: 41->38 /50 (-3) fault 8->10 under 0.02->0.2 
+[s7s0_iter2] clo: 29->34 /50 (+5) fault 0->3 turnaround 0/21->5/21 FAIL
+[s7s0_iter2] aly: 50->50 /50 (+0) fault 0->0 
+[s7s0_iter2] sch: 50->50 /50 (+0) fault 0->0 
+[s7s0_iter2] orig: success 0.970->0.960 fault 0->0 /100 
+[s7s0_iter2] tee: success 0.920->0.900 fault 0->0 /50 
+[s7s0_iter2] skew: success 1.000->0.980 fault 0->0 /50 
+[s7s0_iter2] narrow: success 0.960->0.940 fault 0->0 /50 
+[s7s0_iter2] double: success 1.000->1.000 fault 0->0 /50 
+[s7s0_iter2] curve: success 0.940->0.940 fault 0->0 /50 
+[s7s0_iter2] pers: success 0.883->0.893 fault 7->5 /300 
+[s7s0_iter2] persbig: success 0.905->0.903 fault 17->15 /1000 
+[s7s0_iter2] GATE FAIL
+[11:32:44] PIPELINE DONE s7s0

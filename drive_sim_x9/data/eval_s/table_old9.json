@@ -1,0 +1,160 @@
+{
+ "created": "2026-12-10 14:36:36",
+ "tag": "old9",
+ "inputs": [
+  "data/eval_s/s7_old9.json",
+  "data/eval_s/s8s0_old9.json",
+  "data/eval_s/s8s1_old9.json",
+  "data/eval_s/s7s0_iter2_old9.json"
+ ],
+ "models": {
+  "s7": {
+   "rot": {
+    "ok": 168,
+    "fault": 17,
+    "n": 200
+   },
+   "uns": {
+    "ok": 140,
+    "fault": 9,
+    "n": 200
+   },
+   "obs": {
+    "ok": 191,
+    "fault": 7,
+    "n": 200
+   },
+   "clo": {
+    "ok": 147,
+    "fault": 25,
+    "n": 200
+   },
+   "aly": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "sch": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "turn_ok": 48,
+   "turn_n": 101,
+   "contact": 24,
+   "post_red": 27,
+   "fault_total": 58
+  },
+  "s8s0": {
+   "rot": {
+    "ok": 163,
+    "fault": 20,
+    "n": 200
+   },
+   "uns": {
+    "ok": 137,
+    "fault": 13,
+    "n": 200
+   },
+   "obs": {
+    "ok": 173,
+    "fault": 11,
+    "n": 200
+   },
+   "clo": {
+    "ok": 171,
+    "fault": 25,
+    "n": 200
+   },
+   "aly": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "sch": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "turn_ok": 72,
+   "turn_n": 101,
+   "contact": 24,
+   "post_red": 4,
+   "fault_total": 69
+  },
+  "s8s1": {
+   "rot": {
+    "ok": 166,
+    "fault": 29,
+    "n": 200
+   },
+   "uns": {
+    "ok": 147,
+    "fault": 10,
+    "n": 200
+   },
+   "obs": {
+    "ok": 185,
+    "fault": 14,
+    "n": 200
+   },
+   "clo": {
+    "ok": 152,
+    "fault": 37,
+    "n": 200
+   },
+   "aly": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "sch": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "turn_ok": 53,
+   "turn_n": 101,
+   "contact": 37,
+   "post_red": 0,
+   "fault_total": 90
+  },
+  "s7s0_iter2": {
+   "rot": {
+    "ok": 163,
+    "fault": 15,
+    "n": 200
+   },
+   "uns": {
+    "ok": 140,
+    "fault": 13,
+    "n": 200
+   },
+   "obs": {
+    "ok": 159,
+    "fault": 22,
+    "n": 200
+   },
+   "clo": {
+    "ok": 194,
+    "fault": 2,
+    "n": 200
+   },
+   "aly": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "sch": {
+    "ok": 200,
+    "fault": 0,
+    "n": 200
+   },
+   "turn_ok": 95,
+   "turn_n": 101,
+   "contact": 0,
+   "post_red": 2,
+   "fault_total": 52
+  }
+ }
+}

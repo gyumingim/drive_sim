@@ -1,0 +1,34 @@
+== c10f_s1 vs s2_ref10
+rot: 41->46 /50 (+5) fault 4->3 
+uns: 67->76 /100 (+9) fault 4->3 stop-viol 16->1 
+obs: 41->45 /50 (+4) fault 8->1 
+clo: 106->188 /200 (+82) fault 0->1 turnaround 0/94->82/94 barrier/curb contacts 0->0 post-turn stop-viol 0->10 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS
+-- vs s8s0_ref10 (info)
+rot: 44->46 /50 (+2) fault 4->3 
+uns: 75->76 /100 (+1) fault 7->3 stop-viol 4->1 
+obs: 45->45 /50 (+0) fault 3->1 
+clo: 177->188 /200 (+11) fault 20->1 turnaround 71/94->82/94 barrier/curb contacts 20->0 post-turn stop-viol 3->10 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: missing FAIL
+tee: missing FAIL
+skew: missing FAIL
+narrow: missing FAIL
+double: missing FAIL
+curve: missing FAIL
+pers: missing FAIL
+persbig: missing FAIL
+GATE FAIL
+SCEN_PART PASS

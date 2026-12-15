@@ -1,0 +1,16 @@
+{
+ "phase": "done",
+ "step": "obj-collision scoring fix + rescore done",
+ "started": "2026-12-10T09:40:00",
+ "note": "scen._collide fixed: collision_obj always ego fault. Rescored (no re-driving): gate PASS = none (s7s1_iter1 clo fault 1->3 FAIL). s7 = provisional best, not gate-passed. final clo barrier contacts s7 23/101 (s2 1, expert 0). Past cycles x5-x7 gate decisions unchanged. see RESULT.md sec 0, 2, 6b",
+ "outputs": [
+  "data/eval_s/*_rescored.json",
+  "data/eval_s/s7s0_iter0_fix.json",
+  "data/eval_s/s7s1_iter0_fix.json",
+  "data/eval_s/s7s1_iter1_fixchk.json",
+  "rescore_obj.py",
+  "rescore_bg.sh"
+ ],
+ "eta": "-",
+ "updated": "2026-12-10T12:12:30"
+}

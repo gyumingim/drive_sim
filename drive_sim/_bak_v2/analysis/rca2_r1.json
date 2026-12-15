@@ -1,0 +1,686 @@
+{
+ "created": "2026-12-09 16:59:58",
+ "inputs": {
+  "ckpt": "data/student_r1.pt",
+  "traces": "analysis/traces_r1.json",
+  "train": "data/train.npz"
+ },
+ "per_seed": [
+  {
+   "seed": 100000,
+   "route": "R",
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 1,
+    "timeout": 0,
+    "progress": 0.7188938923384368,
+    "steps": 162
+   },
+   "event_where": "at_stopline/crosswalk",
+   "collision_partner": null,
+   "causes": [
+    "late/weak braking for red",
+    "lateral drift / off route"
+   ],
+   "evidence": [
+    "light changed at stopd 20.28 m, v 7.28 (needed 1.31 m/s2); student plan longer than expert by 1.35 m on avg in last 3 s; crossed at 3.40 m/s",
+    "max |lat| 3.48 m (training kicks clipped at 0.6 m)"
+   ],
+   "decision_info": {
+    "commit_t": 97,
+    "commit_light": "R",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.6,
+     0.45,
+     0.48,
+     12.01
+    ],
+    "stu_len_at_commit_window": [
+     2.06,
+     1.74,
+     2.36,
+     3.81
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 3.476,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 162,
+    "frames_with_dropped_route_chunk": 162,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 27.9
+   }
+  },
+  {
+   "seed": 100009,
+   "route": "L",
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.4567581226460352,
+    "steps": 600
+   },
+   "event_where": "at_stopline/crosswalk",
+   "collision_partner": null,
+   "causes": [
+    "borderline creep over stop line on red",
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "stopd when light changed -0.52 m; crossed +1 m line at 0.02 m/s max; max overshoot 112.0 cm (threshold 100); expert-from-state holds (plan<1 m): True",
+    "145 frames (longest 9.5 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['box/G', 'box/R', 'line/G', 'line/R', 'line/Y']; peds near in 0 of them"
+   ],
+   "decision_info": {
+    "commit_t": 557,
+    "commit_light": "R",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.09,
+     0.09,
+     0.09,
+     14.3
+    ],
+    "stu_len_at_commit_window": [
+     0.1,
+     0.11,
+     0.11,
+     0.11
+    ],
+    "hesitation_frames": 145,
+    "longest_hesitation_s": 9.5
+   },
+   "max_abs_lat": 0.189,
+   "pocket_max_abs_lat": 0.189,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.7
+   }
+  },
+  {
+   "seed": 100053,
+   "route": "L",
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.5969579075276906,
+    "steps": 321
+   },
+   "event_where": "in_box",
+   "collision_partner": {
+    "ap": 3,
+    "turn": "S",
+    "s": 74.0,
+    "v": 3.5,
+    "relation": "oncoming",
+    "ego_light": 2,
+    "partner_light": 2
+   },
+   "causes": [
+    "wrong GO at stop line (entered against expert yield)",
+    "stuck WAIT inside intersection"
+   ],
+   "evidence": [
+    "11 of 15 frames before crossing the line: expert-from-state plan <3 m (wait) vs student >6 m (go)",
+    "student v=0.08 in box, expert-from-state plan 16.5 m vs student 0.71 m; hit by oncoming car on its R"
+   ],
+   "decision_info": {
+    "commit_t": 66,
+    "commit_light": "G",
+    "rush_at_commit_frames": 11,
+    "exp_len_at_commit_window": [
+     0.51,
+     0.15,
+     0.15,
+     18.95
+    ],
+    "stu_len_at_commit_window": [
+     1.34,
+     15.72,
+     17.98,
+     19.08
+    ],
+    "hesitation_frames": 191,
+    "longest_hesitation_s": 19.1
+   },
+   "max_abs_lat": 0.624,
+   "pocket_max_abs_lat": 0.116,
+   "token_check": {
+    "frames": 321,
+    "frames_with_dropped_route_chunk": 321,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 24.0
+   }
+  },
+  {
+   "seed": 100056,
+   "route": "L",
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.6158064185631051,
+    "steps": 133
+   },
+   "event_where": "in_box",
+   "collision_partner": {
+    "ap": 3,
+    "turn": "S",
+    "s": 79.0,
+    "v": 4.1,
+    "relation": "oncoming",
+    "ego_light": 0,
+    "partner_light": 0
+   },
+   "causes": [
+    "wrong GO at stop line (entered against expert yield)"
+   ],
+   "evidence": [
+    "3 of 15 frames before crossing the line: expert-from-state plan <3 m (wait) vs student >6 m (go)"
+   ],
+   "decision_info": {
+    "commit_t": 103,
+    "commit_light": "G",
+    "rush_at_commit_frames": 3,
+    "exp_len_at_commit_window": [
+     1.09,
+     0.72,
+     15.15,
+     15.25
+    ],
+    "stu_len_at_commit_window": [
+     1.58,
+     0.96,
+     17.13,
+     17.53
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 0.93,
+   "pocket_max_abs_lat": 0.93,
+   "token_check": {
+    "frames": 133,
+    "frames_with_dropped_route_chunk": 133,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.5
+   }
+  },
+  {
+   "seed": 100058,
+   "route": "L",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.42223431177978044,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "192 frames (longest 12.5 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['box/G', 'line/G']; peds near in 0 of them"
+   ],
+   "decision_info": {
+    "commit_t": 532,
+    "commit_light": "G",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.26,
+     0.26,
+     0.26,
+     14.25
+    ],
+    "stu_len_at_commit_window": [
+     0.97,
+     0.16,
+     0.17,
+     0.16
+    ],
+    "hesitation_frames": 192,
+    "longest_hesitation_s": 12.5
+   },
+   "max_abs_lat": 0.777,
+   "pocket_max_abs_lat": 0.777,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.8
+   }
+  },
+  {
+   "seed": 100064,
+   "route": "S",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.8026313059858676,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "214 frames (longest 18.7 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['exit/G', 'exit/R']; peds near in 209 of them"
+   ],
+   "decision_info": {
+    "commit_t": 122,
+    "commit_light": "G",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     23.45,
+     25.62,
+     27.51,
+     29.05
+    ],
+    "stu_len_at_commit_window": [
+     23.24,
+     25.3,
+     27.31,
+     28.89
+    ],
+    "hesitation_frames": 214,
+    "longest_hesitation_s": 18.7
+   },
+   "max_abs_lat": 0.65,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 24.3
+   }
+  },
+  {
+   "seed": 100072,
+   "route": "L",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.35779635498178974,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "65 frames (longest 5.1 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['line/G', 'line/Y']; peds near in 11 of them"
+   ],
+   "decision_info": {
+    "commit_t": null,
+    "commit_light": null,
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [],
+    "stu_len_at_commit_window": [],
+    "hesitation_frames": 65,
+    "longest_hesitation_s": 5.1
+   },
+   "max_abs_lat": 0.073,
+   "pocket_max_abs_lat": 0.073,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.7
+   }
+  },
+  {
+   "seed": 100077,
+   "route": "L",
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.5255073051343458,
+    "steps": 86
+   },
+   "event_where": "in_box",
+   "collision_partner": {
+    "ap": 0,
+    "turn": "S",
+    "s": 76.9,
+    "v": 0.6,
+    "relation": "oncoming",
+    "ego_light": 0,
+    "partner_light": 0
+   },
+   "causes": [
+    "wrong GO at stop line (entered against expert yield)"
+   ],
+   "evidence": [
+    "10 of 15 frames before crossing the line: expert-from-state plan <3 m (wait) vs student >6 m (go)"
+   ],
+   "decision_info": {
+    "commit_t": 62,
+    "commit_light": "G",
+    "rush_at_commit_frames": 10,
+    "exp_len_at_commit_window": [
+     2.55,
+     1.47,
+     0.58,
+     20.09
+    ],
+    "stu_len_at_commit_window": [
+     2.94,
+     17.75,
+     20.14,
+     19.85
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 0.184,
+   "pocket_max_abs_lat": 0.045,
+   "token_check": {
+    "frames": 86,
+    "frames_with_dropped_route_chunk": 86,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.1
+   }
+  },
+  {
+   "seed": 100078,
+   "route": "R",
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 1.0,
+    "steps": 436
+   },
+   "event_where": "at_stopline/crosswalk",
+   "collision_partner": null,
+   "causes": [
+    "borderline creep over stop line on red"
+   ],
+   "evidence": [
+    "stopd when light changed 0.22 m; crossed +1 m line at 0.02 m/s max; max overshoot 107.0 cm (threshold 100); expert-from-state holds (plan<1 m): True"
+   ],
+   "decision_info": {
+    "commit_t": 282,
+    "commit_light": "R",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.22,
+     0.22,
+     10.72,
+     10.72
+    ],
+    "stu_len_at_commit_window": [
+     0.05,
+     0.05,
+     0.06,
+     0.07
+    ],
+    "hesitation_frames": 74,
+    "longest_hesitation_s": 7.4
+   },
+   "max_abs_lat": 0.525,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 436,
+    "frames_with_dropped_route_chunk": 436,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 27.8
+   }
+  },
+  {
+   "seed": 100079,
+   "route": "R",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.4881463049082143,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "280 frames (longest 28.0 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['box/G', 'box/R']; peds near in 236 of them"
+   ],
+   "decision_info": {
+    "commit_t": 202,
+    "commit_light": "G",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     13.53,
+     12.33,
+     11.27,
+     5.58
+    ],
+    "stu_len_at_commit_window": [
+     13.31,
+     11.89,
+     11.0,
+     4.96
+    ],
+    "hesitation_frames": 280,
+    "longest_hesitation_s": 28.0
+   },
+   "max_abs_lat": 0.455,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 27.6
+   }
+  },
+  {
+   "seed": 100088,
+   "route": "L",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.371550433199083,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "194 frames (longest 11.8 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['box/G', 'line/G']; peds near in 0 of them"
+   ],
+   "decision_info": {
+    "commit_t": 584,
+    "commit_light": "G",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     14.36,
+     14.35,
+     14.34,
+     14.34
+    ],
+    "stu_len_at_commit_window": [
+     0.13,
+     0.13,
+     0.13,
+     0.13
+    ],
+    "hesitation_frames": 194,
+    "longest_hesitation_s": 11.8
+   },
+   "max_abs_lat": 0.256,
+   "pocket_max_abs_lat": 0.256,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.6
+   }
+  },
+  {
+   "seed": 100090,
+   "route": "S",
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.48645563298067473,
+    "steps": 600
+   },
+   "event_where": "at_stopline/crosswalk",
+   "collision_partner": null,
+   "causes": [
+    "borderline creep over stop line on red",
+    "slow (no long hesitation)"
+   ],
+   "evidence": [
+    "stopd when light changed -0.99 m; crossed +1 m line at 0.06 m/s max; max overshoot 124.0 cm (threshold 100); expert-from-state holds (plan<1 m): True"
+   ],
+   "decision_info": {
+    "commit_t": 471,
+    "commit_light": "R",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.14,
+     0.14,
+     0.14,
+     0.14
+    ],
+    "stu_len_at_commit_window": [
+     0.24,
+     0.24,
+     0.13,
+     0.13
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 0.177,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 33.8
+   }
+  },
+  {
+   "seed": 100094,
+   "route": "L",
+   "metrics": {
+    "collision_car": 0,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 1,
+    "progress": 0.4778570052700637,
+    "steps": 600
+   },
+   "event_where": null,
+   "collision_partner": null,
+   "causes": [
+    "stuck WAIT while expert would go"
+   ],
+   "evidence": [
+    "50 frames (longest 5.0 s) student stopped with plan<3 m while expert-from-state plan >6 m; at ['line/G']; peds near in 0 of them"
+   ],
+   "decision_info": {
+    "commit_t": null,
+    "commit_light": null,
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [],
+    "stu_len_at_commit_window": [],
+    "hesitation_frames": 50,
+    "longest_hesitation_s": 5.0
+   },
+   "max_abs_lat": 0.623,
+   "pocket_max_abs_lat": 0.623,
+   "token_check": {
+    "frames": 600,
+    "frames_with_dropped_route_chunk": 600,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.6
+   }
+  }
+ ],
+ "mode_check": {
+  "frames_with_clear_expert_decision": 5536,
+  "student_inbetween_3_8m": 83,
+  "student_opposite_mode": 1416,
+  "note": "in-between = averaging signature; opposite mode = confident wrong decision"
+ },
+ "coverage": {
+  "sample": 60000,
+  "total": 460666,
+  "lateral_abs_pct": {
+   "p50": 0.006,
+   "p95": 0.23,
+   "p99": 0.406,
+   "max": 2.6
+  },
+  "situations": [
+   {
+    "situation": "stopped inside intersection box",
+    "samples_in_60k": 935,
+    "share_pct": 1.56,
+    "label_wait_pct": 95.4,
+    "label_go_pct": 1.8
+   },
+   {
+    "situation": "left turn waiting at line on green (permissive gap)",
+    "samples_in_60k": 3479,
+    "share_pct": 5.8,
+    "label_wait_pct": 91.9,
+    "label_go_pct": 8.0
+   },
+   {
+    "situation": "red, front within -1..+0.5 m of line (creep zone)",
+    "samples_in_60k": 1358,
+    "share_pct": 2.26,
+    "label_wait_pct": 100.0,
+    "label_go_pct": 0.0
+   },
+   {
+    "situation": "red, already past the line by 0-1 m",
+    "samples_in_60k": 543,
+    "share_pct": 0.91,
+    "label_wait_pct": 100.0,
+    "label_go_pct": 0.0
+   },
+   {
+    "situation": "stopped on exit leg",
+    "samples_in_60k": 339,
+    "share_pct": 0.56,
+    "label_wait_pct": 98.5,
+    "label_go_pct": 0.9
+   }
+  ]
+ },
+ "seconds": 21.9
+}

@@ -1,0 +1,221 @@
+{
+ "created": "2026-12-09 18:26:17",
+ "inputs": {
+  "ckpt": "data/student_r3_iter0.pt",
+  "traces": "analysis/traces_r3_iter0.json",
+  "train": "data/train.npz"
+ },
+ "per_seed": [
+  {
+   "seed": 100056,
+   "route": "L",
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.6197851570133808,
+    "steps": 132
+   },
+   "event_where": "in_box",
+   "collision_partner": {
+    "ap": 3,
+    "turn": "S",
+    "s": 77.5,
+    "v": 2.1,
+    "relation": "oncoming",
+    "ego_light": 0,
+    "partner_light": 0
+   },
+   "causes": [
+    "wrong GO at stop line (entered against expert yield)"
+   ],
+   "evidence": [
+    "6 of 15 frames before crossing the line: expert-from-state plan <3 m (wait) vs student >6 m (go)"
+   ],
+   "decision_info": {
+    "commit_t": 106,
+    "commit_light": "G",
+    "rush_at_commit_frames": 6,
+    "exp_len_at_commit_window": [
+     1.45,
+     15.05,
+     0.77,
+     16.03
+    ],
+    "stu_len_at_commit_window": [
+     1.15,
+     15.65,
+     15.72,
+     16.2
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 0.746,
+   "pocket_max_abs_lat": 0.746,
+   "token_check": {
+    "frames": 132,
+    "frames_with_dropped_route_chunk": 132,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 26.1
+   }
+  },
+  {
+   "seed": 100078,
+   "route": "R",
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 1.0,
+    "steps": 142
+   },
+   "event_where": "at_stopline/crosswalk",
+   "collision_partner": null,
+   "causes": [
+    "late/weak braking for red"
+   ],
+   "evidence": [
+    "light changed at stopd -0.11 m, v 1.05 (needed 11.03 m/s2); student plan longer than expert by 1.32 m on avg in last 3 s; crossed at 2.41 m/s"
+   ],
+   "decision_info": {
+    "commit_t": 67,
+    "commit_light": "R",
+    "rush_at_commit_frames": 0,
+    "exp_len_at_commit_window": [
+     0.17,
+     0.22,
+     0.28,
+     12.33
+    ],
+    "stu_len_at_commit_window": [
+     1.77,
+     2.13,
+     1.99,
+     4.02
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 1.935,
+   "pocket_max_abs_lat": null,
+   "token_check": {
+    "frames": 142,
+    "frames_with_dropped_route_chunk": 142,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 28.0
+   }
+  },
+  {
+   "seed": 100089,
+   "route": "L",
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.666409222284976,
+    "steps": 357
+   },
+   "event_where": "in_box",
+   "collision_partner": {
+    "ap": 0,
+    "turn": "R",
+    "s": 77.4,
+    "v": 2.8,
+    "relation": "oncoming",
+    "ego_light": 0,
+    "partner_light": 0
+   },
+   "causes": [
+    "wrong GO at stop line (entered against expert yield)"
+   ],
+   "evidence": [
+    "5 of 15 frames before crossing the line: expert-from-state plan <3 m (wait) vs student >6 m (go)"
+   ],
+   "decision_info": {
+    "commit_t": 323,
+    "commit_light": "G",
+    "rush_at_commit_frames": 5,
+    "exp_len_at_commit_window": [
+     0.33,
+     15.05,
+     0.36,
+     18.46
+    ],
+    "stu_len_at_commit_window": [
+     0.24,
+     15.23,
+     16.64,
+     19.09
+    ],
+    "hesitation_frames": 0,
+    "longest_hesitation_s": 0.0
+   },
+   "max_abs_lat": 1.507,
+   "pocket_max_abs_lat": 0.616,
+   "token_check": {
+    "frames": 357,
+    "frames_with_dropped_route_chunk": 357,
+    "frames_dropped_within_20m": 0,
+    "min_dropped_dist": 24.3
+   }
+  }
+ ],
+ "mode_check": {
+  "frames_with_clear_expert_decision": 582,
+  "student_inbetween_3_8m": 9,
+  "student_opposite_mode": 19,
+  "note": "in-between = averaging signature; opposite mode = confident wrong decision"
+ },
+ "coverage": {
+  "sample": 60000,
+  "total": 460666,
+  "lateral_abs_pct": {
+   "p50": 0.006,
+   "p95": 0.23,
+   "p99": 0.406,
+   "max": 2.6
+  },
+  "situations": [
+   {
+    "situation": "stopped inside intersection box",
+    "samples_in_60k": 935,
+    "share_pct": 1.56,
+    "label_wait_pct": 95.4,
+    "label_go_pct": 1.8
+   },
+   {
+    "situation": "left turn waiting at line on green (permissive gap)",
+    "samples_in_60k": 3479,
+    "share_pct": 5.8,
+    "label_wait_pct": 91.9,
+    "label_go_pct": 8.0
+   },
+   {
+    "situation": "red, front within -1..+0.5 m of line (creep zone)",
+    "samples_in_60k": 1358,
+    "share_pct": 2.26,
+    "label_wait_pct": 100.0,
+    "label_go_pct": 0.0
+   },
+   {
+    "situation": "red, already past the line by 0-1 m",
+    "samples_in_60k": 543,
+    "share_pct": 0.91,
+    "label_wait_pct": 100.0,
+    "label_go_pct": 0.0
+   },
+   {
+    "situation": "stopped on exit leg",
+    "samples_in_60k": 339,
+    "share_pct": 0.56,
+    "label_wait_pct": 98.5,
+    "label_go_pct": 0.9
+   }
+  ]
+ },
+ "seconds": 4.1
+}

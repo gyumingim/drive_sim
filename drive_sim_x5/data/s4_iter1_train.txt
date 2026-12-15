@@ -1,0 +1,26 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+loaded data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+loaded data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+samples train 4141426 val 20000 maps 25500 prep 8s
+init {"full": "data/student_s4_iter0.pt"}
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+lane-borrow samples 224875 (x6.0, 5.16%), turn-around incl. approach 214690 (x8.0, 4.93%)
+start-moving samples 147833 (x5.0), turn-around samples 145375 (x8.0), by src {-1: 2052663, 0: 392533, 1: 343725, 2: 561495, 3: 587963, 4: 221145, 5: 198575}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 170206 new train samples, ~2.26 passes over them
+{"epoch": 1, "train_l1": 0.2271709833741188, "val_ade": 0.4416852593421936, "val_fde": 0.8163993954658508, "val_ade_by_src": {"map": 0.245, "rot": 0.851, "uns": 0.519, "obs": 0.525, "clo": 0.563, "aly": 0.903, "sch": 0.223}, "val_ade_man": 1.571, "minutes": 9.73, "steps": 1500}
+time budget reached
+done 9.73 min

@@ -1,0 +1,9 @@
+samples train 437334 val 20000 prep 6s
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"epoch": 1, "train_l1": 0.7363341197860046, "val_l1": 0.24993664026260376, "val_ade": 0.41669521033763884, "val_fde": 0.7362535774707795, "minutes": 2.83, "steps": 854}
+{"epoch": 2, "train_l1": 0.19820818006643368, "val_l1": 0.16819727569818496, "val_ade": 0.2804607331752777, "val_fde": 0.48757094144821167, "minutes": 5.75, "steps": 854}
+{"epoch": 3, "train_l1": 0.142464492705583, "val_l1": 0.1068622462451458, "val_ade": 0.17847063541412353, "val_fde": 0.3070554733276367, "minutes": 8.63, "steps": 854}
+{"epoch": 4, "train_l1": 0.10900318820631476, "val_l1": 0.08918422758579254, "val_ade": 0.14896640032529831, "val_fde": 0.2574357777833939, "minutes": 11.57, "steps": 854}
+{"epoch": 5, "train_l1": 0.09355620477584123, "val_l1": 0.07966053262352943, "val_ade": 0.1337132565677166, "val_fde": 0.2299278438091278, "minutes": 14.51, "steps": 854}
+done 14.51 min

@@ -1,0 +1,4 @@
+[07:13:55] gen11 c15h_s4 (data/c15h_s4.pt)
+EVAL c15h_s4_gen11 {"tee": {"n": 50, "success": 0.88, "coll_fault": 0.0, "timeout": 0.12, "coll_any": 0.0, "vs_r4_fail": [0, 1], "r4_success": 0.9}, "skew": {"n": 50, "success": 0.96, "coll_fault": 0.
+[07:15:04] GEN EVAL DONE
+[07:15:04] GEN RERUN DONE

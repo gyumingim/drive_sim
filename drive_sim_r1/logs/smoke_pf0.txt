@@ -1,0 +1,24 @@
+loaded drive_sim_x5/data/s4_d1.npz: 178910 -> 174649 (w>0), label wps, 0s
+loaded drive_sim_x12/data/c12_d0.npz: 161640 -> 161640 (w>0), label wps_fix11, 1s
+loaded drive_sim_x15/data/h15_a.npz: 83749 -> 83749 (w>0), label wps_fix11, 1s
+loaded 420038 samples (w>0), val 18860, prep 1s
+BUCKET TABLE (draw %, loss %, mean weight, passes over the bucket in this run)
+  {"bucket": "map/other", "n_train": 82487, "n_val": 3235, "draw": 7.692, "loss": 5.027, "mean_w": 1.043, "passes": 0.06}
+  {"bucket": "rot/other", "n_train": 36511, "n_val": 1544, "draw": 7.692, "loss": 5.378, "mean_w": 1.116, "passes": 0.13}
+  {"bucket": "uns/ovs", "n_train": 93, "n_val": 0, "draw": 7.692, "loss": 4.818, "mean_w": 1.0, "passes": 50.82}
+  {"bucket": "uns/aw", "n_train": 2318, "n_val": 38, "draw": 7.692, "loss": 5.458, "mean_w": 1.133, "passes": 2.04}
+  {"bucket": "uns/launch", "n_train": 1538, "n_val": 54, "draw": 7.692, "loss": 5.382, "mean_w": 1.117, "passes": 3.07}
+  {"bucket": "uns/other", "n_train": 39816, "n_val": 2671, "draw": 7.692, "loss": 5.171, "mean_w": 1.073, "passes": 0.12}
+  {"bucket": "obs/other", "n_train": 50610, "n_val": 2296, "draw": 7.692, "loss": 15.584, "mean_w": 3.235, "passes": 0.09}
+  {"bucket": "clo/turn", "n_train": 46416, "n_val": 2221, "draw": 7.692, "loss": 28.907, "mean_w": 6.0, "passes": 0.1}
+  {"bucket": "clo/ovs", "n_train": 2509, "n_val": 125, "draw": 7.692, "loss": 4.818, "mean_w": 1.0, "passes": 1.88}
+  {"bucket": "clo/postturn", "n_train": 9460, "n_val": 405, "draw": 7.692, "loss": 4.818, "mean_w": 1.0, "passes": 0.5}
+  {"bucket": "clo/other", "n_train": 90772, "n_val": 4412, "draw": 7.692, "loss": 4.886, "mean_w": 1.014, "passes": 0.05}
+  {"bucket": "aly/other", "n_train": 18851, "n_val": 333, "draw": 7.692, "loss": 4.935, "mean_w": 1.024, "passes": 0.25}
+  {"bucket": "sch/other", "n_train": 19797, "n_val": 1526, "draw": 7.692, "loss": 4.818, "mean_w": 1.0, "passes": 0.24}
+FAMILY TABLE {"map": {"draw": 7.69, "loss": 5.03}, "rot": {"draw": 7.69, "loss": 5.38}, "uns": {"draw": 30.77, "loss": 20.83}, "obs": {"draw": 7.69, "loss": 15.58}, "clo": {"draw": 30.77, "loss": 43.43}, "aly": {"draw": 7.69, "loss": 4.93}, "sch": {"draw": 7.69, "loss": 4.82}} turn-around(man) loss share 16.5%
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+{"step": 100, "train_loss": 2.09138, "lr": 4.69e-05, "minutes": 0.81, "val_loss": 1.10776, "val_ade": 1.6875, "val_fde": 3.3903, "val_phase_acc": 0.7484, "val_ade_by_bucket": {"map/other": 2.264, "rot/other": 3.309, "uns/aw": 1.4, "uns/launch": 0.618, "uns/other": 1.607, "obs/other": 2.264, "clo/turn": 0.921, "clo/ovs": 0.15, "clo/postturn": 0.472, "clo/other": 2.978, "aly/other": 2.165, "sch/other": 2.101}}
+{"step": 120, "train_loss": 1.09415, "lr": 1e-07, "minutes": 0.98, "val_loss": 1.09706, "val_ade": 1.6766, "val_fde": 3.3793, "val_phase_acc": 0.7522, "val_ade_by_bucket": {"map/other": 2.249, "rot/other": 3.302, "uns/aw": 1.453, "uns/launch": 0.546, "uns/other": 1.565, "obs/other": 2.29, "clo/turn": 0.909, "clo/ovs": 0.16, "clo/postturn": 0.473, "clo/other": 2.954, "aly/other": 2.151, "sch/other": 2.068}}
+DONE TRAIN data/smoke_pf0.pt 120 steps 0.99 min

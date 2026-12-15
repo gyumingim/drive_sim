@@ -1,0 +1,45 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+loaded data/c10_e0.npz: 72721 samples, gen_s, with objects 72721
+loaded ../drive_sim_x9/data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+loaded data/c10_d1.npz: 159150 samples, gen_s, with objects 129819
+samples train 5840031 val 20000 maps 36400 prep 20s
+init {"full": "../drive_sim_x9/data/s8s0.pt"}
+start x man cap 8.0: 72218 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14959 of 99515 weighted man samples
+total weight cap 6.0: 6909 samples capped
+near-cusp reverse samples (weight>0): before 0-1 m 9044 past cusp 1485 new-label 0
+phase counts (weight>0) {"cruise": 5058862, "stop_hold": 94622, "stop_done_go": 70744, "lane_borrow": 220303, "turn_approach": 108719, "turn_reverse": 25268, "turn_forward": 49852, "turn_cusp": 9436}
+lane-borrow samples 332886 (x6.0, 5.42%), turn-around incl. approach 328002 (x6.0, 5.34%)
+start-moving samples 195037 (x5.0), turn-around samples 219283 (x6.0), by src {-1: 2347287, 0: 571570, 1: 848877, 2: 822878, 3: 932234, 4: 325997, 5: 294305}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 299439 new train samples, ~1.03 passes over them
+expected loss share % {"map": 18.9, "rot": 8.6, "uns": 12.2, "obs": 25.4, "clo": 27.9, "aly": 3.7, "sch": 3.3, "turn-around (man)": 10.8}
+expected loss share by phase % {"cruise": 56.2, "stop_hold": 1.2, "stop_done_go": 2.1, "lane_borrow": 20.9, "turn_approach": 8.8, "turn_reverse": 3.4, "turn_forward": 5.7, "turn_cusp": 1.7}
+{"epoch": 1, "train_l1": 0.26555966893358834, "val_ade": 0.4615947902202606, "val_fde": 0.8554096817970276, "val_ade_by_src": {"map": 0.239, "rot": 0.946, "uns": 0.504, "obs": 0.575, "clo": 0.439, "aly": 0.943, "sch": 0.261}, "val_ade_man": 1.137, "val_phase_acc": 0.9586, "val_phase_acc_by": {"cruise": 0.984, "stop_hold": 0.444, "stop_done_go": 0.968, "lane_borrow": 0.926, "turn_approach": 1.0, "turn_reverse": 0.512, "turn_forward": 0.906, "turn_cusp": 0.833}, "minutes": 45.8, "steps": 1134}
+time budget reached
+done 45.8 min

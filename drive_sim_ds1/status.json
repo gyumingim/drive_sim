@@ -1,0 +1,24 @@
+{
+ "phase": "S1_DALL",
+ "detail": "평가 s1_s32 / D-all / all",
+ "updated": "2026-12-15 12:51:27",
+ "eta": "한 판 묶음 ~30 분",
+ "resume": "cd /c/Users/a3162/drive_sim_project/drive_sim_ds1 && nohup bash pipe_ds1.sh > logs/pipe_nohup.txt 2>&1 &   (끝난 단계는 건너뜀)",
+ "started": "2026-12-15 11:07:34",
+ "latest_log": "logs/eval_s1_s32_D-all_all.txt",
+ "log_tail": [
+  "100/5400 38s",
+  "200/5400 76s",
+  "300/5400 113s",
+  "400/5400 141s",
+  "500/5400 168s",
+  "600/5400 196s",
+  "700/5400 287s",
+  "800/5400 365s"
+ ],
+ "watch": {
+  "at": "12:58:41",
+  "idle_min": 1.1,
+  "free_ram_gb": 20.7
+ }
+}

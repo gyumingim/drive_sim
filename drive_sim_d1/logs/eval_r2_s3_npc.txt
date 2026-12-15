@@ -1,0 +1,1 @@
+{"uns": {"n": 600, "ok": 570, "fault": 11, "timeout": 15, "red": 0, "success": 0.95}, "y5": {"n": 200, "ok": 158, "fault": 5, "timeout": 18, "red": 15, "success": 0.79}, "rot": {"n": 150, "ok": 124, "fault": 7, "timeout": 15, "red": 0, "success": 0.8267}, "obs": {"n": 150, "ok": 144, "fault": 0, "timeout": 6, "red": 0, "success": 0.96}} errors 0

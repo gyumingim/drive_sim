@@ -1,0 +1,100 @@
+{
+ "name": "c13f_s2",
+ "ref": "s10",
+ "created": "2026-12-11 01:12:49",
+ "inputs": [
+  "data/eval_s/c13f_s2_gate.json",
+  "data/eval_s/s10_gate.json",
+  "data/eval_s/c13f_s2_gen11.json",
+  "data/eval_s/s10_gen11.json"
+ ],
+ "unseen": {
+  "ok": 80,
+  "ref_ok": 75,
+  "only_new": 7,
+  "only_ref": 2,
+  "p": 0.1797
+ },
+ "fam": {
+  "rot": {
+   "ok": 94,
+   "ref_ok": 94,
+   "n": 100,
+   "fault": 4,
+   "ref_fault": 5
+  },
+  "uns": {
+   "ok": 239,
+   "ref_ok": 227,
+   "n": 300,
+   "fault": 10,
+   "ref_fault": 22
+  },
+  "uns_aw": {
+   "ok": 95,
+   "ref_ok": 89,
+   "n": 100,
+   "fault": 3,
+   "ref_fault": 7
+  },
+  "obs": {
+   "ok": 92,
+   "ref_ok": 91,
+   "n": 100,
+   "fault": 3,
+   "ref_fault": 4
+  },
+  "clo": {
+   "ok": 167,
+   "ref_ok": 199,
+   "n": 200,
+   "fault": 1,
+   "ref_fault": 1
+  },
+  "aly": {
+   "ok": 100,
+   "ref_ok": 99,
+   "n": 100,
+   "fault": 0,
+   "ref_fault": 0
+  },
+  "sch": {
+   "ok": 100,
+   "ref_ok": 100,
+   "n": 100,
+   "fault": 0,
+   "ref_fault": 0
+  }
+ },
+ "pooled_fault": {
+  "new": 21,
+  "ref": 39,
+  "only_ref_fault": 28,
+  "only_new_fault": 10,
+  "p": 0.0051
+ },
+ "postturn_viol": [
+  0,
+  32
+ ],
+ "turnaround_ok": [
+  93,
+  61
+ ],
+ "A1": true,
+ "A2": false,
+ "A3": false,
+ "A4": false,
+ "A4_by": {
+  "rot": true,
+  "uns": true,
+  "uns_aw": true,
+  "obs": true,
+  "clo": false,
+  "aly": true,
+  "sch": true
+ },
+ "A5": true,
+ "gate_sum": 887,
+ "PASS": false
+}

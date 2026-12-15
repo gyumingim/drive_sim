@@ -1,0 +1,32 @@
+[04:52:34] gate s10 procs 10
+[04:58:15] gate s10 exit 0:  "timeout": 4, "off": 0}, "obs": {"n": 100, "ok": 86, "fault": 7, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 341s 
+[04:58:15] final s11 procs 3
+[05:26:45] final s11 exit 0: timeout": 4, "off": 0}, "obs": {"n": 200, "ok": 183, "fault": 8, "unavoid": 0, "red": 0, "timeout": 9, "off": 0}, "aly": {"n": 200, "ok": 199, "fault": 0, "unavoid": 0, "red": 0, "timeout": 1, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1709s 
+[05:26:45] gate c14f_s2 procs 3
+[05:44:30] gate c14f_s2 exit 0:  "timeout": 5, "off": 1}, "obs": {"n": 100, "ok": 87, "fault": 7, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "aly": {"n": 100, "ok": 97, "fault": 0, "unavoid": 0, "red": 0, "timeout": 3, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1063s 
+[05:44:31] gate c15h_s1 procs 3
+[05:59:44] gate c15h_s1 exit 0: , "timeout": 5, "off": 2}, "obs": {"n": 100, "ok": 88, "fault": 6, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "aly": {"n": 100, "ok": 99, "fault": 0, "unavoid": 0, "red": 0, "timeout": 1, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 912s 
+[05:59:44] gate c15f_s3 procs 13
+[06:04:13] gate c15f_s3 exit 0: , "timeout": 4, "off": 1}, "obs": {"n": 100, "ok": 87, "fault": 7, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "aly": {"n": 100, "ok": 98, "fault": 0, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 268s 
+[06:04:13] gate c15h_s4 procs 13
+[06:08:41] gate c15h_s4 exit 0:  "timeout": 5, "off": 0}, "obs": {"n": 100, "ok": 89, "fault": 4, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 267s 
+[06:08:41] final c15h_s0 procs 13
+[06:15:47] final c15h_s0 exit 0: timeout": 5, "off": 3}, "obs": {"n": 200, "ok": 177, "fault": 9, "unavoid": 0, "red": 0, "timeout": 14, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 425s 
+[06:15:47] final c15h_s1 procs 13
+[06:22:55] final c15h_s1 exit 0: timeout": 4, "off": 1}, "obs": {"n": 200, "ok": 180, "fault": 9, "unavoid": 0, "red": 0, "timeout": 11, "off": 0}, "aly": {"n": 200, "ok": 198, "fault": 0, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 427s 
+[06:22:55] final c15h_s3 procs 13
+[06:29:59] final c15h_s3 exit 0: "timeout": 3, "off": 3}, "obs": {"n": 200, "ok": 185, "fault": 7, "unavoid": 0, "red": 0, "timeout": 8, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 424s 
+[06:29:59] final c15h_s4 procs 13
+[06:37:08] final c15h_s4 exit 0: timeout": 5, "off": 1}, "obs": {"n": 200, "ok": 182, "fault": 7, "unavoid": 0, "red": 0, "timeout": 11, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 428s 
+[06:37:08] gen11 c15h_s4 procs 13
+[06:37:08] gen done
+[06:37:09] final s10 procs 13
+[06:44:08] final s10 exit 0: imeout": 3, "off": 0}, "obs": {"n": 200, "ok": 177, "fault": 10, "unavoid": 0, "red": 0, "timeout": 13, "off": 0}, "aly": {"n": 200, "ok": 196, "fault": 0, "unavoid": 0, "red": 0, "timeout": 4, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 418s 
+[06:44:08] final expert procs 13
+[06:48:46] final expert exit 0: imeout": 11, "off": 0}, "obs": {"n": 200, "ok": 177, "fault": 0, "unavoid": 0, "red": 0, "timeout": 23, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 277s 
+[06:48:46] final c14f_s1 procs 13
+[06:55:55] final c14f_s1 exit 0: timeout": 5, "off": 2}, "obs": {"n": 200, "ok": 180, "fault": 8, "unavoid": 0, "red": 0, "timeout": 12, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 428s 
+[06:55:55] final c15f_s3 procs 13
+[07:03:03] final c15f_s3 exit 0: timeout": 5, "off": 1}, "obs": {"n": 200, "ok": 180, "fault": 7, "unavoid": 0, "red": 0, "timeout": 13, "off": 0}, "aly": {"n": 200, "ok": 197, "fault": 0, "unavoid": 0, "red": 0, "timeout": 3, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 427s 
+[07:03:03] queue empty
+[07:03:03] WORKER DONE

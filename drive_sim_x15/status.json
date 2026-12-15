@@ -1,0 +1,64 @@
+{
+ "updated": "2026-12-11 07:17:29",
+ "cycle": 15,
+ "train": [
+  "FileNotFoundError: [Errno 2] No such file or directory: 'logs/match15_H.json'",
+  "[04:54:15] H src_mult ",
+  "[04:54:16] share table appended + snapshot",
+  "[04:54:16] H0 started"
+ ],
+ "q1": [
+  "[07:03:03] queue empty",
+  "[07:03:03] WORKER DONE"
+ ],
+ "q2": [
+  "[07:11:59] queue empty",
+  "[07:11:59] WORKER DONE"
+ ],
+ "post": [
+  "[07:12:30] export drivers s12=c15h_s4,s11=s11,s10=s10",
+  "[07:13:33] export exit 0",
+  "[07:13:33] POST DONE"
+ ],
+ "trained": [
+  "c15f_s3.pt",
+  "c15h_s0.pt",
+  "c15h_s1.pt",
+  "c15h_s2.pt",
+  "c15h_s3.pt",
+  "c15h_s4.pt"
+ ],
+ "evals": [
+  "c14f_s1_final.json",
+  "c14f_s1_gate.json",
+  "c14f_s2_final.json",
+  "c14f_s2_gate.json",
+  "c15f_s3_final.json",
+  "c15f_s3_gate.json",
+  "c15h_s0_final.json",
+  "c15h_s0_gate.json",
+  "c15h_s1_final.json",
+  "c15h_s1_gate.json",
+  "c15h_s2_final.json",
+  "c15h_s2_gate.json",
+  "c15h_s3_final.json",
+  "c15h_s3_gate.json",
+  "c15h_s4_final.json",
+  "c15h_s4_gate.json",
+  "c15h_s4_gen11.json",
+  "expert_final.json",
+  "gate15.json",
+  "s10_final.json",
+  "s10_gate.json",
+  "s10_gen11.json",
+  "s11_final.json",
+  "s11_gate.json",
+  "s11_gen11.json",
+  "table_final15.json",
+  "table_gen15.json"
+ ],
+ "procs": {
+  "procs_q1.txt": "0",
+  "procs_q2.txt": "0"
+ }
+}

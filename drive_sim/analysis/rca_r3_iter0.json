@@ -1,0 +1,562 @@
+{
+ "created": "2026-12-09 18:26:11",
+ "ckpt": "data/student_r3_iter0.pt",
+ "eval_file": "data/eval_r3_iter0.json",
+ "targets": [
+  100056,
+  100078,
+  100089
+ ],
+ "failures": [
+  {
+   "seed": 100056,
+   "route": "L",
+   "approach": 1,
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.6197851570133808,
+    "steps": 132
+   },
+   "events": [
+    {
+     "t": 132,
+     "type": "collision_car"
+    }
+   ],
+   "frames": 132,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 11,
+   "inbetween_frames": 0,
+   "hesitate_where": [],
+   "max_abs_lat": 0.746,
+   "lat_gt_0.6m_frames": 76,
+   "route_tokens_missing_frames": 110,
+   "pocket_max_abs_lat": 0.746,
+   "event_where": "in_box",
+   "pre_event": [
+    {
+     "t": 112,
+     "s": 69.7,
+     "v": 4.66,
+     "col": "G",
+     "stopd": -3.7,
+     "stu_len": 15.94,
+     "exp_len": 19.36,
+     "lat": -0.607,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "S",
+      "d": 2.9,
+      "v": 3.6
+     }
+    },
+    {
+     "t": 116,
+     "s": 71.62,
+     "v": 5.06,
+     "col": "G",
+     "stopd": -5.62,
+     "stu_len": 17.33,
+     "exp_len": 19.15,
+     "lat": -0.513,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "S",
+      "d": 3.1,
+      "v": 1.4
+     }
+    },
+    {
+     "t": 120,
+     "s": 73.69,
+     "v": 5.43,
+     "col": "G",
+     "stopd": -7.69,
+     "stu_len": 18.33,
+     "exp_len": 19.12,
+     "lat": -0.321,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "S",
+      "d": 3.9,
+      "v": 2.2
+     }
+    },
+    {
+     "t": 124,
+     "s": 75.85,
+     "v": 5.5,
+     "col": "G",
+     "stopd": -9.85,
+     "stu_len": 19.03,
+     "exp_len": 19.32,
+     "lat": -0.111,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "S",
+      "d": 4.9,
+      "v": 3.0
+     }
+    },
+    {
+     "t": 128,
+     "s": 78.01,
+     "v": 5.24,
+     "col": "G",
+     "stopd": -12.01,
+     "stu_len": 19.61,
+     "exp_len": 1.46,
+     "lat": 0.038,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "S",
+      "d": 5.8,
+      "v": 3.8
+     }
+    }
+   ],
+   "pre_event_rush_frames": 5
+  },
+  {
+   "seed": 100078,
+   "route": "R",
+   "approach": 3,
+   "metrics": {
+    "collision_car": 0,
+    "red": 1,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 1.0,
+    "steps": 142
+   },
+   "events": [
+    {
+     "t": 66,
+     "type": "red"
+    }
+   ],
+   "frames": 142,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 5,
+   "hesitate_where": [],
+   "max_abs_lat": 1.935,
+   "lat_gt_0.6m_frames": 27,
+   "route_tokens_missing_frames": 142,
+   "event_where": "at_stopline/crosswalk",
+   "pre_event": [
+    {
+     "t": 46,
+     "s": 63.92,
+     "v": 1.44,
+     "col": "Y",
+     "stopd": 1.33,
+     "stu_len": 1.89,
+     "exp_len": 0.83,
+     "lat": -0.106,
+     "near": {
+      "id": 11,
+      "ap": 3,
+      "turn": "R",
+      "d": 16.2,
+      "v": 5.8
+     }
+    },
+    {
+     "t": 50,
+     "s": 64.46,
+     "v": 1.26,
+     "col": "Y",
+     "stopd": 0.79,
+     "stu_len": 1.82,
+     "exp_len": 0.35,
+     "lat": -0.146,
+     "near": {
+      "id": 11,
+      "ap": 3,
+      "turn": "R",
+      "d": 17.5,
+      "v": 6.5
+     }
+    },
+    {
+     "t": 54,
+     "s": 64.94,
+     "v": 1.11,
+     "col": "Y",
+     "stopd": 0.31,
+     "stu_len": 1.73,
+     "exp_len": 0.19,
+     "lat": -0.188,
+     "near": {
+      "id": 11,
+      "ap": 3,
+      "turn": "R",
+      "d": 19.3,
+      "v": 7.1
+     }
+    },
+    {
+     "t": 58,
+     "s": 65.36,
+     "v": 1.05,
+     "col": "R",
+     "stopd": -0.11,
+     "stu_len": 1.61,
+     "exp_len": 0.23,
+     "lat": -0.229,
+     "near": {
+      "id": 5,
+      "ap": 1,
+      "turn": "R",
+      "d": 20.9,
+      "v": 2.9
+     }
+    },
+    {
+     "t": 62,
+     "s": 65.77,
+     "v": 1.09,
+     "col": "R",
+     "stopd": -0.52,
+     "stu_len": 1.99,
+     "exp_len": 0.28,
+     "lat": -0.281,
+     "near": {
+      "id": 9,
+      "ap": 2,
+      "turn": "S",
+      "d": 21.1,
+      "v": 0.0
+     }
+    },
+    {
+     "t": 66,
+     "s": 66.23,
+     "v": 1.32,
+     "col": "R",
+     "stopd": -0.98,
+     "stu_len": 3.3,
+     "exp_len": 0.35,
+     "lat": -0.35,
+     "near": {
+      "id": 9,
+      "ap": 2,
+      "turn": "S",
+      "d": 20.7,
+      "v": 0.0
+     }
+    }
+   ],
+   "pre_event_rush_frames": 0,
+   "red_detail": {
+    "t_cross": 66,
+    "t_light_change": 58,
+    "light_before": "Y",
+    "stopd_at_change": -0.11,
+    "v_at_change": 1.05,
+    "needed_decel": 11.03,
+    "expert_would_stop": false,
+    "stu_len": 1.61,
+    "exp_len": 0.23,
+    "max_overshoot_cm_while_red": 4292.0
+   }
+  },
+  {
+   "seed": 100089,
+   "route": "L",
+   "approach": 2,
+   "metrics": {
+    "collision_car": 1,
+    "red": 0,
+    "off_route": 0,
+    "timeout": 0,
+    "progress": 0.666409222284976,
+    "steps": 357
+   },
+   "events": [
+    {
+     "t": 357,
+     "type": "collision_car"
+    }
+   ],
+   "frames": 357,
+   "stopped_frames": 230,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 9,
+   "inbetween_frames": 11,
+   "hesitate_where": [],
+   "max_abs_lat": 1.507,
+   "lat_gt_0.6m_frames": 31,
+   "route_tokens_missing_frames": 329,
+   "pocket_max_abs_lat": 0.616,
+   "event_where": "in_box",
+   "pre_event": [
+    {
+     "t": 337,
+     "s": 72.9,
+     "v": 5.34,
+     "col": "G",
+     "stopd": -6.9,
+     "stu_len": 19.14,
+     "exp_len": 19.17,
+     "lat": 0.882,
+     "near": {
+      "id": 7,
+      "ap": 2,
+      "turn": "S",
+      "d": 4.5,
+      "v": 4.9
+     }
+    },
+    {
+     "t": 341,
+     "s": 75.17,
+     "v": 5.47,
+     "col": "G",
+     "stopd": -9.17,
+     "stu_len": 19.3,
+     "exp_len": 19.29,
+     "lat": 1.123,
+     "near": {
+      "id": 7,
+      "ap": 2,
+      "turn": "S",
+      "d": 4.8,
+      "v": 5.6
+     }
+    },
+    {
+     "t": 345,
+     "s": 77.52,
+     "v": 5.3,
+     "col": "G",
+     "stopd": -11.52,
+     "stu_len": 19.77,
+     "exp_len": 19.63,
+     "lat": 1.269,
+     "near": {
+      "id": 7,
+      "ap": 2,
+      "turn": "S",
+      "d": 5.3,
+      "v": 6.3
+     }
+    },
+    {
+     "t": 349,
+     "s": 79.83,
+     "v": 5.04,
+     "col": "G",
+     "stopd": -13.83,
+     "stu_len": 19.31,
+     "exp_len": 20.33,
+     "lat": 1.366,
+     "near": {
+      "id": 7,
+      "ap": 2,
+      "turn": "S",
+      "d": 6.0,
+      "v": 6.9
+     }
+    },
+    {
+     "t": 353,
+     "s": 82.05,
+     "v": 4.24,
+     "col": "G",
+     "stopd": -16.05,
+     "stu_len": 15.34,
+     "exp_len": 2.81,
+     "lat": 1.448,
+     "near": {
+      "id": 13,
+      "ap": 0,
+      "turn": "R",
+      "d": 4.3,
+      "v": 2.8
+     }
+    }
+   ],
+   "pre_event_rush_frames": 7
+  }
+ ],
+ "reference_successes": [
+  {
+   "seed": 100000,
+   "route": "R",
+   "frames": 427,
+   "stopped_frames": 241,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 5,
+   "inbetween_frames": 0,
+   "max_abs_lat": 1.089,
+   "route_tokens_missing_frames": 401
+  },
+  {
+   "seed": 100001,
+   "route": "L",
+   "frames": 183,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 23,
+   "max_abs_lat": 1.149,
+   "route_tokens_missing_frames": 164
+  },
+  {
+   "seed": 100002,
+   "route": "S",
+   "frames": 276,
+   "stopped_frames": 128,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.148,
+   "route_tokens_missing_frames": 276
+  },
+  {
+   "seed": 100003,
+   "route": "S",
+   "frames": 96,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.466,
+   "route_tokens_missing_frames": 96
+  },
+  {
+   "seed": 100004,
+   "route": "S",
+   "frames": 296,
+   "stopped_frames": 114,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.388,
+   "route_tokens_missing_frames": 288
+  },
+  {
+   "seed": 100005,
+   "route": "S",
+   "frames": 98,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.431,
+   "route_tokens_missing_frames": 98
+  },
+  {
+   "seed": 100006,
+   "route": "R",
+   "frames": 233,
+   "stopped_frames": 60,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.368,
+   "route_tokens_missing_frames": 222
+  },
+  {
+   "seed": 100007,
+   "route": "L",
+   "frames": 496,
+   "stopped_frames": 297,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 2,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.77,
+   "route_tokens_missing_frames": 473
+  },
+  {
+   "seed": 100008,
+   "route": "L",
+   "frames": 158,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 1,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.619,
+   "route_tokens_missing_frames": 158
+  },
+  {
+   "seed": 100009,
+   "route": "L",
+   "frames": 353,
+   "stopped_frames": 163,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 1,
+   "inbetween_frames": 1,
+   "max_abs_lat": 0.3,
+   "route_tokens_missing_frames": 341
+  },
+  {
+   "seed": 100010,
+   "route": "L",
+   "frames": 201,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 25,
+   "max_abs_lat": 0.907,
+   "route_tokens_missing_frames": 179
+  },
+  {
+   "seed": 100011,
+   "route": "L",
+   "frames": 340,
+   "stopped_frames": 161,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 3,
+   "inbetween_frames": 0,
+   "max_abs_lat": 0.714,
+   "route_tokens_missing_frames": 334
+  },
+  {
+   "seed": 100012,
+   "route": "L",
+   "frames": 478,
+   "stopped_frames": 320,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 1,
+   "inbetween_frames": 3,
+   "max_abs_lat": 0.621,
+   "route_tokens_missing_frames": 478
+  },
+  {
+   "seed": 100013,
+   "route": "L",
+   "frames": 180,
+   "stopped_frames": 0,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 0,
+   "inbetween_frames": 28,
+   "max_abs_lat": 0.377,
+   "route_tokens_missing_frames": 163
+  },
+  {
+   "seed": 100014,
+   "route": "L",
+   "frames": 212,
+   "stopped_frames": 21,
+   "hesitate_frames(exp go, stu wait, v<0.5)": 0,
+   "rush_frames(exp wait, stu go)": 1,
+   "inbetween_frames": 0,
+   "max_abs_lat": 2.745,
+   "route_tokens_missing_frames": 188
+  }
+ ],
+ "seconds": 23.8
+}

@@ -1,0 +1,20 @@
+[23:49:40] gate eval c13c_s0 (procs 4)
+[00:06:53] c13c_s0: GATE13 FAIL sum 887
+[00:06:54] gate eval c13f_s0 (procs 4)
+[00:23:29] c13f_s0: GATE13 FAIL sum 873
+[00:23:29] gate eval c13c_s1 (procs 4)
+[00:40:56] c13c_s1: GATE13 FAIL sum 874
+[00:40:56] gate eval c13f_s1 (procs 4)
+[00:56:26] c13f_s1: GATE13 FAIL sum 878
+[00:56:27] gate eval c13c_s2 (procs 12)
+[01:04:39] c13c_s2: GATE13 FAIL sum 889
+[01:04:40] gate eval c13f_s2 (procs 12)
+[01:12:49] c13f_s2: GATE13 FAIL sum 887
+[01:12:49] GATE DONE
+[01:12:50] final c13c_s0 done
+[01:12:51] final c13f_s0 done
+[01:23:00] final c13c_s1 done
+[01:29:18] final c13f_s1 done
+[01:35:42] final c13c_s2 done
+[01:42:03] final c13f_s2 done
+[01:42:03] GATE PIPE DONE

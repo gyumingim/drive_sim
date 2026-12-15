@@ -1,0 +1,252 @@
+{
+ "created": "2026-12-11 03:02:52",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,../drive_sim_x5/data/s4_d0.npz,../drive_sim_x5/data/s4_d1.npz,../drive_sim_x5/data/s4_d2.npz,../drive_sim_x6/data/s5_d1.npz,../drive_sim_x7/data/s6_d0.npz,../drive_sim_x7/data/s6_d1.npz,../drive_sim_x7/data/s6_d2.npz,../drive_sim_x8/data/s7s1_d1.npz,../drive_sim_x8/data/s7s1_d2.npz,../drive_sim_x8/data/s7_d0.npz,../drive_sim_x9/data/s8s0_d1.npz,../drive_sim_x10/data/c10_d0.npz,../drive_sim_x10/data/c10_d1.npz,../drive_sim_x11/data/c11_d0.npz,../drive_sim_x10/data/c10_e0.npz,../drive_sim_x12/data/c12_d0.npz,../drive_sim_x12/data/c12_u0.npz,../drive_sim_x12/data/c12_u1.npz,../drive_sim_x13/data/c13_a0.npz",
+  "out": "data/c14b_s2.pt",
+  "init": "data/student_s10.pt",
+  "epochs": 3,
+  "minutes": 45.0,
+  "bs": 512,
+  "lr": 0.0002,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 6.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "dry": 0,
+  "drop_ambig": 1,
+  "man_cap": 150,
+  "stop_weight": 1.0,
+  "w_cap": 8.0,
+  "max_clo_share": 0.0,
+  "min_uns_share": 0.0,
+  "drop_old_man": 12,
+  "recent": 5,
+  "recent_frac": 0.5,
+  "threads": 6,
+  "max_steps": 1000,
+  "seed": 2,
+  "aux_weight": 0.2,
+  "w_total_cap": 6.0,
+  "max_share": 35.0,
+  "cusp_feat": 0,
+  "zero_old_stop": 1,
+  "label_key": "wps_fix11",
+  "zero_old_cusp": 0.0,
+  "stopage": 0,
+  "stopage_zero": 0,
+  "src_mult": "uns=0.9"
+ },
+ "init": {
+  "full": "data/student_s10.pt"
+ },
+ "n_train": 6616812,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.2561019694954157,
+   "val_ade": 0.4641630947589874,
+   "val_fde": 0.8642923831939697,
+   "val_ade_by_src": {
+    "map": 0.269,
+    "rot": 0.936,
+    "uns": 0.493,
+    "obs": 0.528,
+    "clo": 0.377,
+    "aly": 1.053,
+    "sch": 0.264
+   },
+   "val_ade_man": 0.923,
+   "val_phase_acc": 0.9618,
+   "val_phase_acc_by": {
+    "cruise": 0.978,
+    "stop_hold": 0.617,
+    "stop_done_go": 1.0,
+    "lane_borrow": 0.928,
+    "turn_approach": 1.0,
+    "turn_reverse": 0.523,
+    "turn_forward": 0.966,
+    "turn_cusp": 0.75
+   },
+   "minutes": 20.76,
+   "steps": 1000
+  }
+ ],
+ "new_passes": 0.47,
+ "loss_share": {
+  "map": 15.7,
+  "rot": 5.2,
+  "uns": 31.4,
+  "obs": 15.7,
+  "clo": 27.0,
+  "aly": 2.7,
+  "sch": 2.3,
+  "turn-around (man)": 10.3
+ },
+ "loss_share_phase": {
+  "cruise": 62.5,
+  "stop_hold": 1.5,
+  "stop_done_go": 4.5,
+  "lane_borrow": 12.8,
+  "turn_approach": 8.4,
+  "turn_reverse": 3.1,
+  "turn_forward": 6.0,
+  "turn_cusp": 1.1
+ },
+ "subset_share": {
+  "overshoot_corr_clo": {
+   "n": 284,
+   "draw": 0.0032,
+   "loss": 0.0023
+  },
+  "overshoot_corr_uns+clo": {
+   "n": 2828,
+   "draw": 0.1862,
+   "loss": 0.1186
+  },
+  "creep_label_uns+clo": {
+   "n": 8598,
+   "draw": 0.8308,
+   "loss": 0.5312
+  },
+  "hold_label_uns+clo": {
+   "n": 17479,
+   "draw": 1.5116,
+   "loss": 0.9641
+  },
+  "stop_done_go": {
+   "n": 120976,
+   "draw": 5.5185,
+   "loss": 4.5383
+  },
+  "by_file": {
+   "r4_d0.npz": {
+    "draw": 4.285,
+    "loss": 3.159
+   },
+   "r4_d1.npz": {
+    "draw": 1.932,
+    "loss": 1.447
+   },
+   "r4_d2.npz": {
+    "draw": 2.101,
+    "loss": 1.567
+   },
+   "s1_d0.npz": {
+    "draw": 3.26,
+    "loss": 2.467
+   },
+   "s1_d1.npz": {
+    "draw": 1.528,
+    "loss": 1.41
+   },
+   "s1_d2.npz": {
+    "draw": 1.59,
+    "loss": 1.35
+   },
+   "s2_d0.npz": {
+    "draw": 2.193,
+    "loss": 1.815
+   },
+   "s2_d1.npz": {
+    "draw": 1.08,
+    "loss": 1.026
+   },
+   "s2_d2.npz": {
+    "draw": 0.973,
+    "loss": 0.838
+   },
+   "s3_d0.npz": {
+    "draw": 2.971,
+    "loss": 3.448
+   },
+   "s3_d1.npz": {
+    "draw": 1.405,
+    "loss": 1.703
+   },
+   "s3_d2.npz": {
+    "draw": 1.298,
+    "loss": 1.532
+   },
+   "s4_d0.npz": {
+    "draw": 3.043,
+    "loss": 3.695
+   },
+   "s4_d1.npz": {
+    "draw": 1.316,
+    "loss": 1.611
+   },
+   "s4_d2.npz": {
+    "draw": 1.367,
+    "loss": 1.625
+   },
+   "s5_d1.npz": {
+    "draw": 1.42,
+    "loss": 1.559
+   },
+   "s6_d0.npz": {
+    "draw": 0.79,
+    "loss": 0.537
+   },
+   "s6_d1.npz": {
+    "draw": 1.469,
+    "loss": 1.689
+   },
+   "s6_d2.npz": {
+    "draw": 1.446,
+    "loss": 1.664
+   },
+   "s7s1_d1.npz": {
+    "draw": 1.039,
+    "loss": 1.242
+   },
+   "s7s1_d2.npz": {
+    "draw": 1.161,
+    "loss": 1.463
+   },
+   "s7_d0.npz": {
+    "draw": 1.244,
+    "loss": 1.351
+   },
+   "s8s0_d1.npz": {
+    "draw": 1.137,
+    "loss": 1.469
+   },
+   "c10_d0.npz": {
+    "draw": 1.129,
+    "loss": 1.418
+   },
+   "c10_d1.npz": {
+    "draw": 1.153,
+    "loss": 1.429
+   },
+   "c11_d0.npz": {
+    "draw": 1.214,
+    "loss": 1.406
+   },
+   "c10_e0.npz": {
+    "draw": 6.97,
+    "loss": 12.087
+   },
+   "c12_d0.npz": {
+    "draw": 16.111,
+    "loss": 19.113
+   },
+   "c12_u0.npz": {
+    "draw": 14.576,
+    "loss": 11.242
+   },
+   "c12_u1.npz": {
+    "draw": 7.45,
+    "loss": 5.026
+   },
+   "c13_a0.npz": {
+    "draw": 11.349,
+    "loss": 8.611
+   }
+  }
+ },
+ "train_minutes": 20.76
+}

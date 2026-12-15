@@ -1,0 +1,56 @@
+{
+ "created": "2026-12-09 18:20:42",
+ "r3_d0_episode0": {
+  "perceived": {
+   "match_stored": true,
+   "cars_per_frame": 7.26,
+   "peds_per_frame": 0.0,
+   "frames": 156
+  },
+  "privileged": {
+   "match_stored": false,
+   "cars_per_frame": 7.48,
+   "peds_per_frame": 0.0,
+   "frames": 156
+  },
+  "stored_cars_per_frame": 7.26
+ },
+ "r3_d0_episode1": {
+  "perceived": {
+   "match_stored": true,
+   "cars_per_frame": 12.39,
+   "peds_per_frame": 0.56,
+   "frames": 71
+  },
+  "privileged": {
+   "match_stored": false,
+   "cars_per_frame": 13.11,
+   "peds_per_frame": 0.58,
+   "frames": 71
+  },
+  "stored_cars_per_frame": 12.39
+ },
+ "r3_d1_episode5000": {
+  "perceived": {
+   "match_stored": true,
+   "cars_per_frame": 12.58,
+   "peds_per_frame": 0.0,
+   "frames": 76
+  },
+  "privileged": {
+   "match_stored": false,
+   "cars_per_frame": 13.36,
+   "peds_per_frame": 0.0,
+   "frames": 76
+  },
+  "stored_cars_per_frame": 12.58
+ },
+ "hidden_share_per_frame": {
+  "mean_total": 0.218,
+  "mean_occluded": 0.203,
+  "mean_out_of_range": 0.015,
+  "p90_total": 0.5,
+  "frames": 8776,
+  "seeds": "100000-100029"
+ }
+}

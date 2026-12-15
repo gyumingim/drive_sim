@@ -1,0 +1,2 @@
+[09:25:19] eval s12 procs 2 (training procs 2)
+[09:25:39] eval expert procs 2 (training procs 2)

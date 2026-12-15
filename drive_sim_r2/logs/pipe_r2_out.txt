@@ -1,0 +1,1 @@
+pipe_r2.sh: line 10: pgrep: command not found

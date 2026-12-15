@@ -1,0 +1,1 @@
+{'map/cdag': 1.78, 'rot/cdag': 1.0, 'uns/cdag': 8.63, 'obs/cdag': 1.08, 'clo/cdag': 0.96, 'aly/cdag': 0.93, 'sch/cdag': 0.62}

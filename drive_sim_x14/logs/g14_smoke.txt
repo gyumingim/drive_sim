@@ -1,0 +1,318 @@
+{
+ "created": "2026-12-11 01:53:39",
+ "code": "drive_sim_x14",
+ "argv": [
+  "gen_s.py",
+  "--episodes",
+  "24",
+  "--seed0",
+  "9990300",
+  "--map_frac",
+  "0",
+  "--fams",
+  "clo",
+  "--levels",
+  "0",
+  "--policy",
+  "data/student_s10.pt",
+  "--out",
+  "diag/smoke/pt_smoke.npz",
+  "--procs",
+  "12"
+ ],
+ "uns_wide12": false,
+ "allway13": false,
+ "uns_ctrl13": "",
+ "dual10": false,
+ "dual11": true,
+ "expert_fix11_default": false,
+ "stop_back11": 0.8,
+ "expert_fix10_default": false,
+ "expert_a10": 0.3,
+ "episodes": 24,
+ "seed0": 9990300,
+ "samples": 3393,
+ "policy": "data/student_s10.pt",
+ "levels": [
+  0.0
+ ],
+ "map_frac": 0.0,
+ "fams": [
+  "clo"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "clo": {
+   "n": 24,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.9025
+  }
+ },
+ "samples_by_src": {
+  "3": 3393
+ },
+ "man_samples": 627,
+ "map_kinds": {
+  "clo": 24
+ },
+ "near_violators": {},
+ "ambush": {
+  "None": 24
+ },
+ "skipped": [],
+ "pert14": true,
+ "pert_summary": {
+  "none": 1,
+  "over": 2,
+  "fast": 2,
+  "under": 0,
+  "lat": 1
+ },
+ "pert_samples": {
+  "0": 3350,
+  "1": 31,
+  "2": 12,
+  "3": 0,
+  "4": 0
+ },
+ "pert_episodes": [
+  {
+   "seed": 9990300,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990301,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990302,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990303,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990304,
+   "log": [
+    {
+     "kind": "over",
+     "route": 8,
+     "t": 499,
+     "trig_t": 664,
+     "trig_d": 1.46
+    }
+   ],
+   "stop_viol": 1,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990305,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990306,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990307,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990308,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990309,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990310,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990311,
+   "log": [
+    {
+     "kind": "lat",
+     "route": 8,
+     "t": 460,
+     "trig_t": 560,
+     "trig_d": 5.85
+    }
+   ],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990312,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990313,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990314,
+   "log": [
+    {
+     "kind": "none",
+     "route": 8,
+     "t": 365
+    }
+   ],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990315,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990316,
+   "log": [
+    {
+     "kind": "fast",
+     "route": 8,
+     "t": 479,
+     "trig_t": 607,
+     "trig_d": 7.3
+    }
+   ],
+   "stop_viol": 1,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990317,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990318,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990319,
+   "log": [
+    {
+     "kind": "over",
+     "route": 8,
+     "t": 391,
+     "trig_t": 536,
+     "trig_d": 1.53
+    }
+   ],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990320,
+   "log": [
+    {
+     "kind": "lat",
+     "route": 8,
+     "t": 447
+    }
+   ],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990321,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990322,
+   "log": [],
+   "stop_viol": 0,
+   "coll_car": 0,
+   "completed": 1
+  },
+  {
+   "seed": 9990323,
+   "log": [
+    {
+     "kind": "fast",
+     "route": 8,
+     "t": 437,
+     "trig_t": 562,
+     "trig_d": 7.65
+    }
+   ],
+   "stop_viol": 1,
+   "coll_car": 0,
+   "completed": 1
+  }
+ ],
+ "seconds": 8.6
+}

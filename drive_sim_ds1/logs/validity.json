@@ -1,0 +1,1203 @@
+{
+ "created": "2026-12-15 12:19:38",
+ "clean": "../drive_sim_d1/data/eval_s/expert_evalr2.json",
+ "clean_created": "2026-12-13 23:57:24",
+ "conds": {
+  "D-all": {
+   "sub": "all",
+   "n": 5400,
+   "succ_clean": 5259,
+   "succ_ds": 5259,
+   "fault_clean": 14,
+   "fault_ds": 14,
+   "flips": 0,
+   "steps_diff": 0,
+   "cf_steps": 938147,
+   "cf_max": 0.0,
+   "cf_big": 0,
+   "min_ego_d": 6.0,
+   "overlap_car_steps": 25,
+   "overlap_ped_steps": 11,
+   "steps": 1929452,
+   "drop_car_steps": 0,
+   "drop_ped_steps": 0,
+   "drop_obj_steps": 0,
+   "rules": {
+    "success change <= 0.5 pp": true,
+    "family success change <= 1 pp": true,
+    "fault change <= 3": true,
+    "counterfactual zero >= 99.9 % steps": true,
+    "min ghost-ego distance >= 4 m": true,
+    "ghost car overlap <= 1 % steps": true
+   },
+   "passed": true,
+   "families": {
+    "obs": {
+     "n": 600,
+     "succ_clean": 99.67,
+     "succ_ds": 99.67,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.999,
+     "seen_mean": 6.31,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.95,
+      "park": 2.0,
+      "obj": 2.37
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 196903
+    },
+    "uns": {
+     "n": 1400,
+     "succ_clean": 95.0,
+     "succ_ds": 95.0,
+     "d_pp": 0.0,
+     "fault_clean": 4,
+     "fault_ds": 4,
+     "seen_frac": 1.0,
+     "seen_mean": 7.07,
+     "seen_by": {
+      "car": 0.36,
+      "ped": 2.08,
+      "park": 2.07,
+      "obj": 2.56
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 1.81,
+      "car_spawned": 5.46
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 542874
+    },
+    "rot": {
+     "n": 500,
+     "succ_clean": 95.2,
+     "succ_ds": 95.2,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 1.0,
+     "seen_mean": 8.01,
+     "seen_by": {
+      "car": 1.0,
+      "ped": 2.21,
+      "park": 2.13,
+      "obj": 2.67
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 4.87,
+      "car_spawned": 13.35
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 232722
+    },
+    "clo": {
+     "n": 600,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 1.0,
+     "seen_mean": 6.46,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.84,
+      "park": 1.85,
+      "obj": 2.77
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 230380
+    },
+    "aly": {
+     "n": 500,
+     "succ_clean": 99.4,
+     "succ_ds": 99.4,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 0.619,
+     "seen_mean": 1.23,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.12,
+      "park": 0.24,
+      "obj": 0.87
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 130651
+    },
+    "sch": {
+     "n": 500,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 1.0,
+     "seen_mean": 5.54,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.56,
+      "park": 1.6,
+      "obj": 2.39
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 115995
+    },
+    "sig": {
+     "n": 500,
+     "succ_clean": 97.0,
+     "succ_ds": 97.0,
+     "d_pp": 0.0,
+     "fault_clean": 1,
+     "fault_ds": 1,
+     "seen_frac": 0.999,
+     "seen_mean": 5.91,
+     "seen_by": {
+      "car": 1.01,
+      "ped": 2.41,
+      "park": 2.5,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 2.84,
+      "car_spawned": 9.32
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 204899
+    },
+    "unseen": {
+     "n": 800,
+     "succ_clean": 96.62,
+     "succ_ds": 96.62,
+     "d_pp": 0.0,
+     "fault_clean": 5,
+     "fault_ds": 5,
+     "seen_frac": 1.0,
+     "seen_mean": 6.53,
+     "seen_by": {
+      "car": 1.07,
+      "ped": 2.69,
+      "park": 2.76,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 2.55,
+      "car_spawned": 7.2
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 275028
+    }
+   }
+  },
+  "D-car": {
+   "sub": "third",
+   "n": 1810,
+   "succ_clean": 1757,
+   "succ_ds": 1757,
+   "fault_clean": 6,
+   "fault_ds": 6,
+   "flips": 0,
+   "steps_diff": 0,
+   "cf_steps": 102285,
+   "cf_max": 0.0,
+   "cf_big": 0,
+   "min_ego_d": 6.0,
+   "overlap_car_steps": 6,
+   "overlap_ped_steps": 0,
+   "steps": 651049,
+   "drop_car_steps": 0,
+   "drop_ped_steps": 0,
+   "drop_obj_steps": 0,
+   "rules": {
+    "success change <= 0.5 pp": true,
+    "family success change <= 1 pp": true,
+    "fault change <= 3": true,
+    "counterfactual zero >= 99.9 % steps": true,
+    "min ghost-ego distance >= 4 m": true,
+    "ghost car overlap <= 1 % steps": true
+   },
+   "passed": true,
+   "families": {
+    "obs": {
+     "n": 200,
+     "succ_clean": 99.5,
+     "succ_ds": 99.5,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 68208
+    },
+    "uns": {
+     "n": 468,
+     "succ_clean": 94.02,
+     "succ_ds": 94.02,
+     "d_pp": 0.0,
+     "fault_clean": 3,
+     "fault_ds": 3,
+     "seen_frac": 0.274,
+     "seen_mean": 0.34,
+     "seen_by": {
+      "car": 0.34,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 1.79,
+      "car_spawned": 5.35
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 185042
+    },
+    "rot": {
+     "n": 168,
+     "succ_clean": 95.24,
+     "succ_ds": 95.24,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.661,
+     "seen_mean": 1.07,
+     "seen_by": {
+      "car": 1.07,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 4.88,
+      "car_spawned": 13.17
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 76817
+    },
+    "clo": {
+     "n": 200,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 77793
+    },
+    "aly": {
+     "n": 168,
+     "succ_clean": 98.81,
+     "succ_ds": 98.81,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 43699
+    },
+    "sch": {
+     "n": 168,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 38872
+    },
+    "sig": {
+     "n": 170,
+     "succ_clean": 96.47,
+     "succ_ds": 96.47,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.641,
+     "seen_mean": 0.97,
+     "seen_by": {
+      "car": 0.97,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.86,
+      "car_spawned": 9.53
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 72249
+    },
+    "unseen": {
+     "n": 268,
+     "succ_clean": 97.01,
+     "succ_ds": 97.01,
+     "d_pp": 0.0,
+     "fault_clean": 1,
+     "fault_ds": 1,
+     "seen_frac": 0.647,
+     "seen_mean": 1.07,
+     "seen_by": {
+      "car": 1.07,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.55,
+      "car_spawned": 6.85
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 88369
+    }
+   }
+  },
+  "D-ped": {
+   "sub": "third",
+   "n": 1810,
+   "succ_clean": 1757,
+   "succ_ds": 1757,
+   "fault_clean": 6,
+   "fault_ds": 6,
+   "flips": 0,
+   "steps_diff": 0,
+   "cf_steps": 294649,
+   "cf_max": 0.0,
+   "cf_big": 0,
+   "min_ego_d": 6.47,
+   "overlap_car_steps": 0,
+   "overlap_ped_steps": 11,
+   "steps": 651049,
+   "drop_car_steps": 0,
+   "drop_ped_steps": 0,
+   "drop_obj_steps": 0,
+   "rules": {
+    "success change <= 0.5 pp": true,
+    "family success change <= 1 pp": true,
+    "fault change <= 3": true,
+    "counterfactual zero >= 99.9 % steps": true,
+    "min ghost-ego distance >= 4 m": true,
+    "ghost car overlap <= 1 % steps": true
+   },
+   "passed": true,
+   "families": {
+    "obs": {
+     "n": 200,
+     "succ_clean": 99.5,
+     "succ_ds": 99.5,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.938,
+     "seen_mean": 1.9,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.9,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 68208
+    },
+    "uns": {
+     "n": 468,
+     "succ_clean": 94.02,
+     "succ_ds": 94.02,
+     "d_pp": 0.0,
+     "fault_clean": 3,
+     "fault_ds": 3,
+     "seen_frac": 0.986,
+     "seen_mean": 2.12,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 2.12,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 1.79,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 185042
+    },
+    "rot": {
+     "n": 168,
+     "succ_clean": 95.24,
+     "succ_ds": 95.24,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.956,
+     "seen_mean": 2.23,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 2.23,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 4.88,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 76817
+    },
+    "clo": {
+     "n": 200,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.923,
+     "seen_mean": 1.83,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.83,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 77793
+    },
+    "aly": {
+     "n": 168,
+     "succ_clean": 98.81,
+     "succ_ds": 98.81,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 0.105,
+     "seen_mean": 0.12,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.12,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 43699
+    },
+    "sch": {
+     "n": 168,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.905,
+     "seen_mean": 1.56,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 1.56,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 38872
+    },
+    "sig": {
+     "n": 170,
+     "succ_clean": 96.47,
+     "succ_ds": 96.47,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.978,
+     "seen_mean": 2.34,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 2.34,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 2.86,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 72249
+    },
+    "unseen": {
+     "n": 268,
+     "succ_clean": 97.01,
+     "succ_ds": 97.01,
+     "d_pp": 0.0,
+     "fault_clean": 1,
+     "fault_ds": 1,
+     "seen_frac": 0.996,
+     "seen_mean": 2.67,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 2.67,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 3.0,
+      "obj": 0.0,
+      "tails": 2.55,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 88369
+    }
+   }
+  },
+  "D-park": {
+   "sub": "third",
+   "n": 1810,
+   "succ_clean": 1757,
+   "succ_ds": 1757,
+   "fault_clean": 6,
+   "fault_ds": 6,
+   "flips": 0,
+   "steps_diff": 0,
+   "cf_steps": 293410,
+   "cf_max": 0.0,
+   "cf_big": 0,
+   "min_ego_d": 6.5,
+   "overlap_car_steps": 0,
+   "overlap_ped_steps": 0,
+   "steps": 651049,
+   "drop_car_steps": 0,
+   "drop_ped_steps": 0,
+   "drop_obj_steps": 0,
+   "rules": {
+    "success change <= 0.5 pp": true,
+    "family success change <= 1 pp": true,
+    "fault change <= 3": true,
+    "counterfactual zero >= 99.9 % steps": true,
+    "min ghost-ego distance >= 4 m": true,
+    "ghost car overlap <= 1 % steps": true
+   },
+   "passed": true,
+   "families": {
+    "obs": {
+     "n": 200,
+     "succ_clean": 99.5,
+     "succ_ds": 99.5,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.951,
+     "seen_mean": 2.01,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 2.01,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 68208
+    },
+    "uns": {
+     "n": 468,
+     "succ_clean": 94.02,
+     "succ_ds": 94.02,
+     "d_pp": 0.0,
+     "fault_clean": 3,
+     "fault_ds": 3,
+     "seen_frac": 0.951,
+     "seen_mean": 2.04,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 2.04,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 1.79,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 185042
+    },
+    "rot": {
+     "n": 168,
+     "succ_clean": 95.24,
+     "succ_ds": 95.24,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.921,
+     "seen_mean": 2.16,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 2.16,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 4.88,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 76817
+    },
+    "clo": {
+     "n": 200,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.937,
+     "seen_mean": 1.84,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 1.84,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 77793
+    },
+    "aly": {
+     "n": 168,
+     "succ_clean": 98.81,
+     "succ_ds": 98.81,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 0.209,
+     "seen_mean": 0.25,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.25,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 43699
+    },
+    "sch": {
+     "n": 168,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.917,
+     "seen_mean": 1.62,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 1.62,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 38872
+    },
+    "sig": {
+     "n": 170,
+     "succ_clean": 96.47,
+     "succ_ds": 96.47,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.972,
+     "seen_mean": 2.48,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 2.48,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.86,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 72249
+    },
+    "unseen": {
+     "n": 268,
+     "succ_clean": 97.01,
+     "succ_ds": 97.01,
+     "d_pp": 0.0,
+     "fault_clean": 1,
+     "fault_ds": 1,
+     "seen_frac": 0.998,
+     "seen_mean": 2.77,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 2.77,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 3.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.55,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 88369
+    }
+   }
+  },
+  "D-obj": {
+   "sub": "third",
+   "n": 1810,
+   "succ_clean": 1757,
+   "succ_ds": 1757,
+   "fault_clean": 6,
+   "fault_ds": 6,
+   "flips": 0,
+   "steps_diff": 0,
+   "cf_steps": 231536,
+   "cf_max": 0.0,
+   "cf_big": 0,
+   "min_ego_d": 6.44,
+   "overlap_car_steps": 0,
+   "overlap_ped_steps": 0,
+   "steps": 651049,
+   "drop_car_steps": 0,
+   "drop_ped_steps": 0,
+   "drop_obj_steps": 0,
+   "rules": {
+    "success change <= 0.5 pp": true,
+    "family success change <= 1 pp": true,
+    "fault change <= 3": true,
+    "counterfactual zero >= 99.9 % steps": true,
+    "min ghost-ego distance >= 4 m": true,
+    "ghost car overlap <= 1 % steps": true
+   },
+   "passed": true,
+   "families": {
+    "obs": {
+     "n": 200,
+     "succ_clean": 99.5,
+     "succ_ds": 99.5,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.972,
+     "seen_mean": 2.33,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 2.33
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 68208
+    },
+    "uns": {
+     "n": 468,
+     "succ_clean": 94.02,
+     "succ_ds": 94.02,
+     "d_pp": 0.0,
+     "fault_clean": 3,
+     "fault_ds": 3,
+     "seen_frac": 0.996,
+     "seen_mean": 2.57,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 2.57
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 1.79,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 185042
+    },
+    "rot": {
+     "n": 168,
+     "succ_clean": 95.24,
+     "succ_ds": 95.24,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.989,
+     "seen_mean": 2.64,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 2.64
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 4.88,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 76817
+    },
+    "clo": {
+     "n": 200,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.992,
+     "seen_mean": 2.79,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 2.79
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 77793
+    },
+    "aly": {
+     "n": 168,
+     "succ_clean": 98.81,
+     "succ_ds": 98.81,
+     "d_pp": 0.0,
+     "fault_clean": 2,
+     "fault_ds": 2,
+     "seen_frac": 0.529,
+     "seen_mean": 0.84,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.84
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 43699
+    },
+    "sch": {
+     "n": 168,
+     "succ_clean": 100.0,
+     "succ_ds": 100.0,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.98,
+     "seen_mean": 2.35,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 2.35
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 3.0,
+      "tails": 0.0,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 38872
+    },
+    "sig": {
+     "n": 170,
+     "succ_clean": 96.47,
+     "succ_ds": 96.47,
+     "d_pp": 0.0,
+     "fault_clean": 0,
+     "fault_ds": 0,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.86,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 72249
+    },
+    "unseen": {
+     "n": 268,
+     "succ_clean": 97.01,
+     "succ_ds": 97.01,
+     "d_pp": 0.0,
+     "fault_clean": 1,
+     "fault_ds": 1,
+     "seen_frac": 0.0,
+     "seen_mean": 0.0,
+     "seen_by": {
+      "car": 0.0,
+      "ped": 0.0,
+      "park": 0.0,
+      "obj": 0.0
+     },
+     "placed": {
+      "park": 0.0,
+      "ped": 0.0,
+      "obj": 0.0,
+      "tails": 2.55,
+      "car_spawned": 0.0
+     },
+     "drop_car_steps": 0,
+     "drop_ped_steps": 0,
+     "steps": 88369
+    }
+   }
+  }
+ },
+ "passed": true
+}

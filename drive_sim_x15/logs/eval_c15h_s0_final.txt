@@ -1,0 +1,9 @@
+200/1600 53s
+400/1600 116s
+600/1600 177s
+800/1600 241s
+1000/1600 350s
+1200/1600 384s
+1400/1600 400s
+1600/1600 424s
+EVAL13 c15h_s0 final {"clo": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 103, "turnaround_ok": 103, "postturn_viol": 0, "postturn_car_coll": 0, "postturn_car_fault": 0}, "uns_aw": {"n": 100, "ok": 95, "fault": 5, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "uns": {"n": 500, "ok": 396, "fault": 24, "unavoid": 34, "red": 0, "timeout": 46, "off": 0}, "rot": {"n": 200, "ok": 181, "fault": 11, "unavoid": 0, "red": 0, "timeout": 5, "off": 3}, "obs": {"n": 200, "ok": 177, "fault": 9, "unavoid": 0, "red": 0, "timeout": 14, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 425s

@@ -1,0 +1,13 @@
+[19:16:24] c11c_s0 (data/c11c_s0.pt) seeds 920000.. x200 fams clo
+EVAL c11c_s0_final10 {"scen_clo_test": {"n": 200, "success": 0.92, "timeout": 0.0, "coll_any": 0.005, "coll_fault": 0.005, "reroute": "90/90", "turnaround": "94/109"}} 157s
+[19:19:02] c11f_s0 (data/c11f_s0.pt) seeds 920000.. x200 fams clo
+EVAL c11f_s0_final10 {"scen_clo_test": {"n": 200, "success": 0.99, "timeout": 0.0, "coll_any": 0.01, "coll_fault": 0.01, "reroute": "90/90", "turnaround": "108/109"}} 153s
+[19:21:36] c11s_s0 (data/c11s_s0.pt) seeds 920000.. x200 fams clo
+EVAL c11s_s0_final10 {"scen_clo_test": {"n": 200, "success": 0.995, "timeout": 0.0, "coll_any": 0.005, "coll_fault": 0.005, "reroute": "90/90", "turnaround": "109/110"}} 165s
+[19:24:23] c11c_s1 (data/c11c_s1.pt) seeds 920000.. x200 fams clo
+EVAL c11c_s1_final10 {"scen_clo_test": {"n": 200, "success": 0.98, "timeout": 0.0, "coll_any": 0.005, "coll_fault": 0.005, "reroute": "90/90", "turnaround": "106/110"}} 158s
+[19:27:03] c11f_s1 (data/c11f_s1.pt) seeds 920000.. x200 fams clo
+EVAL c11f_s1_final10 {"scen_clo_test": {"n": 200, "success": 0.995, "timeout": 0.0, "coll_any": 0.005, "coll_fault": 0.005, "reroute": "90/90", "turnaround": "109/110"}} 156s
+[19:29:41] c11s_s1 (data/c11s_s1.pt) seeds 920000.. x200 fams clo
+EVAL c11s_s1_final10 {"scen_clo_test": {"n": 200, "success": 0.96, "timeout": 0.0, "coll_any": 0.01, "coll_fault": 0.01, "reroute": "90/90", "turnaround": "102/110"}} 157s
+[19:32:19] FINAL EVAL DONE final10

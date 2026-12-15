@@ -1,0 +1,62 @@
+{
+ "created": "2026-12-09 21:14:52",
+ "episodes": 1500,
+ "seed0": 4000000,
+ "samples": 278975,
+ "policy": "data/student_r4.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics": {
+  "collision_car": 0.02,
+  "collision_ped": 0.006,
+  "red": 0.0006666666666666666,
+  "off_route": 0.0,
+  "completed": 0.92,
+  "coll_fault": 0.009333333333333334,
+  "coll_unavoid": 0.016666666666666666,
+  "progress": 0.95973671849201,
+  "steps": 371.51533333333333,
+  "avg_speed": 3.0188146909599745,
+  "timeout": 0.054
+ },
+ "map_kinds": {
+  "skew": 302,
+  "tee": 305,
+  "double": 232,
+  "four": 418,
+  "curve": 243
+ },
+ "near_violators": {
+  "dash": 489,
+  "distr": 591,
+  "redrun": 107,
+  "cutin": 814,
+  "aggr": 1019
+ },
+ "ambush": {
+  "dash": 199,
+  "None": 739,
+  "distr": 189,
+  "redrun": 199,
+  "cutin": 174
+ },
+ "seconds": 474.8
+}

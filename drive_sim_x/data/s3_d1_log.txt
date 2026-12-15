@@ -1,0 +1,141 @@
+250/1200 episodes, 78s
+500/1200 episodes, 139s
+750/1200 episodes, 202s
+1000/1200 episodes, 272s
+{
+ "created": "2026-12-10 01:29:01",
+ "episodes": 1200,
+ "seed0": 14000000,
+ "samples": 209020,
+ "policy": "data/student_s3_iter0.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.25,
+ "fams": [
+  "rot",
+  "uns",
+  "obs",
+  "obs",
+  "obs",
+  "clo",
+  "clo",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "obs": {
+   "n": 264,
+   "completed": 0.8902,
+   "collision_car": 0.0114,
+   "collision_ped": 0.0,
+   "timeout": 0.0985,
+   "avg_speed": 7.0182
+  },
+  "clo": {
+   "n": 251,
+   "completed": 0.8845,
+   "collision_car": 0.0398,
+   "collision_ped": 0.0,
+   "timeout": 0.0757,
+   "avg_speed": 7.4356
+  },
+  "rot": {
+   "n": 104,
+   "completed": 0.9135,
+   "collision_car": 0.0288,
+   "collision_ped": 0.0,
+   "timeout": 0.0577,
+   "avg_speed": 4.291
+  },
+  "map": {
+   "n": 284,
+   "completed": 0.9437,
+   "collision_car": 0.0141,
+   "collision_ped": 0.0,
+   "timeout": 0.0423,
+   "avg_speed": 3.0698
+  },
+  "aly": {
+   "n": 101,
+   "completed": 0.9703,
+   "collision_car": 0.0297,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.6024
+  },
+  "sch": {
+   "n": 97,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.8278
+  },
+  "uns": {
+   "n": 99,
+   "completed": 0.8485,
+   "collision_car": 0.0606,
+   "collision_ped": 0.0303,
+   "timeout": 0.0606,
+   "avg_speed": 2.6953
+  }
+ },
+ "samples_by_src": {
+  "-1": 51635,
+  "0": 24575,
+  "1": 19450,
+  "2": 45403,
+  "3": 44611,
+  "4": 12140,
+  "5": 11206
+ },
+ "man_samples": 16518,
+ "map_kinds": {
+  "clo": 251,
+  "obs": 264,
+  "tee": 64,
+  "curve": 36,
+  "uns": 99,
+  "rot": 104,
+  "double": 45,
+  "sch": 97,
+  "four": 92,
+  "skew": 47,
+  "aly": 101
+ },
+ "near_violators": {
+  "distr": 105,
+  "aggr": 205,
+  "dash": 95,
+  "redrun": 20,
+  "cutin": 160
+ },
+ "ambush": {
+  "None": 1064,
+  "distr": 33,
+  "dash": 37,
+  "redrun": 34,
+  "cutin": 32
+ },
+ "skipped": [],
+ "seconds": 311.8
+}

@@ -1,0 +1,5 @@
+[15:21:33] c10f_s1 train (from s8s0) --cusp_feat 1 --label_key wps_fix10 --zero_old_cusp 1.7
+{"epoch": 1, "train_l1": 0.26984403793897394, "val_ade": 0.45486366748809814, "val_fde": 0.8424398303031921, "val_ade_by_src": {"map": 0.239, "rot": 0.919, "uns": 0.49, "obs": 0.565, "clo": 0.434, "aly": 0.934, "sch": 0.265}, "val_ade_man": 1.136, "val_phase_acc": 0.96, "val_phase_acc_by": {"cruise": 0.984, "stop_hold": 0.458, "stop_done_go": 0.962, "lane_borrow": 0.926, "turn_approach": 1.0, "tur
+time budget reached
+done 45.82 min
+[16:07:52] DONE c10f_s1

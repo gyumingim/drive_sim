@@ -1,0 +1,79 @@
+{
+ "created": "2026-12-11 07:15:04",
+ "inputs": [
+  "data/eval_s/s10_gen11.json",
+  "data/eval_s/s11_gen11.json",
+  "data/eval_s/c15h_s4_gen11.json"
+ ],
+ "table": {
+  "s10": {
+   "seen": {
+    "n": 150,
+    "ok": 141,
+    "fault": 1
+   },
+   "unseen": {
+    "n": 100,
+    "ok": 75,
+    "fault": 12
+   },
+   "created": "2026-12-11 02:14:30",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "CTRL_FIX9": true,
+    "EXPERT_FIX11": false,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13": "",
+    "code13": "drive_sim_x13"
+   }
+  },
+  "s11": {
+   "seen": {
+    "n": 150,
+    "ok": 141,
+    "fault": 0
+   },
+   "unseen": {
+    "n": 100,
+    "ok": 77,
+    "fault": 10
+   },
+   "created": "2026-12-11 02:40:35",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "CTRL_FIX9": true,
+    "EXPERT_FIX11": false,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13": "",
+    "code13": "drive_sim_x13"
+   }
+  },
+  "c15h_s4": {
+   "seen": {
+    "n": 150,
+    "ok": 142,
+    "fault": 0
+   },
+   "unseen": {
+    "n": 100,
+    "ok": 76,
+    "fault": 12
+   },
+   "created": "2026-12-11 07:13:55",
+   "flags": {
+    "EXPERT_FIX10": false,
+    "EXPERT_A10": 0.3,
+    "CTRL_FIX9": true,
+    "EXPERT_FIX11": false,
+    "UNS_WIDE12": false,
+    "ALLWAY13": false,
+    "UNS_CTRL13": "",
+    "code13": "drive_sim_x13"
+   }
+  }
+ }
+}

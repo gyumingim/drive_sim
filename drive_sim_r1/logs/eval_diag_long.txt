@@ -1,0 +1,4 @@
+250/950 86s
+500/950 154s
+750/950 182s
+EVALR1 diag_long_s0 {"obs": {"n": 120, "success": 0.9083, "fault": 2}, "uns": {"n": 210, "success": 0.9, "fault": 3}, "rot": {"n": 100, "success": 0.94, "fault": 2}, "clo": {"n": 120, "success": 1.0, "fault": 0}, "aly": {"n": 100, "success": 0.99, "fault": 1}, "sch": {"n": 100, "success": 1.0, "fault": 0}, "sig": {"n": 100, "success": 0.93, "fault": 0}, "unseen": {"n": 100, "success": 0.79, "fault": 12}} {"summary_score": 0.9323, "total_fault_rate": 0.02105, "total_fault": 20, "total_n": 950, "families": 8} 226s

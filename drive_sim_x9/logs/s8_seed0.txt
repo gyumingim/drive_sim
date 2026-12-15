@@ -1,0 +1,18 @@
+[13:07:14] s8s0 dry (loss shares)
+start x man cap 8.0: 71310 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14959 of 80927 weighted man samples
+total weight cap 6.0: 5964 samples capped
+new-data share 0.5: 309713 new train samples, ~90.72 passes over them
+expected loss share % {"map": 19.7, "rot": 8.1, "uns": 13.6, "obs": 22.4, "clo": 28.7, "aly": 4.1, "sch": 3.4, "turn-around (man)": 11.0}
+expected loss share by phase % {"cruise": 58.1, "stop_hold": 1.4, "stop_done_go": 2.5, "lane_borrow": 18.2, "turn_approach": 8.9, "turn_reverse": 3.3, "turn_forward": 6.2, "turn_cusp": 1.4}
+dry run: shares only
+[13:07:44] s8s0 train (from s7)
+{"epoch": 1, "train_l1": 0.2739099541064855, "val_ade": 0.4456016719341278, "val_fde": 0.8182949423789978, "val_ade_by_src": {"map": 0.261, "rot": 0.807, "uns": 0.423, "obs": 0.561, "clo": 0.436, "aly": 0.942, "sch": 0.278}, "val_ade_man": 1.143, "val_phase_acc": 0.9617, "val_phase_acc_by": {"cruise": 0.982, "stop_hold": 0.584, "stop_done_go": 0.992, "lane_borrow": 0.927, "turn_approach": 1.0, "turn_reverse": 0.4, "turn_forward": 0.956, "turn_cusp": 0.694}, "minutes": 22.22, "steps": 925}
+time budget reached
+done 22.22 min
+[13:30:23] s8s0 gate eval
+gate eval s8s0 done 13:53:52
+[13:53:52] PIPELINE DONE s8s0

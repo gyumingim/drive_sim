@@ -1,0 +1,506 @@
+{
+ "created": "2026-12-13 22:38:41",
+ "inputs": [
+  "diag/e1_fail_evalr1.json",
+  "diag/e1_fail_int2.json"
+ ],
+ "by": [
+  {
+   "suite": "evalr1",
+   "family": "aly",
+   "out": "fault",
+   "cause": "rude_violator",
+   "n": 4
+  },
+  {
+   "suite": "evalr1",
+   "family": "clo",
+   "out": "timeout",
+   "cause": "maneuver_stuck",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "obs",
+   "out": "timeout",
+   "cause": "deadlock_mutual_yield",
+   "n": 35
+  },
+  {
+   "suite": "evalr1",
+   "family": "obs",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "obs",
+   "out": "timeout",
+   "cause": "vis_wait",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "family": "obs",
+   "out": "timeout",
+   "cause": "zone_multi",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "fault",
+   "cause": "gap_or_contact_other",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 12
+  },
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 15
+  },
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "timeout",
+   "cause": "zone_multi",
+   "n": 2
+  },
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "unavoid",
+   "cause": "hit_while_stopped",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "sig",
+   "out": "fault",
+   "cause": "gap_or_contact_other",
+   "n": 2
+  },
+  {
+   "suite": "evalr1",
+   "family": "sig",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 11
+  },
+  {
+   "suite": "evalr1",
+   "family": "sig",
+   "out": "timeout",
+   "cause": "ped_wait",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "sig",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 15
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "fault",
+   "cause": "equal_prio_stop_rule",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "fault",
+   "cause": "rude_violator",
+   "n": 2
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "deadlock_mutual_yield",
+   "n": 7
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 61
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "ped_wait",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 2
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "zone_multi",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "unavoid",
+   "cause": "sim_ped_squeeze",
+   "n": 38
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "fault",
+   "cause": "y5_no_yield_rule",
+   "n": 29
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 4
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "timeout",
+   "cause": "ped_wait",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 17
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "unavoid",
+   "cause": "hit_while_stopped",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "fault",
+   "cause": "equal_prio_stop_rule",
+   "n": 1
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "fault",
+   "cause": "gap_or_contact_other",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "deadlock_mutual_yield",
+   "n": 21
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 93
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "ped_wait",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 3
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "cause": "zone_multi",
+   "n": 8
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "unavoid",
+   "cause": "gap_or_contact_other",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "unavoid",
+   "cause": "hit_while_stopped",
+   "n": 1
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "unavoid",
+   "cause": "sim_ped_squeeze",
+   "n": 64
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "fault",
+   "cause": "y5_no_yield_rule",
+   "n": 8
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "timeout",
+   "cause": "npc_gridlock",
+   "n": 3
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "timeout",
+   "cause": "time_budget",
+   "n": 5
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "unavoid",
+   "cause": "hit_while_stopped",
+   "n": 1
+  }
+ ],
+ "totals": [
+  {
+   "suite": "evalr1",
+   "cause": "deadlock_mutual_yield",
+   "n": 42
+  },
+  {
+   "suite": "evalr1",
+   "cause": "equal_prio_stop_rule",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "cause": "gap_or_contact_other",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "cause": "hit_while_stopped",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "cause": "maneuver_stuck",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "cause": "npc_gridlock",
+   "n": 88
+  },
+  {
+   "suite": "evalr1",
+   "cause": "ped_wait",
+   "n": 5
+  },
+  {
+   "suite": "evalr1",
+   "cause": "rude_violator",
+   "n": 6
+  },
+  {
+   "suite": "evalr1",
+   "cause": "sim_ped_squeeze",
+   "n": 38
+  },
+  {
+   "suite": "evalr1",
+   "cause": "time_budget",
+   "n": 50
+  },
+  {
+   "suite": "evalr1",
+   "cause": "vis_wait",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "cause": "y5_no_yield_rule",
+   "n": 29
+  },
+  {
+   "suite": "evalr1",
+   "cause": "zone_multi",
+   "n": 4
+  },
+  {
+   "suite": "int2",
+   "cause": "deadlock_mutual_yield",
+   "n": 21
+  },
+  {
+   "suite": "int2",
+   "cause": "equal_prio_stop_rule",
+   "n": 1
+  },
+  {
+   "suite": "int2",
+   "cause": "gap_or_contact_other",
+   "n": 4
+  },
+  {
+   "suite": "int2",
+   "cause": "hit_while_stopped",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "cause": "npc_gridlock",
+   "n": 96
+  },
+  {
+   "suite": "int2",
+   "cause": "ped_wait",
+   "n": 2
+  },
+  {
+   "suite": "int2",
+   "cause": "sim_ped_squeeze",
+   "n": 64
+  },
+  {
+   "suite": "int2",
+   "cause": "time_budget",
+   "n": 8
+  },
+  {
+   "suite": "int2",
+   "cause": "y5_no_yield_rule",
+   "n": 8
+  },
+  {
+   "suite": "int2",
+   "cause": "zone_multi",
+   "n": 8
+  }
+ ],
+ "examples": {
+  "rude_violator": [
+   "aly_t:1051000083",
+   "aly_t:1051000106",
+   "aly_t:1051000166",
+   "aly_t:1051000221",
+   "uns_h:1020000092"
+  ],
+  "maneuver_stuck": [
+   "clo_t:1041000182"
+  ],
+  "y5_no_yield_rule": [
+   "new_five:1081000007",
+   "new_five:1081000008",
+   "new_five:1081000035",
+   "new_five:1081000050",
+   "new_five:1081000051"
+  ],
+  "time_budget": [
+   "new_five:1081000015",
+   "new_five:1081000039",
+   "new_five:1081000059",
+   "new_five:1081000079",
+   "new_five:1081000101"
+  ],
+  "npc_gridlock": [
+   "new_five:1081000080",
+   "new_yjunc:1080000055",
+   "new_yjunc:1080000059",
+   "new_yjunc:1080000152",
+   "rot_h:1030000062"
+  ],
+  "hit_while_stopped": [
+   "new_yjunc:1080000094",
+   "new_yjunc:1080000224",
+   "rot_t:1031000042",
+   "uns2_h:2020000250",
+   "y2_yjunc:2040000021"
+  ],
+  "ped_wait": [
+   "new_yjunc:1080000200",
+   "sig_double:1072000005",
+   "uns_h:1020000171",
+   "uns_h:1020000303",
+   "uns_t:1021000152"
+  ],
+  "deadlock_mutual_yield": [
+   "obs_h:1010000012",
+   "obs_h:1010000023",
+   "obs_h:1010000070",
+   "obs_h:1010000076",
+   "obs_h:1010000097"
+  ],
+  "zone_multi": [
+   "obs_h:1010000133",
+   "rot_t:1031000065",
+   "rot_t:1031000244",
+   "uns_h:1020000018",
+   "uns2_aw:2030000051"
+  ],
+  "vis_wait": [
+   "obs_t:1011000215",
+   "obs_t:1011000276",
+   "obs_t:1011000286"
+  ],
+  "gap_or_contact_other": [
+   "rot_t:1031000138",
+   "sig_narrow:1073000081",
+   "sig_skew:1071000075",
+   "uns2_h:2020000043",
+   "uns2_h:2020000255"
+  ],
+  "sim_ped_squeeze": [
+   "uns_h:1020000000",
+   "uns_h:1020000008",
+   "uns_h:1020000009",
+   "uns_h:1020000021",
+   "uns_h:1020000026"
+  ],
+  "equal_prio_stop_rule": [
+   "uns_h:1020000199",
+   "uns_h:1020000367",
+   "uns_t:1021000240",
+   "uns2_t:2010000494"
+  ]
+ }
+}

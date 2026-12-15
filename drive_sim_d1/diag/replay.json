@@ -1,0 +1,925 @@
+{
+ "created": "2026-12-14 10:09:53",
+ "what": "replay",
+ "seconds": 96,
+ "flags": {
+  "EXPERT_FIX_E1_BUDGET": "1",
+  "EXPERT_FIX_E1_EQSTOP": "1",
+  "EXPERT_FIX_E1_GYIELD": "1",
+  "EXPERT_FIX_E1_MUTUAL": "1",
+  "EXPERT_FIX_E1_PEDPASS": "1",
+  "EXPERT_FIX_E1_PEEK": "1",
+  "EXPERT_FIX_E1_UNJAM": "1",
+  "EXPERT_FIX_E1_VIOL": "1"
+ },
+ "result": {
+  "counts": {
+   "d1_base_s10": {
+    "timeout": 49,
+    "ok": 405,
+    "fault": 39,
+    "off": 7
+   },
+   "d1_base_s11": {
+    "timeout": 168,
+    "ok": 288,
+    "fault": 27,
+    "off": 17
+   },
+   "d1_base_s12": {
+    "ok": 402,
+    "fault": 33,
+    "timeout": 61,
+    "off": 3,
+    "unavoid": 1
+   },
+   "r2_s3": {
+    "ok": 458,
+    "timeout": 22,
+    "fault": 18,
+    "off": 2
+   },
+   "r2_s4": {
+    "ok": 470,
+    "timeout": 17,
+    "fault": 13
+   },
+   "r2_s5": {
+    "ok": 450,
+    "timeout": 34,
+    "fault": 16
+   },
+   "expert": {
+    "ok": 476,
+    "timeout": 22,
+    "fault": 2
+   }
+  },
+  "cases": {
+   "d1_base_s11": [
+    {
+     "seed": 4030000000,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1148,
+     "last_move_step": 50,
+     "dist_travelled": 17.0,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       0.2
+      ],
+      [
+       -14.7,
+       0.6
+      ],
+      [
+       -22.2,
+       0.9
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000002,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1136,
+     "last_move_step": 59,
+     "dist_travelled": 22.9,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       0.4
+      ],
+      [
+       -14.8,
+       1.0
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000003,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1142,
+     "last_move_step": 56,
+     "dist_travelled": 20.6,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.4,
+       -0.1
+      ],
+      [
+       -14.6,
+       -0.1
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000004,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1097,
+     "last_move_step": 100,
+     "dist_travelled": 53.0,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       -0.4
+      ],
+      [
+       -14.7,
+       -0.8
+      ],
+      [
+       -22.2,
+       -1.2
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000006,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1129,
+     "last_move_step": 68,
+     "dist_travelled": 27.7,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -8.0,
+       5.5
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000010,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1040,
+     "last_move_step": 157,
+     "dist_travelled": 52.2,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       -0.3
+      ],
+      [
+       -14.6,
+       -0.4
+      ],
+      [
+       -22.1,
+       -0.5
+      ],
+      [
+       12.4,
+       -2.0
+      ],
+      [
+       14.4,
+       18.4
+      ],
+      [
+       7.5,
+       10.9
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000012,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1093,
+     "last_move_step": 105,
+     "dist_travelled": 55.0,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -18.4,
+       8.8
+      ],
+      [
+       -7.5,
+       0.1
+      ],
+      [
+       15.2,
+       19.2
+      ],
+      [
+       -14.9,
+       0.2
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000013,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1129,
+     "last_move_step": 69,
+     "dist_travelled": 25.2,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000016,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1076,
+     "last_move_step": 112,
+     "dist_travelled": 63.2,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       -0.3
+      ],
+      [
+       -15.0,
+       -0.5
+      ],
+      [
+       12.8,
+       19.5
+      ],
+      [
+       -22.4,
+       -0.8
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000018,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1138,
+     "last_move_step": 60,
+     "dist_travelled": 21.2,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       0.1
+      ],
+      [
+       -14.5,
+       0.3
+      ],
+      [
+       -22.0,
+       0.4
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000020,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1144,
+     "last_move_step": 43,
+     "dist_travelled": 12.4,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000021,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1140,
+     "last_move_step": 58,
+     "dist_travelled": 22.6,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       0.6
+      ],
+      [
+       -14.6,
+       1.4
+      ],
+      [
+       -22.1,
+       2.2
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000024,
+     "out": "fault",
+     "steps": 215,
+     "stopped_steps": 63,
+     "last_move_step": 214,
+     "dist_travelled": 31.3,
+     "final_v": 1.39,
+     "cars_within_25m_egoframe": [
+      [
+       4.7,
+       0.4
+      ],
+      [
+       12.1,
+       -0.9
+      ],
+      [
+       19.4,
+       -2.1
+      ],
+      [
+       -7.6,
+       2.4
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000025,
+     "out": "fault",
+     "steps": 254,
+     "stopped_steps": 0,
+     "last_move_step": 253,
+     "dist_travelled": 60.4,
+     "final_v": 0.84,
+     "cars_within_25m_egoframe": [
+      [
+       22.0,
+       3.2
+      ],
+      [
+       12.4,
+       -11.4
+      ],
+      [
+       4.4,
+       -0.1
+      ],
+      [
+       8.7,
+       -17.2
+      ],
+      [
+       4.0,
+       -3.7
+      ],
+      [
+       -4.4,
+       5.3
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000027,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1006,
+     "last_move_step": 189,
+     "dist_travelled": 62.1,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -0.2,
+       -2.9
+      ],
+      [
+       13.3,
+       -12.2
+      ],
+      [
+       -21.3,
+       -1.6
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "1차로(안쪽)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000035,
+     "out": "timeout",
+     "steps": 1200,
+     "stopped_steps": 1127,
+     "last_move_step": 71,
+     "dist_travelled": 28.9,
+     "final_v": 0.0,
+     "cars_within_25m_egoframe": [
+      [
+       -7.5,
+       -0.1
+      ],
+      [
+       -14.7,
+       -0.1
+      ],
+      [
+       -22.2,
+       -0.0
+      ],
+      [
+       -2.0,
+       5.1
+      ],
+      [
+       -4.7,
+       -3.4
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    }
+   ],
+   "r2_s4": [
+    {
+     "seed": 4030000000,
+     "out": "ok",
+     "steps": 453,
+     "stopped_steps": 48,
+     "last_move_step": 452,
+     "dist_travelled": 166.0,
+     "final_v": 8.94,
+     "cars_within_25m_egoframe": [
+      [
+       -19.2,
+       5.3
+      ],
+      [
+       -11.7,
+       5.3
+      ],
+      [
+       20.0,
+       5.2
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000002,
+     "out": "ok",
+     "steps": 578,
+     "stopped_steps": 296,
+     "last_move_step": 577,
+     "dist_travelled": 122.2,
+     "final_v": 9.42,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000003,
+     "out": "ok",
+     "steps": 256,
+     "stopped_steps": 0,
+     "last_move_step": 255,
+     "dist_travelled": 144.7,
+     "final_v": 8.28,
+     "cars_within_25m_egoframe": [
+      [
+       8.7,
+       8.5
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000004,
+     "out": "ok",
+     "steps": 216,
+     "stopped_steps": 0,
+     "last_move_step": 215,
+     "dist_travelled": 136.2,
+     "final_v": 9.29,
+     "cars_within_25m_egoframe": [
+      [
+       -18.9,
+       5.3
+      ],
+      [
+       12.8,
+       8.5
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000006,
+     "out": "ok",
+     "steps": 381,
+     "stopped_steps": 8,
+     "last_move_step": 380,
+     "dist_travelled": 179.6,
+     "final_v": 9.58,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000010,
+     "out": "ok",
+     "steps": 821,
+     "stopped_steps": 379,
+     "last_move_step": 820,
+     "dist_travelled": 223.5,
+     "final_v": 9.32,
+     "cars_within_25m_egoframe": [
+      [
+       -11.6,
+       5.3
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000012,
+     "out": "ok",
+     "steps": 184,
+     "stopped_steps": 0,
+     "last_move_step": 183,
+     "dist_travelled": 115.4,
+     "final_v": 9.39,
+     "cars_within_25m_egoframe": [
+      [
+       -11.2,
+       5.3
+      ],
+      [
+       -18.7,
+       5.3
+      ],
+      [
+       -3.7,
+       5.3
+      ],
+      [
+       3.8,
+       5.2
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000013,
+     "out": "ok",
+     "steps": 327,
+     "stopped_steps": 0,
+     "last_move_step": 326,
+     "dist_travelled": 180.0,
+     "final_v": 9.57,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000016,
+     "out": "ok",
+     "steps": 279,
+     "stopped_steps": 0,
+     "last_move_step": 278,
+     "dist_travelled": 180.1,
+     "final_v": 9.63,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000018,
+     "out": "ok",
+     "steps": 315,
+     "stopped_steps": 0,
+     "last_move_step": 314,
+     "dist_travelled": 175.9,
+     "final_v": 9.61,
+     "cars_within_25m_egoframe": [
+      [
+       -19.1,
+       8.6
+      ],
+      [
+       -11.3,
+       8.6
+      ],
+      [
+       -10.8,
+       5.3
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000020,
+     "out": "ok",
+     "steps": 278,
+     "stopped_steps": 0,
+     "last_move_step": 277,
+     "dist_travelled": 114.6,
+     "final_v": 9.4,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000021,
+     "out": "ok",
+     "steps": 463,
+     "stopped_steps": 119,
+     "last_move_step": 462,
+     "dist_travelled": 149.0,
+     "final_v": 9.42,
+     "cars_within_25m_egoframe": [
+      [
+       -18.7,
+       5.3
+      ],
+      [
+       -1.7,
+       8.5
+      ]
+     ],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000024,
+     "out": "ok",
+     "steps": 747,
+     "stopped_steps": 260,
+     "last_move_step": 746,
+     "dist_travelled": 231.2,
+     "final_v": 9.41,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000025,
+     "out": "ok",
+     "steps": 585,
+     "stopped_steps": 74,
+     "last_move_step": 584,
+     "dist_travelled": 244.1,
+     "final_v": 9.41,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000027,
+     "out": "ok",
+     "steps": 986,
+     "stopped_steps": 542,
+     "last_move_step": 985,
+     "dist_travelled": 202.6,
+     "final_v": 8.93,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "1차로(안쪽)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    },
+    {
+     "seed": 4030000035,
+     "out": "ok",
+     "steps": 831,
+     "stopped_steps": 315,
+     "last_move_step": 830,
+     "dist_travelled": 182.3,
+     "final_v": 9.48,
+     "cars_within_25m_egoframe": [],
+     "tags": [
+      "회전교차로",
+      "2차로(바깥)",
+      "진입 전 차로 변경"
+     ],
+     "det": null
+    }
+   ]
+  },
+  "cases_json_out": {
+   "rot_h:4030000000": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000002": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000003": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000004": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000006": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000010": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000012": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000013": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000016": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000018": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000020": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000021": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000024": {
+    "base_s11": "fault",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000025": {
+    "base_s11": "fault",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000027": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   },
+   "rot_h:4030000035": {
+    "base_s11": "timeout",
+    "r2_s4": "ok"
+   }
+  },
+  "overlap": {
+   "base_all3": 30,
+   "r2_all3": 15,
+   "base_any": 275,
+   "expert_fail": 24,
+   "base_fail_where_expert_ok": 251
+  }
+ }
+}

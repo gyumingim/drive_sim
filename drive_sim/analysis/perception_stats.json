@@ -1,0 +1,11 @@
+{
+ "created": "2026-12-09 17:13:51",
+ "seeds": "100000-100029",
+ "car_instances_in_range": 90780,
+ "occluded_share": 0.211,
+ "remembered_tracks_per_frame": 0.73,
+ "ped_instances_in_range": 2257,
+ "ped_occluded_share": 0.244,
+ "expert_plan_changed_by_perception_share": 0.004,
+ "frames_compared": 1767
+}

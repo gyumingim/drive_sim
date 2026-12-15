@@ -1,0 +1,68 @@
+250/1500 episodes, 79s
+500/1500 episodes, 148s
+750/1500 episodes, 222s
+1000/1500 episodes, 289s
+1250/1500 episodes, 361s
+1500/1500 episodes, 432s
+{
+ "created": "2026-12-09 19:30:14",
+ "episodes": 1500,
+ "seed0": 3000000,
+ "samples": 276968,
+ "policy": "data/student_r4_iter1.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics": {
+  "collision_car": 0.022,
+  "collision_ped": 0.0026666666666666666,
+  "red": 0.0,
+  "off_route": 0.009333333333333334,
+  "completed": 0.914,
+  "coll_fault": 0.007333333333333333,
+  "coll_unavoid": 0.017333333333333333,
+  "progress": 0.9562060378294381,
+  "steps": 368.814,
+  "avg_speed": 3.022476654059306,
+  "timeout": 0.052
+ },
+ "map_kinds": {
+  "skew": 311,
+  "double": 250,
+  "tee": 276,
+  "curve": 240,
+  "four": 423
+ },
+ "near_violators": {
+  "dash": 492,
+  "distr": 589,
+  "redrun": 88,
+  "cutin": 804,
+  "aggr": 1064
+ },
+ "ambush": {
+  "None": 728,
+  "dash": 195,
+  "distr": 178,
+  "redrun": 202,
+  "cutin": 197
+ },
+ "seconds": 432.1
+}

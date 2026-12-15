@@ -1,0 +1,18 @@
+== c10f_s1 vs s2_ref10 (full gate incl. night)
+rot: 41->46 /50 (+5) fault 4->3 
+uns: 67->76 /100 (+9) fault 4->3 stop-viol 16->1 
+obs: 41->45 /50 (+4) fault 8->1 
+clo: 106->188 /200 (+82) fault 0->1 turnaround 0/94->82/94 barrier/curb contacts 0->0 post-turn stop-viol 0->10 
+aly: 50->50 /50 (+0) fault 0->0 
+sch: 50->50 /50 (+0) fault 0->0 
+orig: success 0.970->0.970 fault 0->0 /100 
+tee: success 0.920->0.880 fault 0->0 /50 
+skew: success 1.000->0.980 fault 0->0 /50 
+narrow: success 0.960->0.960 fault 0->0 /50 
+double: success 1.000->1.000 fault 0->0 /50 
+curve: success 0.940->0.940 fault 0->0 /50 
+pers: success 0.883->0.880 fault 7->5 /300 
+persbig: success 0.905->0.904 fault 17->16 /1000 
+GATE PASS
+SCEN_PART PASS
+-- vs s8s0_ref10 (info, night of s8s0 not in x10 -> missing)

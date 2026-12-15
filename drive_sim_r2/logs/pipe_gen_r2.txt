@@ -1,0 +1,8 @@
+[14:09:45] gen data/r2o_d0.npz policy r1b_s0
+[14:10:57] gen data/r2o_d1.npz policy r1b_s1
+[14:12:11] gen data/r2o_d2.npz policy r1b_s2
+[14:13:25] GEN DONE
+[14:13:52] skip data/r2o_d0.npz
+[14:13:52] skip data/r2o_d1.npz
+[14:13:52] skip data/r2o_d2.npz
+[14:13:52] GEN DONE

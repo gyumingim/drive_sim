@@ -1,0 +1,9 @@
+200/1600 253s
+400/1600 547s
+600/1600 805s
+800/1600 1078s
+1000/1600 1476s
+1200/1600 1557s
+1400/1600 1597s
+1600/1600 1654s
+EVAL13 c14g_s1 final {"clo": {"n": 200, "ok": 179, "fault": 1, "unavoid": 0, "red": 20, "timeout": 0, "off": 0, "turnaround_n": 106, "turnaround_ok": 85, "postturn_viol": 20, "postturn_car_coll": 1, "postturn_car_fault": 1}, "uns_aw": {"n": 100, "ok": 90, "fault": 5, "unavoid": 1, "red": 4, "timeout": 0, "off": 0}, "uns": {"n": 500, "ok": 382, "fault": 22, "unavoid": 39, "red": 0, "timeout": 57, "off": 0}, "rot": {"n": 200, "ok": 173, "fault": 14, "unavoid": 1, "red": 0, "timeout": 12, "off": 0}, "obs": {"n": 200, "ok": 179, "fault": 8, "unavoid": 0, "red": 0, "timeout": 13, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 1654s

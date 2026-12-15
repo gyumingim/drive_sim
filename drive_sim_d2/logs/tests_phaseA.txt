@@ -1,0 +1,14 @@
+PASS labels_synthetic {"valid_entries": 834, "max_err": 3.051757815342171e-06, "agents": 128, "links": 834}
+PASS labels_vs_sim_truth {"n": 3957, "median": 6.178256660692696e-07, "q90": 4.264961199760036e-06, "max": 0.8039168058123715, "by_h": {"1": 0.0, "3": 0.0, "7": 0.0}}
+C:\Users\a3162\AppData\Local\Temp\claude\b2ff6dea35ed22b8\b0a73375-a577-4a98-9610-8572114f0310\scratchpad\drive_sim_d2\tests\test_d2.py:119: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  assert float(pc[0]) == 0 and float(pc[3]) == 0, pc
+PASS geom_penalties {"col": [0.0, 0.7748939990997314, 0.0, 0.0], "off": [0.0, 0.0, 2.0, 0.0], "rear": 0.0}
+PASS model_mm_roundtrip {"plan": [-0.9025707244873047, -0.5071167349815369]}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+PASS toy_bimodal_creep {"0.5": {"single_len": 1.09, "mm_top_len": 9.99, "mm_p_go": 0.501}, "0.6": {"single_len": 9.96, "mm_top_len": 10.01, "mm_p_go": 0.588}}
+PASS filter_checks {"tf": [1.2000000000000002, Infinity, 1.5], "kinds": ["col", "", "off"], "red": {"seed": 6100000020, "kinds": ["stop", ""], "tf": [1.4000000000000001, Infinity]}}
+PASS filter_stop_sign {"seed": 6100000100, "kinds": ["stop", ""], "tf": [1.4000000000000001, Infinity]}
+PASS eval_paths_with_patch {"probe/r2": [["uns", "ok", 154], ["obs", "ok", 395], ["gworld", 60]], "probe/mm_rand": [["uns", "ok", 154], ["obs", "ok", 395], ["gworld", 29]], "probe/stats": {"calls": 1187, "filtered": 0, "replaced": 0, "stop_used": 0, "none_safe": 0, "zone_steps": 84}, "m2/r2": [["uns", "ok", 154], ["obs", "ok", 395], ["gworld", 60]], "m2/mm_rand": [["uns", "ok", 154], ["obs", "ok", 395], ["gworld", 28]], "m2
+ALL_OK

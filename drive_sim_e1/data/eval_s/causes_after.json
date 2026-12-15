@@ -1,0 +1,252 @@
+{
+ "created": "2026-12-13 23:44:26",
+ "inputs": [
+  "diag/e1_cause_table.csv",
+  "data/eval_s/exp_{old,new}_{evalr1,int2}.json"
+ ],
+ "by_cause": [
+  {
+   "suite": "evalr1",
+   "cause": "rude_violator",
+   "after": {
+    "fault": 6
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "maneuver_stuck",
+   "after": {
+    "timeout": 1
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "y5_no_yield_rule",
+   "after": {
+    "timeout": 4,
+    "ok": 25
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "time_budget",
+   "after": {
+    "ok": 25,
+    "timeout": 25
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "npc_gridlock",
+   "after": {
+    "timeout": 62,
+    "ok": 25,
+    "fault": 1
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "hit_while_stopped",
+   "after": {
+    "ok": 2,
+    "unavoid": 1
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "ped_wait",
+   "after": {
+    "timeout": 3,
+    "ok": 2
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "deadlock_mutual_yield",
+   "after": {
+    "ok": 39,
+    "fault": 2,
+    "timeout": 1
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "zone_multi",
+   "after": {
+    "ok": 1,
+    "timeout": 3
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "vis_wait",
+   "after": {
+    "ok": 3
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "gap_or_contact_other",
+   "after": {
+    "fault": 3
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "sim_ped_squeeze",
+   "after": {
+    "ok": 32,
+    "unavoid": 5,
+    "timeout": 1
+   }
+  },
+  {
+   "suite": "evalr1",
+   "cause": "equal_prio_stop_rule",
+   "after": {
+    "ok": 3
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "zone_multi",
+   "after": {
+    "timeout": 4,
+    "ok": 4
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "npc_gridlock",
+   "after": {
+    "timeout": 48,
+    "ok": 48
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "time_budget",
+   "after": {
+    "timeout": 3,
+    "ok": 5
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "sim_ped_squeeze",
+   "after": {
+    "ok": 53,
+    "timeout": 10,
+    "unavoid": 1
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "deadlock_mutual_yield",
+   "after": {
+    "ok": 12,
+    "timeout": 5,
+    "fault": 4
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "gap_or_contact_other",
+   "after": {
+    "ok": 3,
+    "fault": 1
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "hit_while_stopped",
+   "after": {
+    "ok": 2
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "ped_wait",
+   "after": {
+    "ok": 2
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "equal_prio_stop_rule",
+   "after": {
+    "ok": 1
+   }
+  },
+  {
+   "suite": "int2",
+   "cause": "y5_no_yield_rule",
+   "after": {
+    "ok": 7,
+    "red": 1
+   }
+  }
+ ],
+ "new_failures": [
+  {
+   "suite": "evalr1",
+   "family": "rot",
+   "out": "fault",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "timeout",
+   "n": 6
+  },
+  {
+   "suite": "evalr1",
+   "family": "uns",
+   "out": "unavoid",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "timeout",
+   "n": 3
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "unavoid",
+   "n": 1
+  },
+  {
+   "suite": "evalr1",
+   "family": "unseen",
+   "out": "fault",
+   "n": 1
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "timeout",
+   "n": 6
+  },
+  {
+   "suite": "int2",
+   "family": "uns",
+   "out": "unavoid",
+   "n": 6
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "fault",
+   "n": 1
+  },
+  {
+   "suite": "int2",
+   "family": "y5",
+   "out": "red",
+   "n": 1
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+loaded data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+samples train 4509134 val 20000 maps 27900 prep 8s
+init {"full": "data/init_s4_iter1.pt"}
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 60/episode: weight 0 for 7710 of 35290 weighted man samples
+uns stop-hold samples 34751 (x6.0)
+weight cap 8.0: 2814 samples capped
+lane-borrow samples 251968 (x6.0, 5.31%), turn-around incl. approach 231445 (x8.0, 4.88%)
+start-moving samples 153871 (x5.0), turn-around samples 155058 (x8.0), by src {-1: 2138218, 0: 432797, 1: 421499, 2: 634485, 3: 648216, 4: 246795, 5: 222784}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 190118 new train samples, ~2.02 passes over them
+expected loss share % {"map": 21.4, "rot": 7.5, "uns": 19.4, "obs": 27.6, "clo": 16.1, "aly": 4.1, "sch": 3.9, "turn-around (man)": 4.4}
+{"epoch": 1, "train_l1": 0.25962920489907265, "val_ade": 0.4427891671657562, "val_fde": 0.8186067938804626, "val_ade_by_src": {"map": 0.239, "rot": 0.825, "uns": 0.578, "obs": 0.516, "clo": 0.505, "aly": 0.863, "sch": 0.237}, "val_ade_man": 1.408, "minutes": 9.68, "steps": 1500}
+time budget reached
+done 9.68 min

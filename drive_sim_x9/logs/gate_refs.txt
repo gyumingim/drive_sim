@@ -1,0 +1,9 @@
+[13:08:00] s2_ref9
+gate eval s2_ref9 done 13:19:55
+[13:19:55] s7_x9
+gate eval s7_x9 done 13:26:23
+[13:26:23] s7s0_iter2_x9
+gate eval s7s0_iter2_x9 done 13:33:52
+[13:33:52] s7s1_iter2_x9
+gate eval s7s1_iter2_x9 done 13:42:55
+GATE_REFS_DONE

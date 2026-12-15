@@ -1,0 +1,58 @@
+{
+ "created": "2026-12-10 14:52:15",
+ "code": "drive_sim_x10",
+ "dual10": true,
+ "expert_fix10_default": false,
+ "expert_a10": 0.3,
+ "episodes": 8,
+ "seed0": 69000000,
+ "samples": 1716,
+ "policy": "../drive_sim_x9/data/s8s0.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.0,
+ "fams": [
+  "clo"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "clo": {
+   "n": 8,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 6.8366
+  }
+ },
+ "samples_by_src": {
+  "3": 1716
+ },
+ "man_samples": 294,
+ "map_kinds": {
+  "clo": 8
+ },
+ "near_violators": {},
+ "ambush": {
+  "None": 8
+ },
+ "skipped": [],
+ "seconds": 19.5
+}

@@ -1,0 +1,2 @@
+[02:19:32] START d1_base_s10 steps 32000 
+[02:47:50] DONE d1_base_s10

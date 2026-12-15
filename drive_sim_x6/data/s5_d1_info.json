@@ -1,0 +1,136 @@
+{
+ "created": "2026-12-10 03:12:16",
+ "episodes": 1200,
+ "seed0": 21000000,
+ "samples": 199816,
+ "policy": "data/init_s4_iter1.pt",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.15,
+ "fams": [
+  "uns",
+  "uns",
+  "uns",
+  "rot",
+  "obs",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "aly": {
+   "n": 121,
+   "completed": 0.9752,
+   "collision_car": 0.0248,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 5.5742
+  },
+  "obs": {
+   "n": 248,
+   "completed": 0.8911,
+   "collision_car": 0.0121,
+   "collision_ped": 0.0,
+   "timeout": 0.0968,
+   "avg_speed": 6.703
+  },
+  "map": {
+   "n": 166,
+   "completed": 0.9036,
+   "collision_car": 0.006,
+   "collision_ped": 0.0,
+   "timeout": 0.0904,
+   "avg_speed": 2.9041
+  },
+  "uns": {
+   "n": 322,
+   "completed": 0.8758,
+   "collision_car": 0.0559,
+   "collision_ped": 0.0217,
+   "timeout": 0.0435,
+   "avg_speed": 2.9409
+  },
+  "sch": {
+   "n": 118,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.8405
+  },
+  "rot": {
+   "n": 105,
+   "completed": 0.819,
+   "collision_car": 0.1333,
+   "collision_ped": 0.0,
+   "timeout": 0.0476,
+   "avg_speed": 4.5791
+  },
+  "clo": {
+   "n": 120,
+   "completed": 0.9167,
+   "collision_car": 0.0833,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 7.8891
+  }
+ },
+ "samples_by_src": {
+  "-1": 32334,
+  "0": 21397,
+  "1": 58373,
+  "2": 44152,
+  "3": 15457,
+  "4": 14492,
+  "5": 13611
+ },
+ "man_samples": 2653,
+ "map_kinds": {
+  "rot": 105,
+  "skew": 35,
+  "curve": 32,
+  "double": 25,
+  "sch": 118,
+  "aly": 121,
+  "four": 38,
+  "clo": 120,
+  "obs": 248,
+  "tee": 36,
+  "uns": 322
+ },
+ "near_violators": {
+  "cutin": 95,
+  "redrun": 11,
+  "aggr": 134,
+  "dash": 57,
+  "distr": 68
+ },
+ "ambush": {
+  "None": 1107,
+  "cutin": 26,
+  "redrun": 27,
+  "dash": 16,
+  "distr": 24
+ },
+ "skipped": [],
+ "seconds": 362.1
+}

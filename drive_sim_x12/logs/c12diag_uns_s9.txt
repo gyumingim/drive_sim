@@ -1,0 +1,46 @@
+{
+ "created": "2026-12-10 21:17:44",
+ "code": "drive_sim_x12",
+ "fam": "uns",
+ "name": "s9",
+ "ckpt": "data/student_s9.pt",
+ "held": true,
+ "seed0": 72000000,
+ "n": 500,
+ "outcomes": {
+  "ok": 386,
+  "timeout": 45,
+  "fault": 23,
+  "unavoid": 44,
+  "red": 2
+ },
+ "n_fault_car": 23,
+ "classes": {
+  "enter_small_gap": 16,
+  "other": 7
+ },
+ "takeover": {
+  "first_dis": {
+   "timeout": 2,
+   "ok": 13,
+   "unavoid": 1
+  },
+  "launch": {
+   "timeout": 3,
+   "ok": 11,
+   "unavoid": 2
+  },
+  "Tc-1s": {
+   "timeout": 8,
+   "ok": 14,
+   "fault": 1
+  },
+  "Tc-0.5s": {
+   "timeout": 5,
+   "ok": 7,
+   "fault": 10,
+   "unavoid": 1
+  }
+ },
+ "seconds": 305.8
+}

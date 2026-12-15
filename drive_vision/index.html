@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>카메라 인식 (BEV) 뷰어</title>
+<style>
+  :root { --bg:#f5f6f7; --card:#fff; --ink:#1d2127; --mut:#7a8088; --line:#e3e5e8; --blue:#2f7cf6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:18px 28px 6px; }
+  h1 { font-size:20px; font-weight:600; margin:0 0 4px; }
+  .mut { color:var(--mut); font-size:13px; }
+  .wrap { display:flex; gap:18px; padding:12px 28px 28px; flex-wrap:wrap; align-items:flex-start; }
+  .card { background:var(--card); border-radius:14px; padding:14px 16px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .cams { display:grid; grid-template-columns:repeat(3, 288px); gap:4px; }
+  .cam { position:relative; }
+  .cam canvas { width:288px; height:168px; display:block; border-radius:6px; image-rendering:pixelated; }
+  .cam span { position:absolute; left:6px; top:4px; font-size:11px; color:#fff; background:rgba(0,0,0,.45); padding:1px 6px; border-radius:8px; }
+  .ctrl { display:flex; gap:10px; align-items:center; margin:10px 0 4px; flex-wrap:wrap; }
+  select, button, input[type=range] { font:inherit; font-size:13px; }
+  button { border:1px solid var(--line); background:#fff; border-radius:8px; padding:5px 12px; cursor:pointer; }
+  button:hover { background:#f0f2f4; }
+  #bev { width:480px; height:480px; border-radius:10px; background:#e9ecef; display:block; }
+  .legend { display:flex; gap:14px; font-size:12px; margin-top:8px; color:var(--mut); }
+  .sw { display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:-2px; margin-right:4px; }
+  .lights { display:flex; gap:24px; margin-top:10px; font-size:13px; }
+  .head { display:flex; gap:4px; background:#23272e; padding:5px 7px; border-radius:7px; }
+  .lamp { width:14px; height:14px; border-radius:50%; background:#3a3f47; }
+  table { border-collapse:collapse; font-size:13px; }
+  td, th { padding:4px 10px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { color:var(--mut); font-weight:500; }
+  .ok { color:#16a34a; } .bad { color:#e5484d; }
+</style>
+</head>
+<body>
+<header>
+  <h1>카메라 6대 → BEV 물체 인식</h1>
+  <div class="mut" id="sub">불러오는 중…</div>
+</header>
+<div class="wrap">
+  <div class="card">
+    <div class="cams" id="cams"></div>
+    <div class="ctrl">
+      <label class="mut">에피소드 <select id="ep"></select></label>
+      <input type="range" id="fr" min="0" max="0" value="0" style="width:260px">
+      <span class="mut" id="frlab"></span>
+      <button id="play">▶ 재생</button>
+    </div>
+    <div class="mut" id="info"></div>
+  </div>
+  <div class="card">
+    <canvas id="bev" width="480" height="480"></canvas>
+    <div class="legend">
+      <span><span class="sw" style="background:#9aa0a8"></span>정답 (보이는 물체)</span>
+      <span><span class="sw" style="border:1px dashed #b8bcc2"></span>정답 (가려짐·라벨 제외)</span>
+      <span><span class="sw" style="background:var(--blue)"></span>예측</span>
+      <span>보행자 = 작은 상자</span>
+    </div>
+    <div class="lights" id="lights"></div>
+  </div>
+  <div class="card" id="metrics" style="min-width:480px"></div>
+</div>
+<script>
+const CAMORDER = [['앞-왼쪽', 1], ['앞', 0], ['앞-오른쪽', 2], ['뒤-왼쪽', 4], ['뒤', 3], ['뒤-오른쪽', 5]];
+const COL = ['#22c55e', '#facc15', '#ef4444'], CNAME = ['초록', '노랑', '빨강'];
+let D, eps = {}, cur = [], idx = 0, timer = null;
+const W = 192, H = 112;
+const camsEl = document.getElementById('cams');
+const camCv = CAMORDER.map(([n]) => {
+  const d = document.createElement('div'); d.className = 'cam';
+  const c = document.createElement('canvas'); c.width = W; c.height = H; d.appendChild(c);
+  const s = document.createElement('span'); s.textContent = n; d.appendChild(s); camsEl.appendChild(d); return c;
+});
+const img = new Image();
+img.onload = () => {
+  CAMORDER.forEach((_, k) => {
+    const sx = (k % 3) * W, sy = Math.floor(k / 3) * H;
+    camCv[k].getContext('2d').drawImage(img, sx, sy, W, H, 0, 0, W, H);
+  });
+};
+
+fetch('viewer/frames.json').then(r => r.json()).then(d => {
+  D = d;
+  d.frames.forEach((f, i) => { (eps[f.seed] = eps[f.seed] || []).push(i); });
+  const sel = document.getElementById('ep');
+  Object.keys(eps).forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = `seed ${s} (${eps[s].length}장)`; sel.appendChild(o); });
+  sel.onchange = () => setEp(sel.value);
+  document.getElementById('sub').textContent = `검증용 시드 (학습에 안 쓴 장면) · 예측 점수 기준 ${d.thr} · 만든 시각 ${d.created}`;
+  setEp(Object.keys(eps)[0]);
+  renderMetrics();
+});
+function setEp(s) { cur = eps[s]; const r = document.getElementById('fr'); r.max = cur.length - 1; r.value = 0; show(0); }
+document.getElementById('fr').oninput = e => show(+e.target.value);
+document.getElementById('play').onclick = () => {
+  const b = document.getElementById('play');
+  if (timer) { clearInterval(timer); timer = null; b.textContent = '▶ 재생'; return; }
+  b.textContent = '❚❚ 멈춤';
+  timer = setInterval(() => { const n = (idx + 1) % cur.length; document.getElementById('fr').value = n; show(n); }, 400);
+};
+
+function show(i) {
+  idx = i; const f = D.frames[cur[i]];
+  img.src = 'viewer/' + f.img;
+  document.getElementById('frlab').textContent = `${i + 1} / ${cur.length} · t=${(f.step * 0.1).toFixed(1)}s`;
+  const ng = f.gt.filter(g => g.vis && Math.abs(g.x) < D.bev_range && Math.abs(g.y) < D.bev_range).length;
+  document.getElementById('info').textContent = `자차 속도 ${(f.ego[3] * 3.6).toFixed(0)} km/h · 정답 ${ng}개 · 예측 ${f.pred.length}개 · 정지선까지 ${f.dist_stop} m`;
+  drawBEV(f); drawLights(f);
+}
+
+function drawBEV(f) {
+  const cv = document.getElementById('bev'), g = cv.getContext('2d');
+  const S = cv.width / (2 * D.bev_range), cx = cv.width / 2, cy = cv.height / 2;
+  const [ex, ey, eyaw] = f.ego, c = Math.cos(eyaw), s = Math.sin(eyaw);
+  const toS = (X, Y) => { const dx = X - ex, dy = Y - ey; const x = c * dx + s * dy, y = -s * dx + c * dy; return [cx - y * S, cy - x * S]; };
+  const egoS = (x, y) => [cx - y * S, cy - x * S];
+  g.fillStyle = '#dfe3e0'; g.fillRect(0, 0, cv.width, cv.height);
+  const m = D.map, poly = (pts, col) => { g.beginPath(); pts.forEach((p, k) => { const q = toS(...p); k ? g.lineTo(...q) : g.moveTo(...q); }); g.closePath(); g.fillStyle = col; g.fill(); };
+  const rect = (x0, y0, x1, y1, col) => poly([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], col);
+  const RW = m.road_half + m.sw;
+  rect(-m.leg, -RW, m.leg, RW, '#eef0f2'); rect(-RW, -m.leg, RW, m.leg, '#eef0f2');
+  rect(-m.leg, -m.road_half, m.leg, m.road_half, '#b9bec5'); rect(-m.road_half, -m.leg, m.road_half, m.leg, '#b9bec5');
+  rect(-m.H, -m.H, m.H, m.H, '#b9bec5');
+  // range rings
+  g.strokeStyle = 'rgba(0,0,0,.08)'; g.lineWidth = 1;
+  [20, 40, 60].forEach(r => { g.beginPath(); g.arc(cx, cy, r * S, 0, 7); g.stroke(); g.fillStyle = '#9aa0a8'; g.font = '10px sans-serif'; g.fillText(r + 'm', cx + 3, cy - r * S + 11); });
+  const box = (o, stroke, fill, dash) => {
+    const l = o.c ? 0.9 : o.l, w = o.c ? 0.9 : o.w;
+    const cs = Math.cos(o.yaw), sn = Math.sin(o.yaw);
+    const pts = [[1, 1], [1, -1], [-1, -1], [-1, 1]].map(([a, b]) => egoS(o.x + a * l / 2 * cs - b * w / 2 * sn, o.y + a * l / 2 * sn + b * w / 2 * cs));
+    g.beginPath(); pts.forEach((p, k) => k ? g.lineTo(...p) : g.moveTo(...p)); g.closePath();
+    g.setLineDash(dash ? [3, 3] : []);
+    if (fill) { g.fillStyle = fill; g.fill(); }
+    g.strokeStyle = stroke; g.lineWidth = 1.6; g.stroke(); g.setLineDash([]);
+    if (!o.c) { const a = egoS(o.x, o.y), b = egoS(o.x + l / 2 * cs, o.y + l / 2 * sn); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.stroke(); }
+  };
+  f.gt.filter(o => !o.vis).forEach(o => box(o, '#b8bcc2', null, true));
+  f.gt.filter(o => o.vis).forEach(o => box(o, '#7d838b', 'rgba(130,136,145,.55)'));
+  f.pred.forEach(o => box(o, '#2f7cf6', null));
+  // ego
+  box({ c: 0, x: 0, y: 0, yaw: 0, l: 4.5, w: 1.9 }, '#111', '#111');
+}
+
+function head(col) { return `<div class="head">${[2, 1, 0].map(k => `<div class="lamp" style="${k === col ? 'background:' + COL[k] + ';box-shadow:0 0 6px ' + COL[k] : ''}"></div>`).join('')}</div>`; }
+function drawLights(f) {
+  const el = document.getElementById('lights');
+  if (!f.light_valid) { el.innerHTML = '<span class="mut">신호등: 정지선을 지나서 라벨 없음</span>'; return; }
+  const row = (name, k) => {
+    const ok = f.light_true[k] === f.light_pred[k];
+    return `<div><div class="mut" style="margin-bottom:4px">${name}</div><div style="display:flex;gap:10px;align-items:center">
+      <span class="mut">정답</span>${head(f.light_true[k])}<span class="mut">예측</span>${head(f.light_pred[k])}
+      <span class="${ok ? 'ok' : 'bad'}">${ok ? '✓' : '✗'}</span></div></div>`;
+  };
+  el.innerHTML = row('직진 신호', 0) + row('좌회전 신호', 1);
+}
+
+function pct(v) { return v == null ? '–' : (100 * v).toFixed(1) + '%'; }
+function num(v, d = 2) { return v == null ? '–' : v.toFixed(d); }
+function renderMetrics() {
+  const el = document.getElementById('metrics');
+  const M = D.metrics;
+  if (!M) { el.innerHTML = '<span class="mut">지표 없음</span>'; return; }
+  const a = M.at_thr;
+  let h = `<div style="font-weight:600;margin-bottom:6px">검증 지표 (${M.frames}장, 매칭 반경 ${M.match_dist_m} m)</div>
+  <table><tr><th></th><th>정밀도</th><th>재현율</th><th>위치 오차(m)</th><th>방향 오차 중앙값(°)</th><th>정답 수</th></tr>`;
+  for (const [k, n] of [['car', '자동차'], ['ped', '보행자']]) {
+    const r = a[k];
+    h += `<tr><td><b>${n}</b> 전체</td><td>${pct(r.precision)}</td><td>${pct(r.recall)}</td><td>${num(r.pos_err_mean)}</td><td>${num(r.heading_err_median_deg, 1)}</td><td>${r.n_gt}</td></tr>`;
+    for (const [b, v] of Object.entries(r.buckets)) {
+      h += `<tr><td class="mut">&nbsp;&nbsp;${b}</td><td>${pct(v.precision)}</td><td>${pct(v.recall)}</td><td>${num(v.pos_err_mean)}</td><td>${num(v.heading_err_median_deg, 1)}</td><td>${v.n_gt}</td></tr>`;
+    }
+  }
+  h += '</table>';
+  const L = a.light;
+  h += `<div style="font-weight:600;margin:14px 0 6px">신호등 (자차 진입로, ${L.n_valid}장)</div><table>
+  <tr><th></th><th>정확도</th><th>최빈값 기준선</th></tr>
+  <tr><td>직진 신호</td><td>${pct(L.acc_main)}</td><td>${pct(L.majority_baseline_main)}</td></tr>
+  <tr><td>좌회전 신호</td><td>${pct(L.acc_left)}</td><td>${pct(L.majority_baseline_left)}</td></tr>
+  <tr><td>둘 다 맞음</td><td>${pct(L.acc_both)}</td><td></td></tr>`;
+  for (const [b, v] of Object.entries(L.by_dist_to_stop)) h += `<tr><td class="mut">정지선 ${b}</td><td>${pct(v.acc_main)} / ${pct(v.acc_left)}</td><td class="mut">${v.n}장</td></tr>`;
+  h += '</table>';
+  const I = M.ckpt_info || {};
+  h += `<div class="mut" style="margin-top:10px">학습 ${I.steps || '?'} 스텝 · ${I.train_seconds ? (I.train_seconds / 60).toFixed(1) : '?'} 분 (CPU) · 지표 생성 ${M.created}</div>`;
+  el.innerHTML = h;
+}
+</script>
+</body>
+</html>

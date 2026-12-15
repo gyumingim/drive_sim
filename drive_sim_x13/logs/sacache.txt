@@ -1,0 +1,91 @@
+   stopage offline ../drive_sim/data/r4_d0.npz: 7s, stopped-car tokens 1636038, ego>0 239042
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+cache ../drive_sim/data/r4_d0.npz 1636038 239042 9s
+   stopage offline ../drive_sim/data/r4_d1.npz: 3s, stopped-car tokens 729539, ego>0 106157
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+cache ../drive_sim/data/r4_d1.npz 729539 106157 4s
+   stopage offline ../drive_sim/data/r4_d2.npz: 3s, stopped-car tokens 791449, ego>0 116208
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+cache ../drive_sim/data/r4_d2.npz 791449 116208 4s
+   stopage offline ../drive_sim_x/data/s1_d0.npz: 3s, stopped-car tokens 966646, ego>0 125549
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+cache ../drive_sim_x/data/s1_d0.npz 966646 125549 6s
+   stopage offline ../drive_sim_x/data/s1_d1.npz: 2s, stopped-car tokens 474251, ego>0 70752
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+cache ../drive_sim_x/data/s1_d1.npz 474251 70752 4s
+   stopage offline ../drive_sim_x/data/s1_d2.npz: 3s, stopped-car tokens 514261, ego>0 67630
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+cache ../drive_sim_x/data/s1_d2.npz 514261 67630 4s
+   stopage offline ../drive_sim_x/data/s2_d0.npz: 3s, stopped-car tokens 612363, ego>0 91542
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+cache ../drive_sim_x/data/s2_d0.npz 612363 91542 6s
+   stopage offline ../drive_sim_x/data/s2_d1.npz: 2s, stopped-car tokens 303605, ego>0 51994
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+cache ../drive_sim_x/data/s2_d1.npz 303605 51994 3s
+   stopage offline ../drive_sim_x/data/s2_d2.npz: 2s, stopped-car tokens 369635, ego>0 63871
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+cache ../drive_sim_x/data/s2_d2.npz 369635 63871 3s
+   stopage offline ../drive_sim_x/data/s3_d0.npz: 3s, stopped-car tokens 625697, ego>0 93611
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+cache ../drive_sim_x/data/s3_d0.npz 625697 93611 6s
+   stopage offline ../drive_sim_x/data/s3_d1.npz: 2s, stopped-car tokens 321900, ego>0 53124
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+cache ../drive_sim_x/data/s3_d1.npz 321900 53124 3s
+   stopage offline ../drive_sim_x/data/s3_d2.npz: 2s, stopped-car tokens 280908, ego>0 84702
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+cache ../drive_sim_x/data/s3_d2.npz 280908 84702 3s
+   stopage offline ../drive_sim_x5/data/s4_d0.npz: 3s, stopped-car tokens 606004, ego>0 90377
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+cache ../drive_sim_x5/data/s4_d0.npz 606004 90377 5s
+   stopage offline ../drive_sim_x5/data/s4_d1.npz: 1s, stopped-car tokens 286342, ego>0 37852
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+cache ../drive_sim_x5/data/s4_d1.npz 286342 37852 2s
+   stopage offline ../drive_sim_x5/data/s4_d2.npz: 1s, stopped-car tokens 264555, ego>0 37335
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+cache ../drive_sim_x5/data/s4_d2.npz 264555 37335 2s
+   stopage offline ../drive_sim_x6/data/s5_d1.npz: 1s, stopped-car tokens 319006, ego>0 48227
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+cache ../drive_sim_x6/data/s5_d1.npz 319006 48227 3s
+   stopage offline ../drive_sim_x7/data/s6_d0.npz: 1s, stopped-car tokens 239028, ego>0 42782
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+cache ../drive_sim_x7/data/s6_d0.npz 239028 42782 2s
+   stopage offline ../drive_sim_x7/data/s6_d1.npz: 1s, stopped-car tokens 339750, ego>0 65671
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+cache ../drive_sim_x7/data/s6_d1.npz 339750 65671 3s
+   stopage offline ../drive_sim_x7/data/s6_d2.npz: 2s, stopped-car tokens 380520, ego>0 65359
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+cache ../drive_sim_x7/data/s6_d2.npz 380520 65359 3s
+   stopage offline ../drive_sim_x8/data/s7s1_d1.npz: 1s, stopped-car tokens 202983, ego>0 25810
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+cache ../drive_sim_x8/data/s7s1_d1.npz 202983 25810 2s
+   stopage offline ../drive_sim_x8/data/s7s1_d2.npz: 1s, stopped-car tokens 209609, ego>0 28718
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+cache ../drive_sim_x8/data/s7s1_d2.npz 209609 28718 2s
+   stopage offline ../drive_sim_x8/data/s7_d0.npz: 1s, stopped-car tokens 264351, ego>0 38800
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+cache ../drive_sim_x8/data/s7_d0.npz 264351 38800 2s
+   stopage offline ../drive_sim_x10/data/c10_e0.npz: 0s, stopped-car tokens 0, ego>0 2850
+loaded ../drive_sim_x10/data/c10_e0.npz: 72721 samples, gen_s, with objects 72721
+cache ../drive_sim_x10/data/c10_e0.npz 0 2850 0s
+   stopage offline ../drive_sim_x9/data/s8s0_d1.npz: 1s, stopped-car tokens 217935, ego>0 29061
+loaded ../drive_sim_x9/data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+cache ../drive_sim_x9/data/s8s0_d1.npz 217935 29061 2s
+   stopage offline ../drive_sim_x10/data/c10_d0.npz: 1s, stopped-car tokens 202990, ego>0 29289
+loaded ../drive_sim_x10/data/c10_d0.npz: 156269 samples, gen_s, with objects 128451
+cache ../drive_sim_x10/data/c10_d0.npz 202990 29289 2s
+   stopage offline ../drive_sim_x10/data/c10_d1.npz: 1s, stopped-car tokens 238960, ego>0 30891
+loaded ../drive_sim_x10/data/c10_d1.npz: 159150 samples, gen_s, with objects 129819
+cache ../drive_sim_x10/data/c10_d1.npz 238960 30891 2s
+   stopage offline ../drive_sim_x11/data/c11_d0.npz: 1s, stopped-car tokens 250025, ego>0 31934
+loaded ../drive_sim_x11/data/c11_d0.npz: 161109 samples, gen_s, with objects 132603
+cache ../drive_sim_x11/data/c11_d0.npz 250025 31934 2s
+   stopage offline ../drive_sim_x12/data/c12_d0.npz: 1s, stopped-car tokens 221543, ego>0 29369
+loaded ../drive_sim_x12/data/c12_d0.npz: 161640 samples, gen_s, with objects 131065
+cache ../drive_sim_x12/data/c12_d0.npz 221543 29369 2s
+   stopage offline ../drive_sim_x12/data/c12_u0.npz: 2s, stopped-car tokens 315472, ego>0 51854
+loaded ../drive_sim_x12/data/c12_u0.npz: 149266 samples, gen_s, with objects 149266
+cache ../drive_sim_x12/data/c12_u0.npz 315472 51854 2s
+   stopage offline ../drive_sim_x12/data/c12_u1.npz: 1s, stopped-car tokens 166354, ego>0 28409
+loaded ../drive_sim_x12/data/c12_u1.npz: 75332 samples, gen_s, with objects 75332
+cache ../drive_sim_x12/data/c12_u1.npz 166354 28409 1s
+SACACHE DONE 0

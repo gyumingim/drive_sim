@@ -1,0 +1,56 @@
+250/600 episodes, 100s
+500/600 episodes, 191s
+{
+ "created": "2026-12-10 03:39:06",
+ "episodes": 600,
+ "seed0": 30000000,
+ "samples": 115298,
+ "policy": "",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.0,
+ "fams": [
+  "uns"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "uns": {
+   "n": 600,
+   "completed": 0.925,
+   "collision_car": 0.0017,
+   "collision_ped": 0.02,
+   "timeout": 0.0533,
+   "avg_speed": 2.9371
+  }
+ },
+ "samples_by_src": {
+  "1": 115298
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "uns": 600
+ },
+ "near_violators": {},
+ "ambush": {
+  "None": 600
+ },
+ "skipped": [],
+ "seconds": 230.2
+}

@@ -1,0 +1,66 @@
+{
+ "created": "2026-12-10 03:35:23",
+ "args": {
+  "data": "../drive_sim/data/r4_d0.npz,../drive_sim/data/r4_d1.npz,../drive_sim/data/r4_d2.npz,../drive_sim_x/data/s1_d0.npz,../drive_sim_x/data/s1_d1.npz,../drive_sim_x/data/s1_d2.npz,../drive_sim_x/data/s2_d0.npz,../drive_sim_x/data/s2_d1.npz,../drive_sim_x/data/s2_d2.npz,../drive_sim_x/data/s3_d0.npz,../drive_sim_x/data/s3_d1.npz,../drive_sim_x/data/s3_d2.npz,../drive_sim_x5/data/s4_d0.npz,../drive_sim_x5/data/s4_d1.npz,../drive_sim_x5/data/s4_d2.npz,data/s5_d1.npz,data/s5_d2.npz",
+  "out": "data/student_s5_iter2.pt",
+  "init": "data/student_s5_iter1.pt",
+  "epochs": 3,
+  "minutes": 12.0,
+  "bs": 512,
+  "lr": 0.0004,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 8.0,
+  "borrow_weight": 6.0,
+  "drop_old_src": "obs",
+  "old_files": 9,
+  "dry": 0,
+  "man_cap": 60,
+  "stop_weight": 6.0,
+  "w_cap": 8.0,
+  "max_clo_share": 40.0,
+  "min_uns_share": 4.0,
+  "drop_old_man": 12,
+  "recent": 1,
+  "recent_frac": 0.5,
+  "threads": 8,
+  "max_steps": 1500
+ },
+ "init": {
+  "full": "data/student_s5_iter1.pt"
+ },
+ "n_train": 4756871,
+ "n_val": 20000,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.2738780704631981,
+   "val_ade": 0.5070313215255737,
+   "val_fde": 0.9462375044822693,
+   "val_ade_by_src": {
+    "map": 0.263,
+    "rot": 1.037,
+    "uns": 0.633,
+    "obs": 0.594,
+    "clo": 0.566,
+    "aly": 0.869,
+    "sch": 0.271
+   },
+   "val_ade_man": 1.52,
+   "minutes": 12.14,
+   "steps": 922
+  }
+ ],
+ "new_passes": 1.55,
+ "loss_share": {
+  "map": 15.4,
+  "rot": 5.6,
+  "uns": 41.4,
+  "obs": 16.7,
+  "clo": 15.6,
+  "aly": 2.6,
+  "sch": 2.6,
+  "turn-around (man)": 2.9
+ },
+ "train_minutes": 12.14
+}

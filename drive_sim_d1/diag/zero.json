@@ -1,0 +1,129 @@
+{
+ "created": "2026-12-14 10:07:22",
+ "what": "zero",
+ "seconds": 2301,
+ "flags": {
+  "EXPERT_FIX_E1_BUDGET": "1",
+  "EXPERT_FIX_E1_EQSTOP": "1",
+  "EXPERT_FIX_E1_GYIELD": "1",
+  "EXPERT_FIX_E1_MUTUAL": "1",
+  "EXPERT_FIX_E1_PEDPASS": "1",
+  "EXPERT_FIX_E1_PEEK": "1",
+  "EXPERT_FIX_E1_UNJAM": "1",
+  "EXPERT_FIX_E1_VIOL": "1"
+ },
+ "result": {
+  "d1_base_s10": {
+   "rot_h": {
+    "ext_zero": {
+     "ok": 185,
+     "fault": 29,
+     "timeout": 23,
+     "red": 0,
+     "off": 9,
+     "unavoid": 4
+    },
+    "ext_on": {
+     "ok": 194,
+     "fault": 25,
+     "timeout": 29,
+     "red": 0,
+     "off": 2,
+     "unavoid": 0
+    }
+   },
+   "rot_t": {
+    "ext_zero": {
+     "ok": 188,
+     "fault": 45,
+     "timeout": 11,
+     "red": 0,
+     "off": 3,
+     "unavoid": 3
+    },
+    "ext_on": {
+     "ok": 211,
+     "fault": 14,
+     "timeout": 20,
+     "red": 0,
+     "off": 5,
+     "unavoid": 0
+    }
+   },
+   "uns_t": {
+    "ext_zero": {
+     "ok": 409,
+     "fault": 27,
+     "timeout": 40,
+     "red": 0,
+     "off": 0,
+     "unavoid": 24
+    },
+    "ext_on": {
+     "ok": 446,
+     "fault": 6,
+     "timeout": 44,
+     "red": 0,
+     "off": 0,
+     "unavoid": 4
+    }
+   }
+  },
+  "d1_base_s11": {
+   "rot_h": {
+    "ext_zero": {
+     "ok": 60,
+     "fault": 87,
+     "timeout": 103,
+     "red": 0,
+     "off": 0,
+     "unavoid": 0
+    },
+    "ext_on": {
+     "ok": 134,
+     "fault": 12,
+     "timeout": 100,
+     "red": 0,
+     "off": 4,
+     "unavoid": 0
+    }
+   },
+   "rot_t": {
+    "ext_zero": {
+     "ok": 78,
+     "fault": 79,
+     "timeout": 88,
+     "red": 0,
+     "off": 5,
+     "unavoid": 0
+    },
+    "ext_on": {
+     "ok": 154,
+     "fault": 15,
+     "timeout": 68,
+     "red": 0,
+     "off": 13,
+     "unavoid": 0
+    }
+   },
+   "uns_t": {
+    "ext_zero": {
+     "ok": 144,
+     "fault": 350,
+     "timeout": 5,
+     "red": 0,
+     "off": 0,
+     "unavoid": 1
+    },
+    "ext_on": {
+     "ok": 449,
+     "fault": 8,
+     "timeout": 37,
+     "red": 0,
+     "off": 0,
+     "unavoid": 6
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+200/1600 61s
+400/1600 203s
+600/1600 334s
+800/1600 448s
+1000/1600 703s
+1200/1600 758s
+1400/1600 776s
+1600/1600 804s
+EVAL13 expert final {"clo": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 104, "turnaround_ok": 104, "postturn_viol": 0, "postturn_car_coll": 0, "postturn_car_fault": 0}, "uns_aw": {"n": 100, "ok": 98, "fault": 0, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "uns": {"n": 500, "ok": 399, "fault": 3, "unavoid": 32, "red": 0, "timeout": 66, "off": 0}, "rot": {"n": 200, "ok": 191, "fault": 0, "unavoid": 0, "red": 0, "timeout": 9, "off": 0}, "obs": {"n": 200, "ok": 178, "fault": 0, "unavoid": 0, "red": 0, "timeout": 22, "off": 0}, "aly": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 200, "ok": 200, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 804s

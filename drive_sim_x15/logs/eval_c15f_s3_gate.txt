@@ -1,0 +1,6 @@
+200/1000 55s
+400/1000 120s
+600/1000 177s
+800/1000 248s
+1000/1000 268s
+EVAL13 c15f_s3 gate {"clo": {"n": 200, "ok": 185, "fault": 2, "unavoid": 0, "red": 13, "timeout": 0, "off": 0, "turnaround_n": 105, "turnaround_ok": 90, "postturn_viol": 13, "postturn_car_coll": 2, "postturn_car_fault": 2}, "uns_aw": {"n": 100, "ok": 95, "fault": 3, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "uns": {"n": 300, "ok": 257, "fault": 7, "unavoid": 19, "red": 1, "timeout": 16, "off": 0}, "rot": {"n": 100, "ok": 92, "fault": 3, "unavoid": 0, "red": 0, "timeout": 4, "off": 1}, "obs": {"n": 100, "ok": 87, "fault": 7, "unavoid": 0, "red": 0, "timeout": 6, "off": 0}, "aly": {"n": 100, "ok": 98, "fault": 0, "unavoid": 0, "red": 0, "timeout": 2, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 268s

@@ -1,0 +1,300 @@
+{
+ "created": "2026-12-14 00:56:49",
+ "inputs": [
+  "data/eval_s/expert_evalr2.json",
+  "data/eval_s/r2_s3_evalr2.json",
+  "data/eval_s/r2_s4_evalr2.json",
+  "data/eval_s/r2_s5_evalr2.json"
+ ],
+ "set_sha256": "26f57749afa0088680c4886b07f86b8edef32e259a28fbb7ca11235efe34579c",
+ "rows": [
+  {
+   "family": "obs",
+   "n": 600,
+   "expert": {
+    "success": 0.9967,
+    "fault": 0,
+    "timeout": 2,
+    "unavoid": 0
+   },
+   "r2": {
+    "success": [
+     0.9367,
+     0.9717,
+     0.9117
+    ],
+    "fault": [
+     0,
+     1,
+     0
+    ],
+    "timeout": [
+     38,
+     16,
+     53
+    ],
+    "unavoid": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "family": "uns",
+   "n": 1400,
+   "expert": {
+    "success": 0.95,
+    "fault": 4,
+    "timeout": 62,
+    "unavoid": 4
+   },
+   "r2": {
+    "success": [
+     0.9314,
+     0.9414,
+     0.9264
+    ],
+    "fault": [
+     23,
+     10,
+     26
+    ],
+    "timeout": [
+     60,
+     64,
+     65
+    ],
+    "unavoid": [
+     9,
+     8,
+     12
+    ]
+   }
+  },
+  {
+   "family": "rot",
+   "n": 500,
+   "expert": {
+    "success": 0.952,
+    "fault": 2,
+    "timeout": 22,
+    "unavoid": 0
+   },
+   "r2": {
+    "success": [
+     0.916,
+     0.94,
+     0.9
+    ],
+    "fault": [
+     18,
+     13,
+     16
+    ],
+    "timeout": [
+     22,
+     17,
+     34
+    ],
+    "unavoid": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "family": "clo",
+   "n": 600,
+   "expert": {
+    "success": 1.0,
+    "fault": 0,
+    "timeout": 0,
+    "unavoid": 0
+   },
+   "r2": {
+    "success": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "fault": [
+     0,
+     0,
+     0
+    ],
+    "timeout": [
+     0,
+     0,
+     0
+    ],
+    "unavoid": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "family": "aly",
+   "n": 500,
+   "expert": {
+    "success": 0.994,
+    "fault": 2,
+    "timeout": 0,
+    "unavoid": 1
+   },
+   "r2": {
+    "success": [
+     0.99,
+     0.972,
+     0.992
+    ],
+    "fault": [
+     4,
+     13,
+     3
+    ],
+    "timeout": [
+     0,
+     0,
+     0
+    ],
+    "unavoid": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "family": "sch",
+   "n": 500,
+   "expert": {
+    "success": 1.0,
+    "fault": 0,
+    "timeout": 0,
+    "unavoid": 0
+   },
+   "r2": {
+    "success": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "fault": [
+     0,
+     0,
+     0
+    ],
+    "timeout": [
+     0,
+     0,
+     0
+    ],
+    "unavoid": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "family": "sig",
+   "n": 500,
+   "expert": {
+    "success": 0.97,
+    "fault": 1,
+    "timeout": 13,
+    "unavoid": 1
+   },
+   "r2": {
+    "success": [
+     0.968,
+     0.98,
+     0.968
+    ],
+    "fault": [
+     2,
+     2,
+     2
+    ],
+    "timeout": [
+     9,
+     7,
+     13
+    ],
+    "unavoid": [
+     4,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "family": "unseen",
+   "n": 800,
+   "expert": {
+    "success": 0.9663,
+    "fault": 5,
+    "timeout": 21,
+    "unavoid": 0
+   },
+   "r2": {
+    "success": [
+     0.9225,
+     0.895,
+     0.895
+    ],
+    "fault": [
+     38,
+     31,
+     41
+    ],
+    "timeout": [
+     15,
+     13,
+     24
+    ],
+    "unavoid": [
+     4,
+     0,
+     4
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "expert": {
+   "summary_score": 0.9786,
+   "total_fault": 14,
+   "total_n": 5400,
+   "total_fault_rate": 0.00259,
+   "total_timeout": 120
+  },
+  "r2": [
+   {
+    "summary_score": 0.9581,
+    "total_fault": 85,
+    "total_n": 5400,
+    "total_fault_rate": 0.01574,
+    "total_timeout": 144
+   },
+   {
+    "summary_score": 0.9625,
+    "total_fault": 70,
+    "total_n": 5400,
+    "total_fault_rate": 0.01296,
+    "total_timeout": 117
+   },
+   {
+    "summary_score": 0.9491,
+    "total_fault": 88,
+    "total_n": 5400,
+    "total_fault_rate": 0.0163,
+    "total_timeout": 189
+   }
+  ]
+ }
+}

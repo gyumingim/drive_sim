@@ -1,0 +1,96 @@
+{
+ "created": "2026-12-09 21:34:55",
+ "episodes": 8,
+ "seed0": 1000000,
+ "samples": 1156,
+ "policy": "",
+ "levels": [
+  0.0,
+  0.5,
+  1.0
+ ],
+ "map_frac": 0.3,
+ "fams": [
+  "rot",
+  "uns",
+  "obs",
+  "clo",
+  "aly",
+  "sch"
+ ],
+ "pmix": {
+  "car": [
+   0.7,
+   0.1,
+   0.07,
+   0.06,
+   0.07
+  ],
+  "ped": [
+   0.75,
+   0.15,
+   0.1
+  ],
+  "ambush": 0.5
+ },
+ "driver_metrics_by_src": {
+  "rot": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 3.5829
+  },
+  "obs": {
+   "n": 1,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 8.1226
+  },
+  "map": {
+   "n": 4,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 2.6683
+  },
+  "clo": {
+   "n": 2,
+   "completed": 1.0,
+   "collision_car": 0.0,
+   "collision_ped": 0.0,
+   "timeout": 0.0,
+   "avg_speed": 9.4122
+  }
+ },
+ "samples_by_src": {
+  "-1": 702,
+  "0": 218,
+  "2": 132,
+  "3": 104
+ },
+ "man_samples": 0,
+ "map_kinds": {
+  "obs": 1,
+  "tee": 1,
+  "rot": 1,
+  "clo": 2,
+  "curve": 1,
+  "four": 2
+ },
+ "near_violators": {
+  "aggr": 4,
+  "distr": 2,
+  "dash": 3,
+  "cutin": 1
+ },
+ "ambush": {
+  "None": 6,
+  "dash": 2
+ },
+ "seconds": 7.1
+}

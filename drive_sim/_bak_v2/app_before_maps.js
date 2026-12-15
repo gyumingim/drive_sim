@@ -1,0 +1,315 @@
+import * as THREE from 'three';
+import { OrbitControls } from './vendor/OrbitControls.js';
+import { RoundedBoxGeometry } from './vendor/RoundedBoxGeometry.js';
+
+// sim (x, y) -> three (x, h, -y); sim yaw -> rotation.y = yaw.
+// Per-approach group with rotation.y = heading: local +x = travel dir u, local +z = right side r.
+// A sim point -d*u + o*r (d = distance before the center) is local (x=-d, z=o).
+const V = (x, y, h = 0) => new THREE.Vector3(x, h, -y);
+const $ = (id) => document.getElementById(id);
+const BG = 0xeceef1;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+$('view').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(BG);
+scene.fog = new THREE.Fog(BG, 90, 200);
+const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.5, 600);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.maxPolarAngle = Math.PI * 0.47;
+controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xd8dbe0, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 1.3);
+sun.position.set(25, 90, 15); sun.castShadow = true;
+Object.assign(sun.shadow.camera, { left: -70, right: 70, top: 70, bottom: -70, near: 10, far: 200 });
+sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 6; sun.shadow.bias = -0.0005;
+scene.add(sun);
+
+const flat = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
+function box(w, h, d, m, shadow = false) {
+  const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.receiveShadow = true; b.castShadow = shadow; return b;
+}
+
+// ---------------- static map ----------------
+const C = { ground: 0xe4e7eb, walk: 0xf3f4f6, road: 0xc9cdd3, white: 0xffffff, yellow: 0xe7b416, pole: 0x8b9097, head: 0x2b2f36 };
+function buildMap(m) {
+  const H = m.H, L = m.leg, RH = m.road_half, SW = 3.0, Y0 = 0.02;
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(500, 500), flat(C.ground));
+  ground.rotation.x = -Math.PI / 2; ground.position.y = -0.06; ground.receiveShadow = true; scene.add(ground);
+  const walkM = flat(C.walk), roadM = flat(C.road);
+  for (const hz of [true, false]) {
+    const w = box(hz ? 2 * L : 2 * (RH + SW), 0.1, hz ? 2 * (RH + SW) : 2 * L, walkM); w.position.y = -0.03; scene.add(w);
+    const r = box(hz ? 2 * L : 2 * RH, 0.1, hz ? 2 * RH : 2 * L, roadM); r.position.y = -0.01; scene.add(r);
+  }
+  const box0 = box(2 * H, 0.1, 2 * H, roadM); box0.position.y = -0.011; scene.add(box0);
+  const whiteM = new THREE.MeshBasicMaterial({ color: C.white }), yelM = new THREE.MeshBasicMaterial({ color: C.yellow });
+  const groups = [];
+  m.legs.forEach((leg, a) => {
+    const g = new THREE.Group(); g.rotation.y = Math.atan2(leg.u[1], leg.u[0]); scene.add(g); groups.push(g);
+    // line from (d0,o0) to (d1,o1) in leg frame
+    const line = (d0, o0, d1, o1, mat, w = 0.14, y = Y0 + 0.05) => {
+      const dx = -d1 + d0, dz = o1 - o0, len = Math.hypot(dx, dz);
+      const s = box(len, 0.01, w, mat); s.position.set((-d0 - d1) / 2, y, (o0 + o1) / 2);
+      s.rotation.y = -Math.atan2(dz, dx); g.add(s);
+    };
+    const dash = (d0, d1, o, mat) => { for (let d = d0; d < d1; d += 9) line(d, o, Math.min(d + 4, d1), o, mat); };
+    const P = H + m.pocket, T = P + m.taper;
+    line(H + 0.5, -1.62, L, -1.62, yelM, 0.12); line(H + 0.5, -1.88, L, -1.88, yelM, 0.12);  // double center line
+    line(T, 1.75, L, 1.75, yelM, 0.12);                                                      // median edge
+    line(T, 1.75, P, -1.75, yelM, 0.12);                                                     // pocket taper
+    for (let d = T + 3; d < L - 3; d += 6) line(d, -1.6, d + 2.6, 1.6, yelM, 0.1);            // median hatch
+    line(m.stop_d, 1.75, m.stop_d + 18, 1.75, whiteM, 0.13); dash(m.stop_d + 18, P, 1.75, whiteM); // pocket | through
+    line(H + 0.5, RH - 0.25, L, RH - 0.25, whiteM, 0.12); line(H + 0.5, -RH + 0.25, L, -RH + 0.25, whiteM, 0.12); // edges
+    line(m.stop_d, -1.75, m.stop_d, RH - 0.1, whiteM, 0.45);                                  // stop line (inbound side)
+    for (let o = -RH + 0.5; o <= RH - 0.4; o += 1.1) line(m.cw[0], o, m.cw[1], o, whiteM, 0.55); // crosswalk
+    // left-turn arrow painted in the pocket
+    const arrow = new THREE.Shape([[0, 0.9], [-0.9, 0.0], [-0.45, 0.0], [-0.45, -1.4], [0.45, -1.4], [0.45, 0.0], [0.9, 0.0]].map(p => new THREE.Vector2(...p)));
+    const ar = new THREE.Mesh(new THREE.ShapeGeometry(arrow), whiteM);
+    ar.rotation.x = -Math.PI / 2; ar.rotation.z = -Math.PI / 4; ar.position.set(-(m.stop_d + 6), Y0 + 0.05, 0);  // forward-left
+    g.add(ar);
+  });
+  return groups;
+}
+
+// traffic signals: far-side corner pole with a mast arm over the approach lanes; heads face the approaching drivers.
+const LAMP_ON = [0x22c55e, 0xfacc15, 0xef4444];
+function buildSignals(m, groups) {
+  const out = [];
+  const poleM = flat(C.pole), headM = new THREE.MeshLambertMaterial({ color: C.head });
+  const lampGeo = new THREE.CircleGeometry(0.17, 20);
+  const haloTex = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d');
+    const gr = x.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+    x.fillStyle = gr; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c);
+  })();
+  const arrowShape = new THREE.Shape([[-0.15, 0], [0.0, 0.13], [0.0, 0.05], [0.15, 0.05], [0.15, -0.05], [0.0, -0.05], [0.0, -0.13]].map(p => new THREE.Vector2(...p)));
+  m.legs.forEach((leg, a) => {
+    const g = groups[a];
+    const dFar = -(m.cw[1] + 1.8), oPole = m.road_half + 1.4, hArm = 5.6;   // far side (past the center), right sidewalk
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.15, hArm + 0.4, 12), poleM);
+    pole.position.set(-dFar, (hArm + 0.4) / 2, oPole); pole.castShadow = true; g.add(pole);
+    const armLen = oPole + 1.2;
+    const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, armLen, 8), poleM);
+    arm.rotation.x = Math.PI / 2; arm.position.set(-dFar, hArm, oPole - armLen / 2); arm.castShadow = true; g.add(arm);
+    const mkHead = (o, isArrow) => {
+      const hg = new THREE.Group(); hg.position.set(-dFar, hArm - 0.45, o);
+      const hb = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.42, 1.25, 2, 0.08), headM); hb.castShadow = true; hg.add(hb);
+      const hang = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.3, 6), poleM); hang.position.y = 0.33; hg.add(hang);
+      // lamps on the face toward the driver (-x local); driver's left is -z: red, yellow, green/arrow from left to right
+      const lamps = [-0.4, 0, 0.4].map((z, i) => {
+        let geo = lampGeo;
+        if (isArrow && i === 2) geo = new THREE.ShapeGeometry(arrowShape);
+        const mat = new THREE.MeshBasicMaterial({ color: 0x3a3f47 });
+        const lm = new THREE.Mesh(geo, mat); lm.position.set(-0.18, 0, z); lm.rotation.y = -Math.PI / 2; hg.add(lm);
+        if (isArrow && i === 2) { const bg = new THREE.Mesh(lampGeo, new THREE.MeshBasicMaterial({ color: 0x1c1f24 })); bg.position.set(-0.175, 0, z); bg.rotation.y = -Math.PI / 2; hg.add(bg); }
+        // one-sided glow disc: visible only from the drivers this head controls
+        const halo = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.9), new THREE.MeshBasicMaterial({ map: haloTex, color: 0xffffff, transparent: true, depthWrite: false, opacity: 0, blending: THREE.AdditiveBlending }));
+        halo.position.set(-0.2, 0, z); halo.rotation.y = -Math.PI / 2; hg.add(halo);
+        return { mat, halo, col: [0xef4444, 0xfacc15, 0x22c55e][i] };
+      });
+      g.add(hg); return lamps;
+    };
+    out.push({ main: mkHead(m.lo, false), left: mkHead(0.0, true) });
+  });
+  return out;
+}
+function setHead(lamps, color) {   // color: 0 green, 1 yellow, 2 red
+  const onIdx = color === 2 ? 0 : color === 1 ? 1 : 2;
+  lamps.forEach((l, i) => {
+    const on = i === onIdx;
+    l.mat.color.setHex(on ? l.col : 0x3a3f47);
+    l.halo.material.opacity = on ? 0.55 : 0; l.halo.material.color.setHex(l.col);
+  });
+}
+
+// ---------------- dynamic objects ----------------
+const geoBody = new RoundedBoxGeometry(4.5, 0.8, 1.9, 3, 0.34);
+const geoCab = new RoundedBoxGeometry(2.5, 0.62, 1.66, 3, 0.28);
+const otherBody = new THREE.MeshStandardMaterial({ color: 0xc4c8ce, roughness: 0.55, metalness: 0.05 });
+const otherCab = new THREE.MeshStandardMaterial({ color: 0xa9aeb5, roughness: 0.4 });
+const egoBody = new THREE.MeshStandardMaterial({ color: 0xfafafa, roughness: 0.35, metalness: 0.1 });
+const egoCab = new THREE.MeshStandardMaterial({ color: 0x2a2e35, roughness: 0.25 });
+function makeCar(isEgo = false) {
+  const g = new THREE.Group();
+  const b = new THREE.Mesh(geoBody, isEgo ? egoBody : otherBody); b.position.y = 0.58; b.castShadow = b.receiveShadow = true; g.add(b);
+  const c = new THREE.Mesh(geoCab, isEgo ? egoCab : otherCab); c.position.set(-0.3, 1.15, 0); c.castShadow = true; g.add(c);
+  scene.add(g); return g;
+}
+const ego = makeCar(true);
+const cars = new Map();
+const pedPool = [];
+const pedMat = new THREE.MeshStandardMaterial({ color: 0x9aa0a8, roughness: 0.6 });
+// agents the ego cannot perceive (out of range / occluded): faded ghost material; remembered tracks: half-faded
+const ghostMat = new THREE.MeshStandardMaterial({ color: 0xc4c8ce, roughness: 0.8, transparent: true, opacity: 0.22, depthWrite: false });
+const memMat = new THREE.MeshStandardMaterial({ color: 0xd9b46a, roughness: 0.7, transparent: true, opacity: 0.6 });
+function setVis(g, vis) {   // vis: 1 seen, 2 remembered (1 s memory), 0 not perceived, undefined = old file
+  const fade = $('fadeHidden') && $('fadeHidden').checked && vis !== undefined;
+  g.traverse(m => { if (!m.isMesh) return; if (!m.userData.mat) m.userData.mat = m.material;
+    m.material = !fade || vis === 1 ? m.userData.mat : vis === 2 ? memMat : ghostMat; m.castShadow = !fade || vis !== 0; });
+}
+function getPed(i) {
+  while (pedPool.length <= i) {
+    const g = new THREE.Group();
+    const b = new THREE.Mesh(new THREE.CapsuleGeometry(0.26, 0.85, 4, 12), pedMat); b.position.y = 0.72; b.castShadow = true; g.add(b);
+    const h = new THREE.Mesh(new THREE.SphereGeometry(0.19, 14, 10), pedMat); h.position.y = 1.55; h.castShadow = true; g.add(h);
+    scene.add(g); pedPool.push(g);
+  }
+  return pedPool[i];
+}
+// planned path: flat translucent blue ribbon ~car width
+const NS = 40;
+const ribbonGeo = new THREE.BufferGeometry();
+ribbonGeo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NS * 2 * 3), 3));
+const idx = []; for (let i = 0; i < NS - 1; i++) { const a = 2 * i; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+ribbonGeo.setIndex(idx);
+const ribbon = new THREE.Mesh(ribbonGeo, new THREE.MeshBasicMaterial({ color: 0x2f7cf6, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
+ribbon.renderOrder = 2; ribbon.frustumCulled = false; scene.add(ribbon);
+function setRibbon(ex, ey, wps) {
+  const pts = [V(ex, ey, 0.1), ...wps.map(w => V(w[0], w[1], 0.1))];
+  let len = 0; for (let i = 1; i < pts.length; i++) len += pts[i].distanceTo(pts[i - 1]);
+  if (len < 1.0) { ribbon.visible = false; return; }
+  ribbon.visible = true;
+  // drop points that are nearly coincident (stopping) to keep the curve well-behaved
+  const clean = [pts[0]]; for (const p of pts.slice(1)) if (p.distanceTo(clean[clean.length - 1]) > 0.3) clean.push(p);
+  if (clean.length < 2) { ribbon.visible = false; return; }
+  const curve = new THREE.CatmullRomCurve3(clean, false, 'centripetal');
+  const arr = ribbonGeo.attributes.position.array, half = 0.95;
+  for (let i = 0; i < NS; i++) {
+    const t = i / (NS - 1), p = curve.getPointAt(t), tg = curve.getTangentAt(t);
+    const nx = -tg.z, nz = tg.x, nl = Math.hypot(nx, nz) || 1;
+    arr.set([p.x + nx / nl * half, 0.1, p.z + nz / nl * half, p.x - nx / nl * half, 0.1, p.z - nz / nl * half], 6 * i);
+  }
+  ribbonGeo.attributes.position.needsUpdate = true;
+}
+const goal = new THREE.Mesh(new THREE.RingGeometry(0.9, 1.2, 32), new THREE.MeshBasicMaterial({ color: 0x2f7cf6, transparent: true, opacity: 0.5 }));
+goal.rotation.x = -Math.PI / 2; scene.add(goal);
+
+// ---------------- state ----------------
+let index = null, signals = [], ep = null, drv = 'expert', frame = 0, playing = true, speed = 1, acc = 0, camMode = 'top';
+const KO = { completed: '완주', progress: '진행률', collision_car: '차 충돌', collision_ped: '보행자 충돌', red: '신호 위반', off_route: '차선 이탈', timeout: '시간 초과', avg_speed: '평균 속도 m/s', steps: '길이 s' };
+
+async function init() {
+  index = await (await fetch('data/index.json')).json();
+  const groups = buildMap(index.map);
+  signals = buildSignals(index.map, groups);
+  const sel = $('ep');
+  index.episodes.forEach((e, i) => {
+    const o = document.createElement('option'); o.value = i; o.textContent = `#${e.seed} · ${e.tags.join(' · ')}`; sel.appendChild(o);
+  });
+  sel.onchange = () => loadEp(+sel.value);
+  $('fadeHidden').onchange = () => render();
+  const rows = ['completed', 'progress', 'collision_car', 'collision_ped', 'red', 'timeout', 'avg_speed'];
+  const pct = (k, v) => v == null ? '—' : (k === 'red' || k === 'avg_speed' ? v.toFixed(2) : (v * 100).toFixed(0) + '%');
+  $('evalt').innerHTML = '<tr><th></th><th>전문가</th><th>학생</th></tr>' +
+    rows.map(k => `<tr><td>${KO[k]}</td><td>${pct(k, index.expert[k])}</td><td>${pct(k, index.student ? index.student[k] : null)}</td></tr>`).join('');
+  const hasS = !!index.student;
+  $('drvS').disabled = !hasS; $('drvS').textContent = hasS ? '학생' : '학생 (미학습)';
+  $('drvS').title = hasS ? '트랜스포머 모방 학습 모델' : '학생 모델은 아직 학습하지 않음';
+  const rr = index.student_rounds || {};
+  $('evnote').innerHTML = hasS ? `학생: ${index.student_tag} · ${index.ckpt.split('/').pop()}` + Object.entries(rr).map(([t, m]) =>
+    `<br>${t}: 완주 ${(m.completed * 100).toFixed(0)}% · 충돌 ${((m.collision_car + m.collision_ped) * 100).toFixed(0)}% · 신호위반 ${(m.red * 100).toFixed(0)}%`).join('') : '학생 모델: 아직 학습 안 함';
+  if (index.loss && index.loss.length) $('loss').innerHTML = lossSvg(index.loss);
+  if (innerWidth < 1100) $('stats').open = false;
+  if (innerWidth < 700) $('ctl').open = false;
+  setTop();
+  await loadEp(0);
+}
+
+async function loadEp(i) {
+  const meta = index.episodes[i];
+  ep = await (await fetch(meta.file)).json(); frame = 0; acc = 0;
+  $('tags').innerHTML = meta.tags.map(t => `<span class="tag">${t}</span>`).join('');
+  const f = (k, v) => v === undefined ? '—' : k === 'completed' ? (v ? '예' : '아니오') : k === 'progress' ? (v * 100).toFixed(0) + '%' : k === 'steps' ? (v / 10).toFixed(1) : k === 'avg_speed' ? v.toFixed(1) : v;
+  const mE = ep.expert.metrics, mS = ep.student ? ep.student.metrics : {};
+  $('epm').innerHTML = '<tr><th></th><th>전문가</th><th>학생</th></tr>' + ['completed', 'progress', 'collision_car', 'collision_ped', 'red', 'avg_speed', 'steps']
+    .map(k => `<tr><td>${KO[k]}</td><td>${f(k, mE[k])}</td><td>${f(k, mS[k])}</td></tr>`).join('');
+  $('drvS').disabled = !ep.student;
+  if (!ep.student && drv === 'student') setDriver('expert');
+  resetDriverView();
+}
+function resetDriverView() {
+  const d = ep[drv];
+  $('slider').max = d.frames.length - 1; frame = Math.min(frame, d.frames.length - 1);
+  goal.position.copy(V(d.goal[0], d.goal[1], 0.06));
+  for (const [, c] of cars) scene.remove(c); cars.clear();
+  render();
+}
+function setDriver(k) {
+  drv = k; $('drvE').classList.toggle('on', k === 'expert'); $('drvS').classList.toggle('on', k === 'student');
+  if (ep && ep[k]) resetDriverView();
+}
+function lossSvg(L) {
+  const W = 200, H = 60, all = L.flatMap(r => [r.train, r.val]), lo = Math.min(...all), hi = Math.max(...all);
+  const x = i => 4 + i * (W - 8) / Math.max(1, L.length - 1), y = v => H - 6 - (v - lo) / (hi - lo || 1) * (H - 14);
+  const path = key => L.map((r, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(r[key]).toFixed(1)}`).join('');
+  return `<div class="mut" style="margin-top:8px">학습 손실 (L1, m) · <span style="color:#2f7cf6">학습</span> · <span style="color:#e5484d">검증</span></div>
+    <svg width="${W}" height="${H}" style="display:block"><path d="${path('train')}" fill="none" stroke="#2f7cf6" stroke-width="1.5"/>
+    <path d="${path('val')}" fill="none" stroke="#e5484d" stroke-width="1.5"/>
+    <text x="${W - 4}" y="10" font-size="9" text-anchor="end" fill="#7a8088">${hi.toFixed(2)}</text>
+    <text x="${W - 4}" y="${H - 1}" font-size="9" text-anchor="end" fill="#7a8088">${lo.toFixed(2)} · ${L.length}ep</text></svg>`;
+}
+
+function render() {
+  if (!ep) return;
+  const d = ep[drv], f = d.frames[Math.min(frame, d.frames.length - 1)];
+  const [ex, ey, eyaw, ev] = f.e;
+  ego.position.copy(V(ex, ey)); ego.rotation.y = eyaw;
+  const seen = new Set();
+  for (const [id, x, y, yaw, vis] of f.c) {
+    let c = cars.get(id); if (!c) { c = makeCar(); cars.set(id, c); }
+    c.position.copy(V(x, y)); c.rotation.y = yaw; seen.add(id); setVis(c, vis);
+  }
+  for (const [id, c] of cars) if (!seen.has(id)) { scene.remove(c); cars.delete(id); }
+  pedPool.forEach(p => p.visible = false);
+  f.p.forEach((p, i) => { const g = getPed(i); g.visible = true; g.position.copy(V(p[0], p[1])); g.rotation.y = p[2]; setVis(g, p[3]); });
+  f.l.forEach(([main, left], a) => { setHead(signals[a].main, main); setHead(signals[a].left, left); });
+  setRibbon(ex, ey, f.w);
+  const near = d.events.filter(e => Math.abs(e.t - frame) <= 8 || (e.type.startsWith('collision') && frame >= e.t - 1));
+  $('flash').style.opacity = near.some(e => e.type.startsWith('collision')) ? 1 : 0;
+  const msg = near.map(e => ({ collision_car: '충돌', collision_ped: '보행자 충돌', red: '신호 위반', off_route: '차선 이탈' }[e.type])).filter(Boolean);
+  $('evt').style.display = msg.length ? 'block' : 'none'; $('evt').textContent = msg.join(' · ');
+  $('slider').value = frame;
+  $('time').textContent = `${(frame / 10).toFixed(1)}s · ${(ev * 3.6).toFixed(0)} km/h`;
+}
+
+let lastT = performance.now();
+function loop(t) {
+  const dt = Math.min(0.1, (t - lastT) / 1000); lastT = t;
+  if (ep && playing) {
+    acc += dt * 10 * speed; const n = ep[drv].frames.length;
+    while (acc >= 1) {
+      acc -= 1; frame++;
+      if (frame >= n) { if ($('loop').checked) frame = 0; else { frame = n - 1; playing = false; $('play').textContent = '▶'; } }
+    }
+    render();
+  }
+  if (ep && camMode === 'chase') {
+    const [ex, ey, yaw] = ep[drv].frames[frame].e;
+    camera.position.lerp(V(ex - Math.cos(yaw) * 14, ey - Math.sin(yaw) * 14, 6.5), 0.12);
+    controls.target.lerp(V(ex + Math.cos(yaw) * 12, ey + Math.sin(yaw) * 12, 1.0), 0.12);
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  requestAnimationFrame(loop);
+}
+
+// ---------------- UI ----------------
+function setTop() { camMode = 'top'; controls.enabled = true; camera.position.set(0, 82, 48); controls.target.set(0, 0, 0); }
+$('play').onclick = () => { playing = !playing; $('play').textContent = playing ? '⏸' : '▶'; };
+$('slider').oninput = (e) => { frame = +e.target.value; acc = 0; render(); };
+document.querySelectorAll('.spd').forEach(b => b.onclick = () => { speed = +b.dataset.s; document.querySelectorAll('.spd').forEach(x => x.classList.toggle('on', x === b)); });
+$('drvE').onclick = () => setDriver('expert');
+$('drvS').onclick = () => setDriver('student');
+$('camTop').onclick = () => { setTop(); $('camTop').classList.add('on'); $('camChase').classList.remove('on'); };
+$('camChase').onclick = () => { camMode = 'chase'; controls.enabled = false; $('camChase').classList.add('on'); $('camTop').classList.remove('on'); };
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target.tagName !== 'SELECT') { e.preventDefault(); $('play').click(); } });
+// debug hooks for screenshots
+window.__sim = { seek: (f) => { frame = f; render(); }, pause: () => { playing = false; }, camera, controls, setCam: (p, t) => { camMode = 'free'; controls.enabled = true; camera.position.set(...p); controls.target.set(...t); } };
+
+init().catch(e => { $('err').textContent = '불러오기 실패: ' + e.message; console.error(e); });
+requestAnimationFrame(loop);

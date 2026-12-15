@@ -1,0 +1,29 @@
+[2026-12-15 11:12:12] === pipe_ds1 start (P=10)
+[2026-12-15 11:12:12] EVAL expert clean ninth
+[2026-12-15 11:13:51] DONE expert clean ninth DONE expert clean ninth {"summary_score": 0.9773, "total_fault": 2, "total_n": 611, "total_timeout": 15} 98s
+[2026-12-15 11:13:51] EVAL s1_s33 clean ninth
+[2026-12-15 11:16:44] DONE s1_s33 clean ninth DONE s1_s33 clean ninth {"summary_score": 0.9728, "total_fault": 6, "total_n": 611, "total_timeout": 14} 172s
+[2026-12-15 11:16:44] EVAL r2_s3 clean ninth
+[2026-12-15 11:19:28] DONE r2_s3 clean ninth DONE r2_s3 clean ninth {"summary_score": 0.9647, "total_fault": 7, "total_n": 611, "total_timeout": 14} 163s
+{"new": "data/eval/expert_clean_ninth.json", "n": 611, "identical": 611} first diffs []
+{"new": "data/eval/s1_s33_clean_ninth.json", "n": 611, "identical": 611} first diffs []
+{"new": "data/eval/r2_s3_clean_ninth.json", "n": 611, "identical": 611} first diffs []
+[2026-12-15 11:19:29] repro OK
+[2026-12-15 11:19:29] EVAL expert D-all all
+[2026-12-15 11:37:42] DONE expert D-all all DONE expert D-all all {"summary_score": 0.9786, "total_fault": 14, "total_n": 5400, "total_timeout": 120} 1092s
+[2026-12-15 11:37:42] EVAL expert D-car third
+[2026-12-15 11:40:06] === pipe_ds1 start (P=10)
+[2026-12-15 11:40:06] EVAL expert D-all all
+[2026-12-15 11:58:32] DONE expert D-all all DONE expert D-all all {"summary_score": 0.9786, "total_fault": 14, "total_n": 5400, "total_timeout": 120} 1105s
+[2026-12-15 11:58:32] EVAL expert D-car third
+[2026-12-15 12:03:30] DONE expert D-car third DONE expert D-car third {"summary_score": 0.9763, "total_fault": 6, "total_n": 1810, "total_timeout": 44} 297s
+[2026-12-15 12:03:30] EVAL expert D-ped third
+[2026-12-15 12:09:07] DONE expert D-ped third DONE expert D-ped third {"summary_score": 0.9763, "total_fault": 6, "total_n": 1810, "total_timeout": 44} 336s
+[2026-12-15 12:09:07] EVAL expert D-park third
+[2026-12-15 12:14:35] DONE expert D-park third DONE expert D-park third {"summary_score": 0.9763, "total_fault": 6, "total_n": 1810, "total_timeout": 44} 328s
+[2026-12-15 12:14:35] EVAL expert D-obj third
+[2026-12-15 12:19:38] DONE expert D-obj third DONE expert D-obj third {"summary_score": 0.9763, "total_fault": 6, "total_n": 1810, "total_timeout": 44} 302s
+[2026-12-15 12:19:38] validity PASS
+[2026-12-15 12:19:38] EVAL s1_s31 D-all all
+[2026-12-15 12:51:27] DONE s1_s31 D-all all DONE s1_s31 D-all all {"summary_score": 0.9412, "total_fault": 111, "total_n": 5400, "total_timeout": 197} 1908s
+[2026-12-15 12:51:27] EVAL s1_s32 D-all all

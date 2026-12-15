@@ -1,0 +1,85 @@
+   label key wps for ../drive_sim/data/r4_d0.npz
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d1.npz
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d2.npz
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim_x/data/s1_d0.npz
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+   label key wps for ../drive_sim_x/data/s1_d1.npz
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+   label key wps for ../drive_sim_x/data/s1_d2.npz
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+   label key wps for ../drive_sim_x/data/s2_d0.npz
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+   label key wps for ../drive_sim_x/data/s2_d1.npz
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+   label key wps for ../drive_sim_x/data/s2_d2.npz
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+   label key wps for ../drive_sim_x/data/s3_d0.npz
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+   label key wps for ../drive_sim_x/data/s3_d1.npz
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+   label key wps for ../drive_sim_x/data/s3_d2.npz
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+   label key wps for ../drive_sim_x5/data/s4_d0.npz
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+   label key wps for ../drive_sim_x5/data/s4_d1.npz
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+   label key wps for ../drive_sim_x5/data/s4_d2.npz
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+   label key wps for ../drive_sim_x6/data/s5_d1.npz
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+   label key wps for ../drive_sim_x7/data/s6_d0.npz
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+   label key wps for ../drive_sim_x7/data/s6_d1.npz
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+   label key wps for ../drive_sim_x7/data/s6_d2.npz
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+   label key wps for ../drive_sim_x8/data/s7s1_d1.npz
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+   label key wps for ../drive_sim_x8/data/s7s1_d2.npz
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+   label key wps for ../drive_sim_x8/data/s7_d0.npz
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+   label key wps for ../drive_sim_x9/data/s8s0_d1.npz
+loaded ../drive_sim_x9/data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+   label key wps for ../drive_sim_x10/data/c10_d0.npz
+loaded ../drive_sim_x10/data/c10_d0.npz: 156269 samples, gen_s, with objects 128451
+   label key wps for ../drive_sim_x10/data/c10_d1.npz
+loaded ../drive_sim_x10/data/c10_d1.npz: 159150 samples, gen_s, with objects 129819
+   label key wps_fix11 for ../drive_sim_x11/data/c11_d0.npz
+loaded ../drive_sim_x11/data/c11_d0.npz: 161109 samples, gen_s, with objects 132603
+   label key wps for ../drive_sim_x10/data/c10_e0.npz
+loaded ../drive_sim_x10/data/c10_e0.npz: 72721 samples, gen_s, with objects 72721
+   label key wps_fix11 for ../drive_sim_x12/data/c12_d0.npz
+loaded ../drive_sim_x12/data/c12_d0.npz: 161640 samples, gen_s, with objects 131065
+   label key wps_fix11 for ../drive_sim_x12/data/c12_u0.npz
+loaded ../drive_sim_x12/data/c12_u0.npz: 149266 samples, gen_s, with objects 149266
+   label key wps_fix11 for ../drive_sim_x12/data/c12_u1.npz
+loaded ../drive_sim_x12/data/c12_u1.npz: 75332 samples, gen_s, with objects 75332
+   label key wps_fix11 for ../drive_sim_x13/data/c13_a0.npz
+loaded ../drive_sim_x13/data/c13_a0.npz: 114920 samples, gen_s, with objects 114920
+samples train 6616812 val 20000 maps 41200 prep 23s
+init {"full": "data/student_s10.pt"}
+start x man cap 8.0: 73016 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14967 of 116883 weighted man samples
+src_mult uns x0.9: 1288418 samples
+total weight cap 6.0: 7794 samples capped
+zero_old_stop: weight 0 for 103601 old-label stop-zone samples (-1.5<stopd<3, sdone 0)
+near-cusp reverse samples (weight>0): before 0-1 m 11088 past cusp 1787 new-label 3908
+phase counts (weight>0) {"cruise": 5655553, "stop_hold": 92167, "stop_done_go": 126194, "lane_borrow": 256423, "turn_approach": 120480, "turn_reverse": 30580, "turn_forward": 59482, "turn_cusp": 11854}
+lane-borrow samples 369006 (x6.0, 5.30%), turn-around incl. approach 357131 (x6.0, 5.13%)
+start-moving samples 215672 (x5.0), turn-around samples 236651 (x6.0), by src {-1: 2433705, 0: 622128, 1: 1288418, 2: 903802, 3: 1035650, 4: 355689, 5: 322292}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 545291 new train samples, ~0.47 passes over them
+expected loss share % {"map": 15.7, "rot": 5.2, "uns": 31.4, "obs": 15.7, "clo": 27.0, "aly": 2.7, "sch": 2.3, "turn-around (man)": 10.3}
+expected loss share by phase % {"cruise": 62.5, "stop_hold": 1.5, "stop_done_go": 4.5, "lane_borrow": 12.8, "turn_approach": 8.4, "turn_reverse": 3.1, "turn_forward": 6.0, "turn_cusp": 1.1}
+stop-line subset shares % (draw = sampling share of weight>0 samples, loss = expected loss share) {"overshoot_corr_clo": {"n": 284, "draw": 0.0032, "loss": 0.0023}, "overshoot_corr_uns+clo": {"n": 2828, "draw": 0.1862, "loss": 0.1186}, "creep_label_uns+clo": {"n": 8598, "draw": 0.8308, "loss": 0.5312}, "hold_label_uns+clo": {"n": 17479, "draw": 1.5116, "loss": 0.9641}, "stop_done_go": {"n": 120976, "draw": 5.5185, "loss": 4.5383}, "by_file": {"r4_d0.npz": {"draw": 4.285, "loss": 3.159}, "r4_d1.npz": {"draw": 1.932, "loss": 1.447}, "r4_d2.npz": {"draw": 2.101, "loss": 1.567}, "s1_d0.npz": {"draw": 3.26, "loss": 2.467}, "s1_d1.npz": {"draw": 1.528, "loss": 1.41}, "s1_d2.npz": {"draw": 1.59, "loss": 1.35}, "s2_d0.npz": {"draw": 2.193, "loss": 1.815}, "s2_d1.npz": {"draw": 1.08, "loss": 1.026}, "s2_d2.npz": {"draw": 0.973, "loss": 0.838}, "s3_d0.npz": {"draw": 2.971, "loss": 3.448}, "s3_d1.npz": {"draw": 1.405, "loss": 1.703}, "s3_d2.npz": {"draw": 1.298, "loss": 1.532}, "s4_d0.npz": {"draw": 3.043, "loss": 3.695}, "s4_d1.npz": {"draw": 1.316, "loss": 1.611}, "s4_d2.npz": {"draw": 1.367, "loss": 1.625}, "s5_d1.npz": {"draw": 1.42, "loss": 1.559}, "s6_d0.npz": {"draw": 0.79, "loss": 0.537}, "s6_d1.npz": {"draw": 1.469, "loss": 1.689}, "s6_d2.npz": {"draw": 1.446, "loss": 1.664}, "s7s1_d1.npz": {"draw": 1.039, "loss": 1.242}, "s7s1_d2.npz": {"draw": 1.161, "loss": 1.463}, "s7_d0.npz": {"draw": 1.244, "loss": 1.351}, "s8s0_d1.npz": {"draw": 1.137, "loss": 1.469}, "c10_d0.npz": {"draw": 1.129, "loss": 1.418}, "c10_d1.npz": {"draw": 1.153, "loss": 1.429}, "c11_d0.npz": {"draw": 1.214, "loss": 1.406}, "c10_e0.npz": {"draw": 6.97, "loss": 12.087}, "c12_d0.npz": {"draw": 16.111, "loss": 19.113}, "c12_u0.npz": {"draw": 14.576, "loss": 11.242}, "c12_u1.npz": {"draw": 7.45, "loss": 5.026}, "c13_a0.npz": {"draw": 11.349, "loss": 8.611}}}
+{"epoch": 1, "train_l1": 0.255664740473032, "val_ade": 0.4497315287590027, "val_fde": 0.8357150554656982, "val_ade_by_src": {"map": 0.249, "rot": 0.872, "uns": 0.495, "obs": 0.559, "clo": 0.369, "aly": 0.913, "sch": 0.284}, "val_ade_man": 0.938, "val_phase_acc": 0.964, "val_phase_acc_by": {"cruise": 0.979, "stop_hold": 0.691, "stop_done_go": 0.997, "lane_borrow": 0.926, "turn_approach": 1.0, "turn_reverse": 0.522, "turn_forward": 0.956, "turn_cusp": 0.869}, "minutes": 13.58, "steps": 1000}
+time budget reached
+done 13.58 min

@@ -1,0 +1,170 @@
+"""Train the scenario-interface student (model.Student(scen=True)) on gen_s.py data.
+Tokens = train_g.tokens (lane/car/ped/sig, unchanged) + new ego token (signed v, cmd 4, own 4) + obj tokens (student_s).
+--init: a scen checkpoint (full load) or an old-interface checkpoint such as data/student_r4.pt (warm start where shapes match).
+python train_s.py --data data/s1_d0.npz --out data/student_s1_iter0.pt --init data/student_r4.pt --minutes 40"""
+import argparse, json, time
+import numpy as np
+import torch
+import train_g
+import scen
+import student_s
+from model import Student
+
+SAMPLE = train_g.SAMPLE + ['objs', 'obj_m', 'src', 'man']
+
+
+def load(files):
+    """gen_s files and old gen_g files (r4 data: converted on the fly -> no objects, src=-1 map, man=0, cmd/own 0..2 unchanged).
+    Objects are kept compactly: only samples that saw any static object get a row in d['objs'] (d['obj_row'] = -1 otherwise)."""
+    d, off, orow = {}, 0, 0
+    for f in files.split(','):
+        p = np.load(f); n = len(p['wps']); n_maps = p['tab_lane_pts'].shape[0]
+        for k in [x for x in SAMPLE if x not in ('objs', 'obj_m', 'src', 'man')] + ['wps', 'episode']:
+            d.setdefault(k, []).append(p[k] + off if k == 'map' else p[k])
+        new = 'obj_m' in p.files
+        om = p['obj_m'] if new else np.zeros((n, 1), np.float32)
+        has = om.sum(1) > 0
+        row = np.full(n, -1, np.int64); row[has] = orow + np.arange(int(has.sum())); orow += int(has.sum())
+        d.setdefault('obj_row', []).append(row)
+        if has.any():   # pad / cut to the current MAX_OBJ (s1 files have 24, s2 files 40; nearest-first order in both)
+            K = scen.MAX_OBJ; ob = p['objs'][has][:, :K]; mm = om[has][:, :K]
+            if ob.shape[1] < K:
+                ob = np.concatenate([ob, np.zeros((len(ob), K - ob.shape[1], 7), np.float32)], 1)
+                mm = np.concatenate([mm, np.zeros((len(mm), K - mm.shape[1]), np.float32)], 1)
+            d.setdefault('objs', []).append(ob); d.setdefault('obj_m', []).append(mm)
+        d.setdefault('src', []).append(p['src'] if new else np.full(n, -1, np.int8))
+        d.setdefault('man', []).append(p['man'] if new else np.zeros(n, np.int8))
+        d.setdefault('file', []).append(np.full(n, len(d.get('file', [])), np.int8))
+        # episode ids must not collide across files (val split uses episode % 20): seeds already differ per file in run_s1
+        for k in train_g.TABS:
+            d.setdefault('tab_' + k, []).append(p['tab_' + k])
+        off += n_maps
+        print(f'loaded {f}: {n} samples, {"gen_s" if new else "old gen_g (converted)"}, with objects {int(has.sum())}', flush=True)
+    if 'objs' not in d:
+        d['objs'] = [np.zeros((1, scen.MAX_OBJ, 7), np.float32)]; d['obj_m'] = [np.zeros((1, scen.MAX_OBJ), np.float32)]
+    d = {k: np.concatenate(v) for k, v in d.items()}
+    d['cmd3'] = np.minimum(d['cmd'], 2); d['own3'] = np.minimum(d['own'], 2)   # base tokens use 3 classes; the ego token is rebuilt
+    return d
+
+
+def tokens_s(d, idx, noise=0.0, drop=0.0, speed_noise=0.0, sig_range=110.0):
+    dd = dict(d); dd['cmd'] = d['cmd3']; dd['own'] = d['own3']
+    toks, pad = train_g.tokens(dd, idx, noise=noise, drop=drop, sig_range=sig_range)
+    ego = torch.from_numpy(d['ego'][idx]).float()
+    v = ego[:, 3]
+    if speed_noise > 0:   # signed speed: noise but no clamp (negative = reversing); no 'unknown = -1' drop any more
+        v = v + speed_noise * torch.randn_like(v) * (v.abs() > 0.05).float()
+    toks['ego'] = student_s.ego_tok(v, torch.from_numpy(d['cmd'][idx].astype(np.int64)), torch.from_numpy(d['stopd'][idx]).float(),
+                                    torch.from_numpy(d['own'][idx].astype(np.int64))).unsqueeze(1)
+    row = d['obj_row'][idx]; hv = row >= 0
+    objs = torch.zeros(len(idx), scen.MAX_OBJ, 7); om = torch.zeros(len(idx), scen.MAX_OBJ)
+    if hv.any():
+        objs[torch.from_numpy(hv)] = torch.from_numpy(d['objs'][row[hv]]).float(); om[torch.from_numpy(hv)] = torch.from_numpy(d['obj_m'][row[hv]]).float()
+    if noise > 0:
+        objs[..., :2] += noise * torch.randn_like(objs[..., :2])
+    if drop > 0:
+        om = om * (torch.rand_like(om) > drop).float()
+    toks['obj'], pad['obj'] = student_s.obj_tok(ego, objs, om)
+    return toks, pad
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--data', required=True)
+    ap.add_argument('--out', required=True)
+    ap.add_argument('--init', default='')
+    ap.add_argument('--epochs', type=int, default=10)
+    ap.add_argument('--minutes', type=float, default=40)
+    ap.add_argument('--bs', type=int, default=512)
+    ap.add_argument('--lr', type=float, default=7e-4)
+    ap.add_argument('--speed_noise', type=float, default=0.3)
+    ap.add_argument('--upweight', type=float, default=5.0, help='start-moving samples')
+    ap.add_argument('--man_weight', type=float, default=3.0, help='turn-around samples (man mode or cmd = turn-around)')
+    ap.add_argument('--borrow_weight', type=float, default=1.0, help='lane-borrow samples (obstacle family, label moves > 1 m sideways)')
+    ap.add_argument('--drop_old_src', default='', help='family whose samples in the first --old_files files get weight 0 (stale lane table)')
+    ap.add_argument('--old_files', type=int, default=0)
+    ap.add_argument('--recent', type=int, default=0, help='the last N --data files count as new data')
+    ap.add_argument('--recent_frac', type=float, default=0.0, help='share of every batch drawn from the new files')
+    ap.add_argument('--threads', type=int, default=8)
+    ap.add_argument('--max_steps', type=int, default=0)
+    a = ap.parse_args()
+    torch.set_num_threads(a.threads); torch.manual_seed(0); np.random.seed(0)
+    t0 = time.time()
+    d = load(a.data)
+    val = (d['episode'] % 20) == 0
+    tr_idx, va_idx = np.where(~val)[0], np.where(val)[0]
+    va_idx = va_idx[np.random.permutation(len(va_idx))[:20000]]
+    print(f'samples train {len(tr_idx)} val {len(va_idx)} maps {len(d["tab_lane_pts"])} prep {time.time() - t0:.0f}s', flush=True)
+    cfg = dict(student_s.CFG)
+    net = Student(**cfg)
+    init_info = None
+    if a.init:
+        c = torch.load(a.init, map_location='cpu')
+        if c['cfg'].get('scen'):
+            net.load_state_dict(c['state']); init_info = dict(full=a.init)
+        else:
+            init_info = student_s.warm_start(net, a.init)
+        print('init', json.dumps(init_info), flush=True)
+    plen = np.linalg.norm(np.diff(np.concatenate([np.zeros((len(d['wps']), 1, 2), np.float32), d['wps']], 1), axis=1), axis=-1).sum(-1)
+    sm = (np.abs(d['ego'][:, 3]) < 0.5) & (plen > 3.0)
+    turn = (d['man'] > 0) | (d['cmd'] == scen.CMD_UTURN)
+    borrow = (d['src'] == scen.FAMILIES.index('obs')) & (np.abs(d['wps'][:, :, 1]).max(1) > 1.0)
+    d['w'] = (np.where(sm, a.upweight, 1.0) * np.where(turn, a.man_weight, 1.0) * np.where(borrow, a.borrow_weight, 1.0)).astype(np.float32)
+    if a.drop_old_src:
+        dead = (d['src'] == scen.FAMILIES.index(a.drop_old_src)) & (d['file'] < a.old_files)
+        d['w'][dead] = 0.0
+        print(f'weight 0 for {int(dead.sum())} old {a.drop_old_src} samples (files < {a.old_files})', flush=True)
+    print(f'lane-borrow samples {int(borrow.sum())} (x{a.borrow_weight}, {100 * borrow.mean():.2f}%), turn-around incl. approach {int(turn.sum())} (x{a.man_weight}, {100 * turn.mean():.2f}%)', flush=True)
+    print(f'start-moving samples {int(sm.sum())} (x{a.upweight}), turn-around samples {int((d["man"] > 0).sum())} (x{a.man_weight}), '
+          f'by src { {int(k): int((d["src"] == k).sum()) for k in np.unique(d["src"])} }', flush=True)
+    opt = torch.optim.AdamW(net.parameters(), lr=a.lr, weight_decay=1e-4)
+    steps_per_ep = max(1, len(tr_idx) // a.bs); total = steps_per_ep * a.epochs
+    if a.max_steps:
+        total = min(total, a.max_steps)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=a.lr, total_steps=total, pct_start=0.05)
+    log = dict(created=time.strftime('%Y-%m-%d %H:%M:%S'), args=vars(a), init=init_info, n_train=int(len(tr_idx)), n_val=int(len(va_idx)), epochs=[])
+    log_path = a.out.replace('.pt', '_log.json')
+    t_train = time.time(); stop = False; gstep = 0
+    nfile = int(d['file'].max()) + 1
+    new_tr = tr_idx[d['file'][tr_idx] >= nfile - a.recent] if a.recent else tr_idx[:0]
+    nb_new = int(round(a.bs * a.recent_frac)) if len(new_tr) else 0
+    if nb_new:
+        print(f'new-data share {a.recent_frac}: {len(new_tr)} new train samples, ~{total * nb_new / len(new_tr):.2f} passes over them', flush=True)
+    log['new_passes'] = round(total * nb_new / len(new_tr), 2) if nb_new else None
+    rng = np.random.default_rng(1)
+    for e in range(a.epochs):
+        net.train(); perm = np.random.permutation(tr_idx); tl = []
+        for k in range(steps_per_ep):
+            if gstep >= total:
+                stop = True; break
+            ii = perm[k * a.bs:(k + 1) * a.bs]
+            if nb_new:
+                ii = np.concatenate([ii[:a.bs - nb_new], new_tr[rng.integers(len(new_tr), size=nb_new)]])
+            ii = np.sort(ii)
+            toks, pad = tokens_s(d, ii, noise=0.2, drop=0.05, speed_noise=a.speed_noise)
+            y = torch.from_numpy(d['wps'][ii]); wt = torch.from_numpy(d['w'][ii])
+            loss = ((net(toks, pad) - y).abs().mean(dim=(1, 2)) * wt).sum() / wt.sum()
+            gstep += 1
+            opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0); opt.step(); sched.step()
+            tl.append(loss.item())
+            if (time.time() - t_train) / 60 > a.minutes:
+                stop = True; break
+        net.eval(); errs = []
+        with torch.no_grad():
+            for k in range(0, len(va_idx), 2048):
+                ii = va_idx[k:k + 2048]; toks, pad = tokens_s(d, ii); y = torch.from_numpy(d['wps'][ii])
+                errs.append((net(toks, pad) - y).norm(dim=-1).numpy())
+        err = np.concatenate(errs) if errs else np.zeros((0, 8)); vs = d['src'][va_idx]
+        by = {('map' if s < 0 else scen.FAMILIES[s]): round(float(err[vs == s].mean()), 3) for s in np.unique(vs)}
+        man = d['man'][va_idx] > 0
+        row = dict(epoch=e + 1, train_l1=float(np.mean(tl)) if tl else None, val_ade=float(err.mean()) if len(err) else None,
+                   val_fde=float(err[:, -1].mean()) if len(err) else None, val_ade_by_src=by,
+                   val_ade_man=round(float(err[man].mean()), 3) if man.any() else None, minutes=round((time.time() - t_train) / 60, 2), steps=len(tl))
+        log['epochs'].append(row); print(json.dumps(row), flush=True)
+        torch.save(dict(state=net.state_dict(), cfg=cfg, args=vars(a), epoch=e + 1, init=init_info, max_obj=scen.MAX_OBJ), a.out)
+        json.dump(log, open(log_path, 'w'), indent=1)
+        if stop:
+            print('time budget reached', flush=True); break
+    log['train_minutes'] = round((time.time() - t_train) / 60, 2)
+    json.dump(log, open(log_path, 'w'), indent=1)
+    print('done', log['train_minutes'], 'min')

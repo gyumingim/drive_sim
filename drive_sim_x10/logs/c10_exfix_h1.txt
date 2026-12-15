@@ -1,0 +1,18 @@
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\numpy\_core\fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"n": 300, "n_turn": 141, "ok": 141, "contact": 0, "outs": {"ok": 141}, "last_rev_segs": 141, "overshoot_mean": -0.63, "overshoot_max": -0.624, "overshoot_gt_0_1": 0, "overshoot_gt_0_3": 0, "v_at_06_med": NaN, "v_at_03_med": NaN, "all_segs_overshoot_max": -0.231, "take": {"n": 0, "ok": 0, "contact": 0, "outs": {}}}
+   {"along": 0.6, "n": 2961, "v": 0.02, "rem": 0.605, "pe": 0.386, "ve": 0.414, "ps": null, "vs": null, "slack": 0.989}
+   {"along": 0.7, "n": 177, "v": 0.665, "rem": 0.72, "pe": 0.479, "ve": 0.657, "ps": null, "vs": null, "slack": 1.044}
+   {"along": 0.8, "n": 246, "v": 0.705, "rem": 0.857, "pe": 0.553, "ve": 0.64, "ps": null, "vs": null, "slack": 1.08}
+   {"along": 0.9, "n": 141, "v": 0.75, "rem": 0.974, "pe": 0.64, "ve": 0.662, "ps": null, "vs": null, "slack": 1.162}
+   {"along": 1.0, "n": 177, "v": 0.749, "rem": 1.02, "pe": 0.722, "ve": 0.762, "ps": null, "vs": null, "slack": 1.206}
+   {"along": 1.1, "n": 246, "v": 0.777, "rem": 1.157, "pe": 0.821, "ve": 0.763, "ps": null, "vs": null, "slack": 1.214}
+   {"along": 1.2, "n": 177, "v": 0.759, "rem": 1.28, "pe": 0.928, "ve": 0.793, "ps": null, "vs": null, "slack": 1.074}
+   {"along": 1.3, "n": 177, "v": 0.728, "rem": 1.4, "pe": 1.021, "ve": 0.791, "ps": null, "vs": null, "slack": 0.956}
+   {"along": 1.4, "n": 354, "v": 0.556, "rem": 1.47, "pe": 1.13, "ve": 0.843, "ps": null, "vs": null, "slack": 0.867}
+   {"along": 1.5, "n": 105, "v": 0.73, "rem": 1.6, "pe": 1.235, "ve": 0.89, "ps": null, "vs": null, "slack": 1.112}
+   {"along": 1.6, "n": 210, "v": 0.626, "rem": 1.7, "pe": 1.332, "ve": 0.912, "ps": null, "vs": null, "slack": 0.986}
+   {"along": 1.7, "n": 420, "v": 0.223, "rem": 1.8, "pe": 1.434, "ve": 0.8, "ps": null, "vs": null, "slack": 0.896}
+EXIT 0

@@ -1,0 +1,76 @@
+loaded drive_sim/data/r4_d0.npz: 569672 -> 569672 (w>0), label wps, 1s
+loaded drive_sim/data/r4_d1.npz: 255531 -> 255531 (w>0), label wps, 2s
+loaded drive_sim/data/r4_d2.npz: 276968 -> 276968 (w>0), label wps, 2s
+loaded drive_sim_x/data/s1_d0.npz: 504757 -> 433970 (w>0), label wps, 4s
+loaded drive_sim_x/data/s1_d1.npz: 236854 -> 202113 (w>0), label wps, 5s
+loaded drive_sim_x/data/s1_d2.npz: 244824 -> 211890 (w>0), label wps, 6s
+loaded drive_sim_x/data/s2_d0.npz: 417831 -> 291668 (w>0), label wps, 8s
+loaded drive_sim_x/data/s2_d1.npz: 195396 -> 144574 (w>0), label wps, 8s
+loaded drive_sim_x/data/s2_d2.npz: 195242 -> 128202 (w>0), label wps, 9s
+loaded drive_sim_x/data/s3_d0.npz: 420522 -> 394631 (w>0), label wps, 11s
+loaded drive_sim_x/data/s3_d1.npz: 209020 -> 185731 (w>0), label wps, 12s
+loaded drive_sim_x/data/s3_d2.npz: 232423 -> 173256 (w>0), label wps, 13s
+loaded drive_sim_x5/data/s4_d0.npz: 420149 -> 404770 (w>0), label wps, 14s
+loaded drive_sim_x5/data/s4_d1.npz: 178910 -> 174649 (w>0), label wps, 15s
+loaded drive_sim_x5/data/s4_d2.npz: 186879 -> 181326 (w>0), label wps, 16s
+loaded drive_sim_x6/data/s5_d1.npz: 199816 -> 188581 (w>0), label wps, 17s
+loaded drive_sim_x6/data/s5_d2.npz: 259985 -> 179933 (w>0), label wps, 18s
+loaded drive_sim_x7/data/s6_d0.npz: 115298 -> 106138 (w>0), label wps, 18s
+loaded drive_sim_x7/data/s6_d1.npz: 214425 -> 193535 (w>0), label wps, 19s
+loaded drive_sim_x7/data/s6_d2.npz: 209939 -> 191460 (w>0), label wps, 20s
+loaded drive_sim_x7/data/s6_d3.npz: 194946 -> 188670 (w>0), label wps, 21s
+loaded drive_sim_x8/data/s7_d0.npz: 169461 -> 164856 (w>0), label wps, 22s
+loaded drive_sim_x8/data/s7s0_d1.npz: 154193 -> 148388 (w>0), label wps, 22s
+loaded drive_sim_x8/data/s7s0_d2.npz: 155186 -> 150304 (w>0), label wps, 23s
+loaded drive_sim_x8/data/s7s1_d1.npz: 140031 -> 137481 (w>0), label wps, 24s
+loaded drive_sim_x8/data/s7s1_d2.npz: 159391 -> 153283 (w>0), label wps, 24s
+loaded drive_sim_x9/data/s8s0_d1.npz: 157938 -> 152903 (w>0), label wps, 25s
+loaded drive_sim_x9/data/s8s1_d1.npz: 158114 -> 153039 (w>0), label wps, 26s
+loaded drive_sim_x10/data/c10_d0.npz: 156269 -> 150072 (w>0), label wps, 26s
+loaded drive_sim_x10/data/c10_d1.npz: 159150 -> 153298 (w>0), label wps, 27s
+loaded drive_sim_x10/data/c10_e0.npz: 72721 -> 69916 (w>0), label wps, 27s
+loaded drive_sim_x11/data/c11_d0.npz: 161109 -> 161101 (w>0), label wps_fix11, 28s
+loaded drive_sim_x11/data/c11_x1.npz: 160041 -> 156822 (w>0), label wps, 28s
+loaded drive_sim_x11/data/c11_x2.npz: 171139 -> 167971 (w>0), label wps, 29s
+loaded drive_sim_x12/data/c12_d0.npz: 161640 -> 161640 (w>0), label wps_fix11, 30s
+loaded drive_sim_x12/data/c12_u0.npz: 149266 -> 149266 (w>0), label wps_fix11, 31s
+loaded drive_sim_x12/data/c12_u1.npz: 75332 -> 75332 (w>0), label wps_fix11, 31s
+loaded drive_sim_x13/data/c13_a0.npz: 114920 -> 114920 (w>0), label wps_fix11, 32s
+loaded drive_sim_x13/data/p0_fresh.npz: 73256 -> 73256 (w>0), label wps_fix11, 32s
+loaded drive_sim_x15/data/h15_a.npz: 83749 -> 83749 (w>0), label wps_fix11, 33s
+loaded drive_sim_x15/data/h15_b.npz: 83000 -> 83000 (w>0), label wps_fix11, 33s
+BUCKET TABLE
+  {"bucket": "map/other", "n_train": 2574697, "n_val": 126707, "draw": 21.0, "loss": 15.568, "mean_w": 1.049, "passes": 0.33}
+  {"bucket": "rot/other", "n_train": 728535, "n_val": 43038, "draw": 7.0, "loss": 5.643, "mean_w": 1.14, "passes": 0.39}
+  {"bucket": "uns/ovs", "n_train": 2955, "n_val": 35, "draw": 0.15, "loss": 0.129, "mean_w": 1.219, "passes": 2.08}
+  {"bucket": "uns/aw", "n_train": 77387, "n_val": 3496, "draw": 2.5, "loss": 3.227, "mean_w": 1.826, "passes": 1.32}
+  {"bucket": "uns/launch", "n_train": 45014, "n_val": 2360, "draw": 1.5, "loss": 1.949, "mean_w": 1.838, "passes": 1.36}
+  {"bucket": "uns/other", "n_train": 1254158, "n_val": 64439, "draw": 27.85, "loss": 26.485, "mean_w": 1.345, "passes": 0.91}
+  {"bucket": "obs/other", "n_train": 746404, "n_val": 41595, "draw": 7.5, "loss": 15.741, "mean_w": 2.969, "passes": 0.41}
+  {"bucket": "clo/turn", "n_train": 303050, "n_val": 16268, "draw": 7.0, "loss": 18.178, "mean_w": 3.673, "passes": 0.95}
+  {"bucket": "clo/ovs", "n_train": 5439, "n_val": 275, "draw": 0.35, "loss": 0.151, "mean_w": 0.612, "passes": 2.64}
+  {"bucket": "clo/postturn", "n_train": 47307, "n_val": 2526, "draw": 1.5, "loss": 0.649, "mean_w": 0.612, "passes": 1.3}
+  {"bucket": "clo/other", "n_train": 758963, "n_val": 40779, "draw": 16.15, "loss": 7.079, "mean_w": 0.62, "passes": 0.87}
+  {"bucket": "aly/other", "n_train": 425285, "n_val": 19450, "draw": 4.0, "loss": 2.886, "mean_w": 1.021, "passes": 0.39}
+  {"bucket": "sch/other", "n_train": 387802, "n_val": 19901, "draw": 3.5, "loss": 2.314, "mean_w": 0.935, "passes": 0.37}
+FAMILY TABLE {"map": {"draw": 21.0, "loss": 15.57}, "rot": {"draw": 7.0, "loss": 5.64}, "uns": {"draw": 32.0, "loss": 31.79}, "obs": {"draw": 7.5, "loss": 15.74}, "clo": {"draw": 25.0, "loss": 26.06}, "aly": {"draw": 4.0, "loss": 2.89}, "sch": {"draw": 3.5, "loss": 2.31}}
+GPU store 7376996 samples, 3.56 GB allocated, build 18s; util 14, 33, 55.54, 12165
+REF {"ckpt": "data/student_s12.pt", "val_loss": 0.24584, "val_ade": 0.377, "val_fde": 0.6984, "val_phase_acc": 0.9843, "val_ade_by_bucket": {"map/other": 0.244, "rot/other": 0.824, "uns/ovs": 0.846, "uns/aw": 1.122, "uns/launch": 0.695, "uns/other": 0.382, "obs/other": 0.384, "clo/turn": 0.119, "clo/ovs": 0.042, "clo/postturn": 0.105, "clo/other": 0.229, "aly/other": 0.942, "sch/other": 0.236}}
+{"step": 100, "train_loss": 4.47897, "lr": 0.0001269, "steps_per_s": 33.17, "gpu": "55, 40, 145.62, 14245", "val_loss": 3.49659, "val_ade": 6.4176, "val_fde": 12.7238, "val_phase_acc": 0.8178, "val_ade_by_bucket": {"map/other": 5.019, "rot/other": 5.803, "uns/ovs": 4.266, "uns/aw": 3.217, "uns/launch": 2.604, "uns/other": 4.474, "obs/other": 9.371, "clo/turn": 3.893, "clo/ovs": 4.259, "clo/postturn": 2.855, "clo/other": 11.933, "aly/other": 6.666, "sch/other": 10.246}}
+{"step": 500, "train_loss": 1.27066, "lr": 0.0006997, "steps_per_s": 35.34, "gpu": "60, 40, 143.36, 14220", "val_loss": 0.79354, "val_ade": 1.3127, "val_fde": 2.6183, "val_phase_acc": 0.9444, "val_ade_by_bucket": {"map/other": 1.259, "rot/other": 2.419, "uns/ovs": 1.058, "uns/aw": 1.937, "uns/launch": 0.9, "uns/other": 1.151, "obs/other": 1.516, "clo/turn": 0.482, "clo/ovs": 0.617, "clo/postturn": 0.577, "clo/other": 1.47, "aly/other": 1.54, "sch/other": 1.073}}
+{"step": 1000, "train_loss": 0.61835, "lr": 0.0006893, "steps_per_s": 35.77, "gpu": "62, 41, 144.82, 14243", "val_loss": 0.52126, "val_ade": 0.8467, "val_fde": 1.5592, "val_phase_acc": 0.9555, "val_ade_by_bucket": {"map/other": 0.823, "rot/other": 1.597, "uns/ovs": 0.92, "uns/aw": 2.051, "uns/launch": 0.808, "uns/other": 0.746, "obs/other": 0.897, "clo/turn": 0.303, "clo/ovs": 0.216, "clo/postturn": 0.384, "clo/other": 0.742, "aly/other": 1.268, "sch/other": 0.692}}
+{"step": 1500, "train_loss": 0.4975, "lr": 0.0006644, "steps_per_s": 36.36, "gpu": "59, 41, 150.54, 14221", "val_loss": 0.46671, "val_ade": 0.7872, "val_fde": 1.4255, "val_phase_acc": 0.9593, "val_ade_by_bucket": {"map/other": 0.766, "rot/other": 1.469, "uns/ovs": 0.895, "uns/aw": 1.628, "uns/launch": 0.803, "uns/other": 0.654, "obs/other": 0.822, "clo/turn": 0.241, "clo/ovs": 0.228, "clo/postturn": 0.522, "clo/other": 0.728, "aly/other": 1.356, "sch/other": 0.808}}
+{"step": 2000, "train_loss": 0.44464, "lr": 0.0006261, "steps_per_s": 36.22, "gpu": "48, 41, 146.02, 14242", "val_loss": 0.38844, "val_ade": 0.6519, "val_fde": 1.2393, "val_phase_acc": 0.9629, "val_ade_by_bucket": {"map/other": 0.579, "rot/other": 1.372, "uns/ovs": 0.918, "uns/aw": 1.444, "uns/launch": 0.755, "uns/other": 0.517, "obs/other": 0.689, "clo/turn": 0.269, "clo/ovs": 0.118, "clo/postturn": 0.309, "clo/other": 0.608, "aly/other": 1.138, "sch/other": 0.631}}
+{"step": 2500, "train_loss": 0.41037, "lr": 0.0005761, "steps_per_s": 33.14, "gpu": "51, 41, 134.94, 14216", "val_loss": 0.36195, "val_ade": 0.5983, "val_fde": 1.1149, "val_phase_acc": 0.9642, "val_ade_by_bucket": {"map/other": 0.547, "rot/other": 1.242, "uns/ovs": 1.694, "uns/aw": 1.411, "uns/launch": 0.764, "uns/other": 0.487, "obs/other": 0.694, "clo/turn": 0.24, "clo/ovs": 0.206, "clo/postturn": 0.415, "clo/other": 0.488, "aly/other": 1.063, "sch/other": 0.414}}
+{"step": 3000, "train_loss": 0.37971, "lr": 0.0005165, "steps_per_s": 30.98, "gpu": "61, 43, 144.95, 14215", "val_loss": 0.33316, "val_ade": 0.5559, "val_fde": 1.0258, "val_phase_acc": 0.9681, "val_ade_by_bucket": {"map/other": 0.507, "rot/other": 1.244, "uns/ovs": 1.821, "uns/aw": 1.117, "uns/launch": 0.783, "uns/other": 0.455, "obs/other": 0.633, "clo/turn": 0.2, "clo/ovs": 0.209, "clo/postturn": 0.323, "clo/other": 0.43, "aly/other": 1.084, "sch/other": 0.388}}
+{"step": 3500, "train_loss": 0.3575, "lr": 0.0004497, "steps_per_s": 30.09, "gpu": "59, 41, 140.46, 14211", "val_loss": 0.31102, "val_ade": 0.5305, "val_fde": 0.9795, "val_phase_acc": 0.9657, "val_ade_by_bucket": {"map/other": 0.467, "rot/other": 1.148, "uns/ovs": 1.146, "uns/aw": 1.448, "uns/launch": 0.721, "uns/other": 0.432, "obs/other": 0.645, "clo/turn": 0.173, "clo/ovs": 0.173, "clo/postturn": 0.213, "clo/other": 0.393, "aly/other": 1.064, "sch/other": 0.358}}
+{"step": 4000, "train_loss": 0.34062, "lr": 0.0003788, "steps_per_s": 33.19, "gpu": "1, 38, 112.58, 14212", "val_loss": 0.30542, "val_ade": 0.5036, "val_fde": 0.9254, "val_phase_acc": 0.9728, "val_ade_by_bucket": {"map/other": 0.481, "rot/other": 1.109, "uns/ovs": 0.685, "uns/aw": 1.006, "uns/launch": 0.566, "uns/other": 0.437, "obs/other": 0.563, "clo/turn": 0.197, "clo/ovs": 0.131, "clo/postturn": 0.203, "clo/other": 0.35, "aly/other": 1.018, "sch/other": 0.34}}
+{"step": 4500, "train_loss": 0.32883, "lr": 0.0003066, "steps_per_s": 33.22, "gpu": "58, 43, 159.48, 14211", "val_loss": 0.30229, "val_ade": 0.4991, "val_fde": 0.9073, "val_phase_acc": 0.9755, "val_ade_by_bucket": {"map/other": 0.452, "rot/other": 1.058, "uns/ovs": 0.71, "uns/aw": 1.221, "uns/launch": 0.563, "uns/other": 0.431, "obs/other": 0.537, "clo/turn": 0.167, "clo/ovs": 0.174, "clo/postturn": 0.306, "clo/other": 0.355, "aly/other": 1.051, "sch/other": 0.392}}
+{"step": 5000, "train_loss": 0.30938, "lr": 0.0002362, "steps_per_s": 34.8, "gpu": "45, 41, 125.06, 14214", "val_loss": 0.29311, "val_ade": 0.4766, "val_fde": 0.8719, "val_phase_acc": 0.9756, "val_ade_by_bucket": {"map/other": 0.436, "rot/other": 1.022, "uns/ovs": 0.772, "uns/aw": 1.095, "uns/launch": 0.619, "uns/other": 0.392, "obs/other": 0.559, "clo/turn": 0.191, "clo/ovs": 0.143, "clo/postturn": 0.219, "clo/other": 0.344, "aly/other": 0.994, "sch/other": 0.342}}
+{"step": 5500, "train_loss": 0.29937, "lr": 0.0001707, "steps_per_s": 30.19, "gpu": "51, 41, 136.33, 14213", "val_loss": 0.27058, "val_ade": 0.4592, "val_fde": 0.8409, "val_phase_acc": 0.9804, "val_ade_by_bucket": {"map/other": 0.426, "rot/other": 1.067, "uns/ovs": 0.814, "uns/aw": 1.059, "uns/launch": 0.547, "uns/other": 0.391, "obs/other": 0.508, "clo/turn": 0.141, "clo/ovs": 0.089, "clo/postturn": 0.201, "clo/other": 0.298, "aly/other": 1.007, "sch/other": 0.299}}
+{"step": 6000, "train_loss": 0.29004, "lr": 0.0001128, "steps_per_s": 32.2, "gpu": "47, 42, 134.70, 14211", "val_loss": 0.27363, "val_ade": 0.4478, "val_fde": 0.8267, "val_phase_acc": 0.9803, "val_ade_by_bucket": {"map/other": 0.415, "rot/other": 1.046, "uns/ovs": 0.682, "uns/aw": 0.969, "uns/launch": 0.573, "uns/other": 0.386, "obs/other": 0.48, "clo/turn": 0.14, "clo/ovs": 0.092, "clo/postturn": 0.178, "clo/other": 0.29, "aly/other": 0.983, "sch/other": 0.314}}
+{"step": 6500, "train_loss": 0.28115, "lr": 6.51e-05, "steps_per_s": 32.99, "gpu": "47, 41, 133.44, 14230", "val_loss": 0.26332, "val_ade": 0.4351, "val_fde": 0.8029, "val_phase_acc": 0.9817, "val_ade_by_bucket": {"map/other": 0.401, "rot/other": 1.028, "uns/ovs": 0.85, "uns/aw": 0.956, "uns/launch": 0.562, "uns/other": 0.375, "obs/other": 0.486, "clo/turn": 0.134, "clo/ovs": 0.101, "clo/postturn": 0.164, "clo/other": 0.27, "aly/other": 0.971, "sch/other": 0.284}}
+{"step": 7000, "train_loss": 0.27266, "lr": 2.94e-05, "steps_per_s": 33.14, "gpu": "57, 42, 136.07, 14516", "val_loss": 0.25139, "val_ade": 0.4233, "val_fde": 0.7741, "val_phase_acc": 0.9806, "val_ade_by_bucket": {"map/other": 0.396, "rot/other": 1.0, "uns/ovs": 0.884, "uns/aw": 1.03, "uns/launch": 0.531, "uns/other": 0.358, "obs/other": 0.458, "clo/turn": 0.124, "clo/ovs": 0.095, "clo/postturn": 0.168, "clo/other": 0.255, "aly/other": 0.972, "sch/other": 0.271}}
+{"step": 7500, "train_loss": 0.26788, "lr": 7.4e-06, "steps_per_s": 31.41, "gpu": "51, 42, 136.47, 14516", "val_loss": 0.24877, "val_ade": 0.4192, "val_fde": 0.7679, "val_phase_acc": 0.9809, "val_ade_by_bucket": {"map/other": 0.393, "rot/other": 0.997, "uns/ovs": 0.806, "uns/aw": 0.984, "uns/launch": 0.535, "uns/other": 0.355, "obs/other": 0.46, "clo/turn": 0.113, "clo/ovs": 0.095, "clo/postturn": 0.166, "clo/other": 0.254, "aly/other": 0.968, "sch/other": 0.268}}
+{"step": 8000, "train_loss": 0.26755, "lr": 0.0, "steps_per_s": 33.15, "gpu": "49, 43, 135.81, 14222", "val_loss": 0.2485, "val_ade": 0.4186, "val_fde": 0.7673, "val_phase_acc": 0.9815, "val_ade_by_bucket": {"map/other": 0.392, "rot/other": 0.998, "uns/ovs": 0.801, "uns/aw": 0.99, "uns/launch": 0.536, "uns/other": 0.357, "obs/other": 0.454, "clo/turn": 0.111, "clo/ovs": 0.091, "clo/postturn": 0.167, "clo/other": 0.251, "aly/other": 0.967, "sch/other": 0.263}}
+DONE TRAIN data/r1_s2.pt 8000 steps

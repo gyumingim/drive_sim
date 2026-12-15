@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>v1 · 카메라 6대 → AI 지도</title>
+<style>
+body{margin:0;background:#07090d;color:#e6e9ef;font:13px/1.45 system-ui,"Malgun Gothic",sans-serif}
+.wrap{max-width:1120px;margin:16px auto;padding:0 14px}
+h1{font-size:17px;margin:0 0 2px}.mut{color:#8a93a1;font-size:12px}
+a{color:#6aa5ff}
+.eps{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+button{font:inherit;color:#e6e9ef;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:7px;padding:3px 10px;cursor:pointer}
+button.on{background:#2f7cf6;border-color:#2f7cf6}
+.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.cams{position:relative}.cams img{width:576px;image-rendering:pixelated;border-radius:8px;display:block}
+.lab{position:absolute;font-size:11px;background:rgba(0,0,0,.55);padding:0 5px;border-radius:4px}
+.bev img{width:504px;image-rendering:pixelated;border-radius:8px;display:block}
+.bt{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;width:504px;margin-top:4px;font-weight:600}
+.ctl{display:flex;gap:8px;align-items:center;margin:12px 0}
+input[type=range]{flex:1}
+table{border-collapse:collapse;margin-top:6px}td,th{padding:2px 9px;border-bottom:1px solid #1c222c;text-align:center}
+.lg span{display:inline-block;width:11px;height:11px;border-radius:2px;margin:0 3px 0 10px;vertical-align:-1px}
+</style></head><body><div class="wrap">
+<h1>카메라 6대만 보고 AI 가 그린 지도 (BEV)</h1>
+<div class="mut">학습에 안 쓴 시험 판(val 시드)만. 왼쪽 = 차의 카메라 6대 · 오른쪽 = 정답 | AI (LSS, 깊이 추정) | 기준선 (IPM, 땅이 평평하다고 가정) · <a href="../index.html">← 3D 보기</a> · <a href="../rig6.json">rig6.json</a></div>
+<div class="eps" id="eps"></div>
+<div class="row">
+ <div class="cams"><img id="cam"><div id="labs"></div></div>
+ <div class="bev"><img id="bev"><div class="bt"><span>정답</span><span style="color:#6aa5ff">AI (LSS)</span><span class="mut" style="font-weight:600">IPM 기준선</span></div>
+  <div class="mut lg" style="margin-top:6px"><span style="background:#3c404a"></span>달릴 수 있는 길<span style="background:#ebebeb"></span>차선<span style="background:#f0c83c"></span>정지선·횡단보도<span style="background:#2f7cf6"></span>차<span style="background:#ff9632"></span>사람<span style="background:#fff"></span>자차 (가운데, 위 = 앞, 40×40 m)</div>
+ </div>
+</div>
+<div class="ctl"><button id="prev">⏮</button><button id="play">⏸</button><button id="next">⏭</button><input type="range" id="sl" min="0" value="0"><span id="tm" class="mut"></span></div>
+<div id="iou"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);let cat,ep=0,i=0,playing=true;
+const L=['왼쪽 앞','앞','오른쪽 앞','왼쪽 뒤','뒤','오른쪽 뒤'];
+$('labs').innerHTML=L.map((t,k)=>`<div class="lab" style="left:${(k%3)*192+4}px;top:${Math.floor(k/3)*115+4}px">${t}</div>`).join('');
+const CL=['길','차선','정지선·횡단보도','차','사람'];
+function show(){const e=cat.eps[ep];i=Math.max(0,Math.min(e.n-1,i));const p=`data/${e.seed}/${String(i).padStart(3,'0')}`;
+ $('cam').src=p+'_cam.png';$('bev').src=p+'_bev.png';$('sl').max=e.n-1;$('sl').value=i;$('tm').textContent=`${(e.t[i]/10).toFixed(1)} 초 · ${i+1}/${e.n}`;}
+function pick(k){ep=(k+cat.eps.length)%cat.eps.length;i=0;
+ document.querySelectorAll('#eps button').forEach((b,j)=>b.classList.toggle('on',j===ep));const e=cat.eps[ep];
+ $('iou').innerHTML='<div class="mut">이 판의 IoU (높을수록 정답과 같음)</div><table><tr><th></th>'+CL.map(c=>`<th>${c}</th>`).join('')+'</tr>'+
+ ['lss','ipm'].map(k=>`<tr><td>${k==='lss'?'AI (LSS)':'IPM'}</td>`+e.iou[k].map(v=>`<td>${v.toFixed(2)}</td>`).join('')+'</tr>').join('')+'</table>';show();}
+fetch('data/catalog.json').then(r=>r.json()).then(c=>{cat=c;$('eps').innerHTML=c.eps.map((e,k)=>`<button>${e.fam} #${e.seed}</button>`).join('');
+ document.querySelectorAll('#eps button').forEach((b,k)=>b.onclick=()=>pick(k));pick(0);
+ setInterval(()=>{if(playing){i=(i+1)%cat.eps[ep].n;show();}},500);});
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'⏸':'▶';};
+$('prev').onclick=()=>pick(ep-1);$('next').onclick=()=>pick(ep+1);
+$('sl').oninput=e=>{i=+e.target.value;playing=false;$('play').textContent='▶';show();};
+addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();$('play').click();}if(e.key==='n')pick(ep+1);if(e.key==='p')pick(ep-1);
+ if(e.key==='ArrowRight'){i++;show();}if(e.key==='ArrowLeft'){i--;show();}});
+</script></body></html>

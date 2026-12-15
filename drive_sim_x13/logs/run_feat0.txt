@@ -1,0 +1,5 @@
+[23:34:53] c13f_s0 train (from s10) recent 5 --label_key wps_fix11 --zero_old_stop 1 --stopage 1 --src_mult uns=0.9
+{"epoch": 1, "train_l1": 0.25572050842642785, "val_ade": 0.4565190076828003, "val_fde": 0.851353108882904, "val_ade_by_src": {"map": 0.249, "rot": 0.898, "uns": 0.508, "obs": 0.571, "clo": 0.368, "aly": 0.914, "sch": 0.288}, "val_ade_man": 0.935, "val_phase_acc": 0.9615, "val_phase_acc_by": {"cruise": 0.977, "stop_hold": 0.623, "stop_done_go": 0.997, "lane_borrow": 0.934, "turn_approach": 1.0, "tu
+time budget reached
+done 15.29 min
+[23:50:46] DONE c13f_s0

@@ -1,0 +1,3 @@
+[18:11:06] scale0 done
+[18:57:46] seed1 exits ctl=0 fix=0 scale=0
+[18:57:46] TRAIN PIPE DONE

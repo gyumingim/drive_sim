@@ -1,0 +1,77 @@
+   label key wps for ../drive_sim/data/r4_d0.npz
+loaded ../drive_sim/data/r4_d0.npz: 569672 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d1.npz
+loaded ../drive_sim/data/r4_d1.npz: 255531 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim/data/r4_d2.npz
+loaded ../drive_sim/data/r4_d2.npz: 276968 samples, old gen_g (converted), with objects 0
+   label key wps for ../drive_sim_x/data/s1_d0.npz
+loaded ../drive_sim_x/data/s1_d0.npz: 504757 samples, gen_s, with objects 338884
+   label key wps for ../drive_sim_x/data/s1_d1.npz
+loaded ../drive_sim_x/data/s1_d1.npz: 236854 samples, gen_s, with objects 151687
+   label key wps for ../drive_sim_x/data/s1_d2.npz
+loaded ../drive_sim_x/data/s1_d2.npz: 244824 samples, gen_s, with objects 161537
+   label key wps for ../drive_sim_x/data/s2_d0.npz
+loaded ../drive_sim_x/data/s2_d0.npz: 417831 samples, gen_s, with objects 304197
+   label key wps for ../drive_sim_x/data/s2_d1.npz
+loaded ../drive_sim_x/data/s2_d1.npz: 195396 samples, gen_s, with objects 136087
+   label key wps for ../drive_sim_x/data/s2_d2.npz
+loaded ../drive_sim_x/data/s2_d2.npz: 195242 samples, gen_s, with objects 138898
+   label key wps for ../drive_sim_x/data/s3_d0.npz
+loaded ../drive_sim_x/data/s3_d0.npz: 420522 samples, gen_s, with objects 307454
+   label key wps for ../drive_sim_x/data/s3_d1.npz
+loaded ../drive_sim_x/data/s3_d1.npz: 209020 samples, gen_s, with objects 157113
+   label key wps for ../drive_sim_x/data/s3_d2.npz
+loaded ../drive_sim_x/data/s3_d2.npz: 232423 samples, gen_s, with objects 176989
+   label key wps for ../drive_sim_x5/data/s4_d0.npz
+loaded ../drive_sim_x5/data/s4_d0.npz: 420149 samples, gen_s, with objects 305513
+   label key wps for ../drive_sim_x5/data/s4_d1.npz
+loaded ../drive_sim_x5/data/s4_d1.npz: 178910 samples, gen_s, with objects 123473
+   label key wps for ../drive_sim_x5/data/s4_d2.npz
+loaded ../drive_sim_x5/data/s4_d2.npz: 186879 samples, gen_s, with objects 133480
+   label key wps for ../drive_sim_x6/data/s5_d1.npz
+loaded ../drive_sim_x6/data/s5_d1.npz: 199816 samples, gen_s, with objects 167230
+   label key wps for ../drive_sim_x7/data/s6_d0.npz
+loaded ../drive_sim_x7/data/s6_d0.npz: 115298 samples, gen_s, with objects 115298
+   label key wps for ../drive_sim_x7/data/s6_d1.npz
+loaded ../drive_sim_x7/data/s6_d1.npz: 214425 samples, gen_s, with objects 182476
+   label key wps for ../drive_sim_x7/data/s6_d2.npz
+loaded ../drive_sim_x7/data/s6_d2.npz: 209939 samples, gen_s, with objects 175747
+   label key wps for ../drive_sim_x8/data/s7s1_d1.npz
+loaded ../drive_sim_x8/data/s7s1_d1.npz: 140031 samples, gen_s, with objects 111657
+   label key wps for ../drive_sim_x8/data/s7s1_d2.npz
+loaded ../drive_sim_x8/data/s7s1_d2.npz: 159391 samples, gen_s, with objects 129306
+   label key wps for ../drive_sim_x8/data/s7_d0.npz
+loaded ../drive_sim_x8/data/s7_d0.npz: 169461 samples, gen_s, with objects 140156
+   label key wps for ../drive_sim_x10/data/c10_e0.npz
+loaded ../drive_sim_x10/data/c10_e0.npz: 72721 samples, gen_s, with objects 72721
+   label key wps for ../drive_sim_x9/data/s8s0_d1.npz
+loaded ../drive_sim_x9/data/s8s0_d1.npz: 157938 samples, gen_s, with objects 130894
+   label key wps for ../drive_sim_x10/data/c10_d0.npz
+loaded ../drive_sim_x10/data/c10_d0.npz: 156269 samples, gen_s, with objects 128451
+   label key wps for ../drive_sim_x10/data/c10_d1.npz
+loaded ../drive_sim_x10/data/c10_d1.npz: 159150 samples, gen_s, with objects 129819
+   label key wps_fix11 for ../drive_sim_x11/data/c11_d0.npz
+loaded ../drive_sim_x11/data/c11_d0.npz: 161109 samples, gen_s, with objects 132603
+   label key wps_fix11 for data/c12_d0.npz
+loaded data/c12_d0.npz: 161640 samples, gen_s, with objects 131065
+samples train 6296048 val 20000 maps 39400 prep 20s
+init {"full": "data/student_s10.pt"}
+start x man cap 8.0: 73016 samples capped
+weight 0 for 76480 ambiguous stop-zone samples of files without sdone
+weight 0 for 119768 old man-mode samples (files < 12)
+weight 0 for 294135 old obs samples (files < 9)
+man cap 150/episode: weight 0 for 14967 of 116883 weighted man samples
+total weight cap 6.0: 7794 samples capped
+zero_old_stop: weight 0 for 103601 old-label stop-zone samples (-1.5<stopd<3, sdone 0)
+near-cusp reverse samples (weight>0): before 0-1 m 11089 past cusp 1785 new-label 3907
+phase counts (weight>0) {"cruise": 5368371, "stop_hold": 78309, "stop_done_go": 87716, "lane_borrow": 256423, "turn_approach": 120480, "turn_reverse": 30585, "turn_forward": 59476, "turn_cusp": 11855}
+lane-borrow samples 369006 (x6.0, 5.57%), turn-around incl. approach 357131 (x6.0, 5.39%)
+start-moving samples 200912 (x5.0), turn-around samples 236651 (x6.0), by src {-1: 2433705, 0: 622128, 1: 948900, 2: 903802, 3: 1035650, 4: 355689, 5: 322292}
+C:\Users\a3162\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\triton\windows_utils.py:425: UserWarning: Failed to find CUDA. Install CUDA Toolkit (https://developer.nvidia.com/cuda-downloads) or set CUDA_HOME / CUDA_PATH environment variable.
+  warnings.warn("Failed to find CUDA."
+new-data share 0.5: 308098 new train samples, ~0.83 passes over them
+expected loss share % {"map": 19.3, "rot": 7.8, "uns": 12.2, "obs": 26.9, "clo": 26.3, "aly": 4.0, "sch": 3.5, "turn-around (man)": 9.9}
+expected loss share by phase % {"cruise": 56.6, "stop_hold": 1.1, "stop_done_go": 2.2, "lane_borrow": 22.0, "turn_approach": 8.2, "turn_reverse": 2.9, "turn_forward": 5.7, "turn_cusp": 1.2}
+{"epoch": 1, "train_l1": 0.24731637974083423, "val_ade": 0.45279979705810547, "val_fde": 0.836757242679596, "val_ade_by_src": {"map": 0.255, "rot": 0.93, "uns": 0.494, "obs": 0.539, "clo": 0.38, "aly": 0.936, "sch": 0.254}, "val_ade_man": 1.001, "val_phase_acc": 0.9631, "val_phase_acc_by": {"cruise": 0.98, "stop_hold": 0.614, "stop_done_go": 1.0, "lane_borrow": 0.944, "turn_approach": 1.0, "turn_reverse": 0.502, "turn_forward": 0.978, "turn_cusp": 0.848}, "minutes": 24.35, "steps": 1000}
+time budget reached
+done 24.35 min

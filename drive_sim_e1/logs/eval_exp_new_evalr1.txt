@@ -1,0 +1,20 @@
+250/4750 25s
+500/4750 43s
+750/4750 107s
+1000/4750 189s
+1250/4750 241s
+1500/4750 283s
+1750/4750 326s
+2000/4750 373s
+2250/4750 407s
+2500/4750 423s
+2750/4750 439s
+3000/4750 446s
+3250/4750 454s
+3500/4750 467s
+3750/4750 480s
+4000/4750 522s
+4250/4750 570s
+4500/4750 597s
+4750/4750 642s
+EVAL evalr1 exp_new {"clo": {"n": 600, "success": 0.9983, "fault": 0, "timeout": 1}, "rot": {"n": 500, "success": 0.938, "fault": 2, "timeout": 28}, "uns": {"n": 1050, "success": 0.9419, "fault": 5, "timeout": 50}, "obs": {"n": 600, "success": 0.9983, "fault": 0, "timeout": 1}, "aly": {"n": 500, "success": 0.992, "fault": 4, "timeout": 0}, "sch": {"n": 500, "success": 1.0, "fault": 0, "timeout": 0}, "sig": {"n": 500, "success": 0.964, "fault": 2, "timeout": 16}, "unseen": {"n": 500, "success": 0.97, "fault": 1, "timeout": 13}} 642s

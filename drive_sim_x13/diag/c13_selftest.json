@@ -1,0 +1,26 @@
+{
+ "created": "2026-12-10 23:24:04",
+ "inputs": "data/student_s10.pt, uns held=False allstop seeds 9990001-2",
+ "res": {
+  "9990001": {
+   "steps": 211,
+   "max_plan_diff": 7.62939453125e-06,
+   "out": 1,
+   "offline_vs_online_car_maxabs": 0.010117024183273315,
+   "ego_maxabs": 0.010024414062501569,
+   "stopped_tokens": 89,
+   "max_car_age_s": 5.899996757507324,
+   "max_ego_age_s": 1.1000000000000156
+  },
+  "9990002": {
+   "steps": 265,
+   "max_plan_diff": 0.0,
+   "out": 0,
+   "offline_vs_online_car_maxabs": 0.010117024183273315,
+   "ego_maxabs": 0.010024414062501569,
+   "stopped_tokens": 162,
+   "max_car_age_s": 9.600000381469727,
+   "max_ego_age_s": 5.200000000000074
+  }
+ }
+}

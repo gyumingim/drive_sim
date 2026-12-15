@@ -1,0 +1,5 @@
+200/800 episodes, 72s
+400/800 episodes, 127s
+600/800 episodes, 175s
+800/800 episodes, 229s
+{"samples": 167323, "samples_by_src": {"3": 167323}, "driver_metrics_by_src": {"clo": {"n": 800, "completed": 1.0, "collision_car": 0.0, "collision_ped": 0.0, "timeout": 0.0, "coll_fault": 0.0, "stuck_cut": 0.0}}, "cf": {"tried": 0, "flipped": 0, "by_kind": {"time": [0, 0], "ped": [0, 0], "order": [0, 0]}}, "fut_valid_frac": [0.8587, 0.7669], "seconds": 229.4}

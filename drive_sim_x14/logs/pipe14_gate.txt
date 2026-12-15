@@ -1,0 +1,11 @@
+[02:31:11] gate eval c14f_s0 (procs 6)
+[02:45:26] c14f_s0 gate+gen done: EVAL13 c14f_s0 gate {"clo": {"n": 200, "ok": 199, "fault": 0, "unavoid": 0, "red": 1, "timeout": 0, "off": 0, "turnaroun
+[02:45:27] gate eval c14g_s0 (procs 3)
+[03:08:02] c14g_s0 gate+gen done: EVAL13 c14g_s0 gate {"clo": {"n": 200, "ok": 173, "fault": 1, "unavoid": 0, "red": 26, "timeout": 0, "off": 0, "turnarou
+[03:08:03] gate eval c14f_s1 (procs 3)
+[03:30:43] c14f_s1 gate+gen done: EVAL13 c14f_s1 gate {"clo": {"n": 200, "ok": 195, "fault": 0, "unavoid": 0, "red": 5, "timeout": 0, "off": 0, "turnaroun
+[03:30:44] gate eval c14g_s1 (procs 3)
+[03:56:06] c14g_s1 gate+gen done: EVAL13 c14g_s1 gate {"clo": {"n": 200, "ok": 186, "fault": 1, "unavoid": 0, "red": 13, "timeout": 0, "off": 0, "turnarou
+[03:56:06] gate eval c14f_s2 (procs 3)
+[04:20:36] c14f_s2 gate+gen done: EVAL13 c14f_s2 gate {"clo": {"n": 200, "ok": 182, "fault": 2, "unavoid": 0, "red": 16, "timeout": 0, "off": 0, "turnarou
+[04:20:37] GATE PIPE DONE

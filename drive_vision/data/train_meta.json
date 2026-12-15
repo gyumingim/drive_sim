@@ -1,0 +1,112 @@
+{
+ "created": "2026-12-09 17:48:30",
+ "split": "train",
+ "seeds": [
+  0,
+  260
+ ],
+ "every_steps": 8,
+ "dt": 0.1,
+ "frames": 10377,
+ "episodes": 260,
+ "img_shape": [
+  6,
+  112,
+  192,
+  3
+ ],
+ "cams": [
+  [
+   "front",
+   0,
+   70,
+   1.6,
+   0.0
+  ],
+  [
+   "front_left",
+   55,
+   70,
+   1.4,
+   0.5
+  ],
+  [
+   "front_right",
+   -55,
+   70,
+   1.4,
+   -0.5
+  ],
+  [
+   "back",
+   180,
+   110,
+   -1.8,
+   0.0
+  ],
+  [
+   "back_left",
+   110,
+   70,
+   -1.2,
+   0.5
+  ],
+  [
+   "back_right",
+   -110,
+   70,
+   -1.2,
+   -0.5
+  ]
+ ],
+ "cam_height": 1.5,
+ "min_px_visible": 3,
+ "label_range_m": 75.0,
+ "sim": "sim_snapshot.py (md5 of drive_sim/sim.py at copy: 2e7c11dacc9c0520050fb6a30b6c9881)",
+ "expert_outcomes": {
+  "completed": 248,
+  "collision_car": 3,
+  "collision_ped": 0,
+  "red": 0,
+  "off_route": 0,
+  "timeout": 9
+ },
+ "n_cars_visible": 88000,
+ "n_cars_invisible": 20975,
+ "n_peds_visible": 3567,
+ "n_peds_invisible": 570,
+ "light_valid_frames": 7614,
+ "bytes_imgs": 4016646144,
+ "seconds": 284.4,
+ "columns_objs": [
+  "cls(0car,1ped,-1pad)",
+  "x",
+  "y",
+  "yaw_rel",
+  "len",
+  "wid",
+  "px_count",
+  "visible",
+  "dist",
+  "speed",
+  "id"
+ ],
+ "columns_lights": [
+  "main",
+  "left",
+  "valid",
+  "head_in_front_cam",
+  "route_turn",
+  "route_color"
+ ],
+ "colors": "0 green 1 yellow 2 red",
+ "columns_meta": [
+  "seed",
+  "step",
+  "ego_x",
+  "ego_y",
+  "ego_yaw",
+  "ego_v",
+  "route_id"
+ ]
+}

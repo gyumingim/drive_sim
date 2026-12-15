@@ -1,0 +1,158 @@
+{
+ "created": "2026-12-10 22:37:28",
+ "inputs": [
+  "data/eval_s/s10_ref12.json",
+  "data/eval_s/s10_ref12_ext.json",
+  "data/eval_s/c12c_s0.json",
+  "data/eval_s/c12c_s0_ext.json",
+  "data/eval_s/c12c_s1.json",
+  "data/eval_s/c12c_s1_ext.json",
+  "data/eval_s/c12c_s2.json",
+  "data/eval_s/c12c_s2_ext.json",
+  "data/eval_s/c12d_s0.json",
+  "data/eval_s/c12d_s0_ext.json",
+  "data/eval_s/c12d_s1.json",
+  "data/eval_s/c12d_s1_ext.json",
+  "data/eval_s/c12d_s2.json",
+  "data/eval_s/c12d_s2_ext.json"
+ ],
+ "rule": "gate_c12.py (gate3 target uns + G1-G3) vs s10_ref12",
+ "table": {
+  "s10_ref12": {
+   "rot": 47,
+   "obs": 45,
+   "aly": 50,
+   "sch": 50,
+   "uns": 84,
+   "uns_fault": 5,
+   "clo": 199,
+   "clo_fault": 1,
+   "turn_ok": 93,
+   "turn_n": 94,
+   "post_viol": 0,
+   "dev_sum": 475
+  },
+  "c12c_s0": {
+   "rot": 44,
+   "obs": 43,
+   "aly": 50,
+   "sch": 50,
+   "uns": 80,
+   "uns_fault": 9,
+   "clo": 182,
+   "clo_fault": 1,
+   "turn_ok": 76,
+   "turn_n": 94,
+   "post_viol": 0,
+   "dev_sum": 449,
+   "verdict": "FAIL",
+   "fails": [
+    "uns",
+    "clo",
+    "G1 uns at-fault 5->9 FAIL",
+    "G2 turnaround ok 93->76 FAIL"
+   ]
+  },
+  "c12c_s1": {
+   "rot": 47,
+   "obs": 43,
+   "aly": 48,
+   "sch": 50,
+   "uns": 83,
+   "uns_fault": 4,
+   "clo": 197,
+   "clo_fault": 1,
+   "turn_ok": 91,
+   "turn_n": 94,
+   "post_viol": 0,
+   "dev_sum": 468,
+   "verdict": "FAIL",
+   "fails": [
+    "uns"
+   ]
+  },
+  "c12c_s2": {
+   "rot": 47,
+   "obs": 43,
+   "aly": 50,
+   "sch": 50,
+   "uns": 81,
+   "uns_fault": 8,
+   "clo": 196,
+   "clo_fault": 3,
+   "turn_ok": 90,
+   "turn_n": 94,
+   "post_viol": 0,
+   "dev_sum": 467,
+   "verdict": "FAIL",
+   "fails": [
+    "uns",
+    "clo",
+    "G1 uns at-fault 5->8 FAIL"
+   ]
+  },
+  "c12d_s0": {
+   "rot": 45,
+   "obs": 43,
+   "aly": 50,
+   "sch": 50,
+   "uns": 83,
+   "uns_fault": 7,
+   "clo": 191,
+   "clo_fault": 1,
+   "turn_ok": 85,
+   "turn_n": 94,
+   "post_viol": 7,
+   "dev_sum": 462,
+   "verdict": "FAIL",
+   "fails": [
+    "uns",
+    "clo",
+    "G1 uns at-fault 5->7 FAIL",
+    "G2 turnaround ok 93->85 FAIL",
+    "G3 post-turn stop-viol 0->7 FAIL"
+   ]
+  },
+  "c12d_s1": {
+   "rot": 48,
+   "obs": 42,
+   "aly": 50,
+   "sch": 50,
+   "uns": 87,
+   "uns_fault": 5,
+   "clo": 178,
+   "clo_fault": 1,
+   "turn_ok": 72,
+   "turn_n": 94,
+   "post_viol": 21,
+   "dev_sum": 455,
+   "verdict": "FAIL",
+   "fails": [
+    "clo",
+    "G2 turnaround ok 93->72 FAIL",
+    "G3 post-turn stop-viol 0->21 FAIL"
+   ]
+  },
+  "c12d_s2": {
+   "rot": 46,
+   "obs": 43,
+   "aly": 50,
+   "sch": 50,
+   "uns": 81,
+   "uns_fault": 5,
+   "clo": 189,
+   "clo_fault": 0,
+   "turn_ok": 83,
+   "turn_n": 94,
+   "post_viol": 11,
+   "dev_sum": 459,
+   "verdict": "FAIL",
+   "fails": [
+    "uns",
+    "clo",
+    "G2 turnaround ok 93->83 FAIL",
+    "G3 post-turn stop-viol 0->11 FAIL"
+   ]
+  }
+ }
+}

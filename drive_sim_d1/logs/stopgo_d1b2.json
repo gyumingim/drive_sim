@@ -1,0 +1,54 @@
+{
+ "created": "2026-12-14 11:34:24",
+ "files": [
+  "drive_sim_d1/data/d1_map_e.npz",
+  "drive_sim_d1/data/d1_map_d.npz",
+  "drive_sim_d1/data/d1_scen_e.npz",
+  "drive_sim_d1/data/d1_scen_d.npz",
+  "drive_sim_d1/data/d1_uns_aw.npz",
+  "drive_sim_d1/data/d1_uns_wide.npz",
+  "drive_sim_d1/data/d1_h15.npz",
+  "drive_sim_d1/data/d1_obs_d.npz",
+  "drive_sim_d1/data/d1b2_A_scen.npz",
+  "drive_sim_d1/data/d1b2_A_map.npz",
+  "drive_sim_d1/data/d1b2_B_scen.npz",
+  "drive_sim_d1/data/d1b2_B_map.npz"
+ ],
+ "counts": {
+  "map": {
+   "n": 1023399,
+   "stopped": 449115,
+   "stop_go": 48535
+  },
+  "rot": {
+   "n": 686004,
+   "stopped": 215243,
+   "stop_go": 86845
+  },
+  "uns": {
+   "n": 1347969,
+   "stopped": 520445,
+   "stop_go": 84344
+  },
+  "obs": {
+   "n": 733713,
+   "stopped": 76388,
+   "stop_go": 10292
+  },
+  "clo": {
+   "n": 895888,
+   "stopped": 62344,
+   "stop_go": 8119
+  },
+  "aly": {
+   "n": 258896,
+   "stopped": 2411,
+   "stop_go": 643
+  },
+  "sch": {
+   "n": 247132,
+   "stopped": 7,
+   "stop_go": 4
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "created": "2026-12-14 10:59:36",
+ "inputs": [
+  "app/rig6.json",
+  "app/data (v1 viewer episodes, seeds 2.9e9+1..10)"
+ ],
+ "objects": {
+  "match": 245,
+  "occluded": 208,
+  "miss": 0
+ },
+ "obj_miss_rate": 0.0,
+ "ground": {
+  "match": 4542,
+  "occluded": 718,
+  "miss": 280
+ },
+ "ground_miss_rate": 0.05054151624548736,
+ "ground_by_class": {
+  "road": {
+   "match": 4159,
+   "occluded": 651,
+   "miss": 172
+  },
+  "wline": {
+   "match": 135,
+   "occluded": 28,
+   "miss": 62
+  },
+  "yline": {
+   "match": 131,
+   "occluded": 9,
+   "miss": 23
+  },
+  "mark": {
+   "match": 117,
+   "occluded": 30,
+   "miss": 23
+  }
+ },
+ "note_ground": "a miss on a thin line (0.12 m) is mostly pixel quantisation: the point is projected exactly, the id buffer holds the class at the pixel centre",
+ "ipm_class_agreement_mean": 0.9482272320787011,
+ "ipm_lane_recall_mean": 0.6157491194402082,
+ "n_frames": 50
+}

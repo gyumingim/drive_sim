@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="30">
+<title>밤샘 개선 진행 상황</title>
+<style>
+  body { margin:0; padding:20px 28px; background:#f4f5f7; color:#1f2329; font:14px/1.5 system-ui,"Malgun Gothic",sans-serif; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .mut { color:#7a8088; font-size:12px; }
+  .card { background:#fff; border:1px solid #e3e5e8; border-radius:12px; padding:14px 18px; margin:14px 0; }
+  .big { font-size:18px; font-weight:650; }
+  .ok { color:#1a7f37; } .bad { color:#cf222e; } .warn { color:#b35900; }
+  pre { background:#1f2329; color:#d8dee4; padding:10px 12px; border-radius:8px; font-size:12px; max-height:340px; overflow:auto; white-space:pre-wrap; }
+  table { border-collapse:collapse; font-size:13px; }
+  th, td { padding:4px 10px; border-bottom:1px solid #eceef1; text-align:right; font-variant-numeric:tabular-nums; }
+  th:first-child, td:first-child { text-align:left; }
+  th { font-weight:600; color:#57606a; }
+  td.better { background:#dafbe1; } td.worse { background:#ffebe9; }
+</style>
+</head>
+<body>
+<h1>밤샘 개선 진행 상황</h1>
+<div class="mut">30초마다 새로 고침 · 목표: 성격 많은 시험에서 r4 과실 충돌을 선생님 수준으로 (300 시드 기준선: r4 3.0%, 선생님 1.7% · 예전 6%는 100 시드 잡음), 다른 지도는 나빠지지 않게</div>
+<div class="card" id="st">불러오는 중…</div>
+<div class="card"><div class="big">결과 표 (같은 시드, r4 기준)</div>
+  <div class="mut">칸 = 성공률 / 과실 충돌률. 초록 = r4보다 좋음, 빨강 = 나쁨 (괄호 = r4만 과실 : 새 모델만 과실 시드 수)</div>
+  <div id="tab" style="overflow-x:auto;margin-top:8px"></div></div>
+<div class="card"><div class="big">로그 끝부분</div><div class="mut" id="lgn"></div><pre id="log"></pre></div>
+<script>
+const nc = () => '?t=' + Date.now();
+const pct = v => v == null ? '—' : (100 * v).toFixed(1) + '%';
+(async () => {
+  try {
+    const s = await (await fetch('status.json' + nc())).json();
+    const age = (Date.now() - new Date(s.last_update.replace(' ', 'T')).getTime()) / 60000;
+    $st = document.getElementById('st');
+    $st.innerHTML = `<div class="big">사이클 ${s.cycle} · ${s.phase}</div>
+      <div>${s.note || ''}</div>
+      <div class="mut">사이클 시작 ${s.started} · 이 단계 시작 ${s.phase_started || ''} · 예상 끝 ${s.eta || '?'} ·
+      마지막 갱신 <span class="${age > 6 ? 'bad' : 'ok'}">${s.last_update} (${age.toFixed(1)}분 전)</span>
+      ${s.pipeline_alive === false ? ' · <span class="warn">파이프라인 멈춤/끝</span>' : s.pipeline_alive ? ' · <span class="ok">실행 중</span>' : ''}
+      ${s.log_age_s != null ? ' · 로그 ' + Math.round(s.log_age_s / 60) + '분 전 기록' : ''}</div>`;
+    if (s.log) {
+      document.getElementById('lgn').textContent = s.log;
+      const t = await (await fetch('../' + s.log + nc())).text();
+      document.getElementById('log').textContent = t.split('\n').filter(l => !/UserWarning|warnings.warn|CUDA/.test(l)).slice(-40).join('\n');
+    }
+  } catch (e) { document.getElementById('st').textContent = '상태 파일 없음: ' + e.message; }
+  try {
+    const R = await (await fetch('results.json' + nc())).json();
+    const T = R.table, base = T.r4;
+    let h = '<table><tr><th>지도 \\ 운전자</th>' + R.drivers.map(d => `<th>${d === 'expert' ? '선생님' : d}</th>`).join('') + '</tr>';
+    for (const st of R.sets) {
+      h += `<tr><td>${R.set_ko[st]}<span class="mut"> n=${(base || T[R.drivers[0]])[st].n}</span></td>`;
+      for (const d of R.drivers) {
+        const v = T[d][st]; let cls = '';
+        if (base && d !== 'r4' && d !== 'expert' && d !== 'r3') {
+          const df = v.coll_fault - base[st].coll_fault, ds = v.success - base[st].success;
+          cls = (df < -0.005 && ds > -0.02) ? 'better' : (df > 0.005 || ds < -0.03) ? 'worse' : '';
+        }
+        const pr = v.vs_r4_fault ? ` <span class="mut">(${v.vs_r4_fault[0]}:${v.vs_r4_fault[1]})</span>` : '';
+        h += `<td class="${cls}">${pct(v.success)} / ${pct(v.coll_fault)}${pr}</td>`;
+      }
+      h += '</tr>';
+    }
+    document.getElementById('tab').innerHTML = h + '</table><div class="mut">갱신 ' + R.updated + '</div>';
+  } catch (e) { document.getElementById('tab').textContent = '아직 결과 없음'; }
+})();
+</script>
+</body>
+</html>

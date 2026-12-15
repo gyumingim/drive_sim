@@ -1,0 +1,6 @@
+worst families (r1 - s12 success): {'obs': -0.0717, 'aly': 0.0, 'sch': 0.0}
+obs {'r1': ['timeout', 'timeout', 'timeout', 'timeout', 'timeout', 'timeout', 'ok', 'ok'], 's12': ['ok', 'ok', 'timeout', 'ok', 'timeout', 'ok', 'fault', 'fault'], 'expert': ['ok', 'ok', 'timeout', 'ok', 'ok', 'timeout', 'ok', 'ok']}
+aly {'r1': ['fault', 'fault', 'fault', 'fault', 'ok', 'ok', 'ok', 'ok'], 's12': ['fault', 'ok', 'unavoid', 'ok', 'fault', 'fault', 'ok', 'ok'], 'expert': ['ok', 'fault', 'ok', 'fault', 'fault', 'ok', 'fault', 'ok']}
+sch {'r1': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok'], 's12': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok'], 'expert': ['ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok', 'ok']}
+rerun mismatches vs EVAL-R1 json: {'obs:r1': [], 'obs:s12': [], 'obs:expert': [], 'aly:r1': [], 'aly:s12': [], 'aly:expert': [], 'sch:r1': [], 'sch:s12': [], 'sch:expert': []}
+exported 24

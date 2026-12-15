@@ -1,0 +1,47 @@
+{
+ "created": "2026-12-09 21:35:43",
+ "args": {
+  "data": "data/smoke/s_d0.npz",
+  "out": "data/smoke/student_s_smoke.pt",
+  "init": "data/student_r4.pt",
+  "epochs": 2,
+  "minutes": 1.0,
+  "bs": 128,
+  "lr": 0.0007,
+  "speed_noise": 0.3,
+  "upweight": 5.0,
+  "man_weight": 3.0,
+  "threads": 2,
+  "max_steps": 6
+ },
+ "init": {
+  "copied": 66,
+  "partial": [
+   "emb.ego.0.weight (cols 0-3,5-8 from r4; cmd=turn-around col 4 and own=none col 9 new)"
+  ],
+  "reinit": [
+   "emb.obj.0.weight",
+   "emb.obj.0.bias",
+   "emb.obj.2.weight",
+   "emb.obj.2.bias",
+   "type_emb.obj"
+  ]
+ },
+ "n_train": 938,
+ "n_val": 218,
+ "epochs": [
+  {
+   "epoch": 1,
+   "train_l1": 0.5664160499970118,
+   "val_ade": 6.694084644317627,
+   "val_fde": 11.408774375915527,
+   "val_ade_by_src": {
+    "rot": 6.694
+   },
+   "val_ade_man": null,
+   "minutes": 0.03,
+   "steps": 6
+  }
+ ],
+ "train_minutes": 0.03
+}

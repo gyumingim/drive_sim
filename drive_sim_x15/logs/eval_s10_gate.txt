@@ -1,0 +1,6 @@
+200/1000 67s
+400/1000 149s
+600/1000 223s
+800/1000 313s
+1000/1000 340s
+EVAL13 s10 gate {"clo": {"n": 200, "ok": 199, "fault": 0, "unavoid": 1, "red": 0, "timeout": 0, "off": 0, "turnaround_n": 105, "turnaround_ok": 104, "postturn_viol": 0, "postturn_car_coll": 1, "postturn_car_fault": 0}, "uns_aw": {"n": 100, "ok": 90, "fault": 8, "unavoid": 1, "red": 1, "timeout": 0, "off": 0}, "uns": {"n": 300, "ok": 252, "fault": 13, "unavoid": 17, "red": 0, "timeout": 18, "off": 0}, "rot": {"n": 100, "ok": 88, "fault": 8, "unavoid": 0, "red": 0, "timeout": 4, "off": 0}, "obs": {"n": 100, "ok": 86, "fault": 7, "unavoid": 0, "red": 0, "timeout": 7, "off": 0}, "aly": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}, "sch": {"n": 100, "ok": 100, "fault": 0, "unavoid": 0, "red": 0, "timeout": 0, "off": 0}} 341s

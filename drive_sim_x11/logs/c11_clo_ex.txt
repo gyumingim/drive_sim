@@ -1,0 +1,17 @@
+{"n": 150, "n_turn": 67, "outs": {"ok": 150}, "stop_viol_eps": 0, "colls": []}
+post {"n": 67, "viol": 0, "stopped": 67, "min_v_win_med_viol": null, "min_v_win_med_ok": 0.0, "min_v_win_viol": [], "sign_perc_never": 0, "first_seen_d_med": 29.65, "v_at_viol": {}, "v_at_ok": {"10": 4.697, "6": 3.234, "4": 2.293, "3": 1.744, "2": 1.147, "1": 0.481, "0": 1.237}, "take": {"n": 0, "ok": 0, "viol": 0, "outs": {}}}
+   prof_viol
+   prof_ok
+      -1..0 {"n": 454, "v": 1.586, "sdone": 1.0, "perc": 1.0, "intok": 1.0, "pe": 6.118, "ve": 1.748, "vme": 1.015, "ps": null, "vs": null, "vms": null}
+      0..1 {"n": 1661, "v": 0.414, "sdone": 0.415, "perc": 1.0, "intok": 1.0, "pe": 3.018, "ve": 0.67, "vme": 0.37, "ps": null, "vs": null, "vms": null}
+      1..2 {"n": 820, "v": 0.795, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 1.05, "ve": 0.644, "vme": 0.061, "ps": null, "vs": null, "vms": null}
+      2..3 {"n": 434, "v": 1.474, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 2.014, "ve": 1.224, "vme": 0.118, "ps": null, "vs": null, "vms": null}
+      3..4 {"n": 315, "v": 2.066, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 2.946, "ve": 1.755, "vme": 0.175, "ps": null, "vs": null, "vms": null}
+      4..5 {"n": 256, "v": 2.602, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 3.885, "ve": 2.254, "vme": 0.235, "ps": null, "vs": null, "vms": null}
+      5..6 {"n": 204, "v": 3.078, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 4.802, "ve": 2.707, "vme": 0.298, "ps": null, "vs": null, "vms": null}
+      6..8 {"n": 360, "v": 3.698, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 6.145, "ve": 3.312, "vme": 0.398, "ps": null, "vs": null, "vms": null}
+      8..10 {"n": 300, "v": 4.44, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 7.983, "ve": 4.053, "vme": 0.555, "ps": null, "vs": null, "vms": null}
+      10..15 {"n": 609, "v": 5.431, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 11.013, "ve": 5.076, "vme": 0.881, "ps": null, "vs": null, "vms": null}
+      15..20 {"n": 515, "v": 6.478, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 15.253, "ve": 6.208, "vme": 1.501, "ps": null, "vs": null, "vms": null}
+      20..30 {"n": 902, "v": 7.387, "sdone": 0.0, "perc": 1.0, "intok": 1.0, "pe": 20.76, "ve": 7.211, "vme": 2.746, "ps": null, "vs": null, "vms": null}
+EXIT 0

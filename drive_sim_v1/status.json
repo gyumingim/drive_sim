@@ -1,0 +1,1 @@
+{"phase": "phase2", "detail": "train_ipm.log: DONE 4000 | train_lss.log: DONE 4000 | eval.log: | mIoU | 0.630 | 0.421 | 0.455 | 0.627 | 0.457 | 0.515 |", "updated": "2026-12-14 20:48:35", "eta": "see logs"}

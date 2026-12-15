@@ -1,0 +1,1 @@
+{"mode": "m2", "n": 120, "wall": 166.1, "ms_per_step": 9.79, "outcomes": {"obs": {"ok": 29, "timeout": 1, "unavoid": 0}, "uns": {"ok": 50, "timeout": 8, "unavoid": 2}, "unsallstop": {"ok": 29, "timeout": 0, "unavoid": 1}}, "stats": {"calls": 43010, "filtered": 43010, "replaced": 241, "stop_used": 241, "none_safe": 7, "zone_steps": 6510}}

@@ -1,0 +1,8 @@
+drive_sim_d1/data/d1_map_e.npz
+drive_sim_d1/data/d1_map_d.npz
+drive_sim_d1/data/d1_scen_e.npz
+drive_sim_d1/data/d1_scen_d.npz
+drive_sim_d1/data/d1_uns_aw.npz
+drive_sim_d1/data/d1_uns_wide.npz
+drive_sim_d1/data/d1_h15.npz
+drive_sim_d1/data/d1_obs_d.npz
